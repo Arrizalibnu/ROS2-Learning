@@ -1,0 +1,3 @@
+[console_scripts]
+lifecycle_test = lifecycle_ros2.lifecycle_node:main
+

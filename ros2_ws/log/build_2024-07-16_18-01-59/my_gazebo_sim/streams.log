@@ -1,0 +1,17 @@
+[0.825s] Invoking command in '/home/arriz/ros2_ws/build/my_gazebo_sim': PYTHONPATH=/home/arriz/ros2_ws/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/my_gazebo_sim/build --no-deps symlink_data
+[1.037s] running develop
+[1.141s] running egg_info
+[1.141s] writing my_gazebo_sim.egg-info/PKG-INFO
+[1.142s] writing dependency_links to my_gazebo_sim.egg-info/dependency_links.txt
+[1.142s] writing entry points to my_gazebo_sim.egg-info/entry_points.txt
+[1.142s] writing requirements to my_gazebo_sim.egg-info/requires.txt
+[1.142s] writing top-level names to my_gazebo_sim.egg-info/top_level.txt
+[1.144s] reading manifest file 'my_gazebo_sim.egg-info/SOURCES.txt'
+[1.144s] writing manifest file 'my_gazebo_sim.egg-info/SOURCES.txt'
+[1.146s] running build_ext
+[1.146s] Creating /home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages/my-gazebo-sim.egg-link (link to .)
+[1.147s] Installing simple_controller script to /home/arriz/ros2_ws/install/my_gazebo_sim/lib/my_gazebo_sim
+[1.147s] 
+[1.147s] Installed /home/arriz/ros2_ws/build/my_gazebo_sim
+[1.148s] running symlink_data
+[1.194s] Invoked command in '/home/arriz/ros2_ws/build/my_gazebo_sim' returned '0': PYTHONPATH=/home/arriz/ros2_ws/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/my_gazebo_sim/build --no-deps symlink_data

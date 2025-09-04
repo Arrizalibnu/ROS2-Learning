@@ -1,0 +1,29 @@
+running develop
+running egg_info
+creating my_vehicle_sim.egg-info
+writing my_vehicle_sim.egg-info/PKG-INFO
+writing dependency_links to my_vehicle_sim.egg-info/dependency_links.txt
+writing entry points to my_vehicle_sim.egg-info/entry_points.txt
+writing requirements to my_vehicle_sim.egg-info/requires.txt
+writing top-level names to my_vehicle_sim.egg-info/top_level.txt
+writing manifest file 'my_vehicle_sim.egg-info/SOURCES.txt'
+reading manifest file 'my_vehicle_sim.egg-info/SOURCES.txt'
+writing manifest file 'my_vehicle_sim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages/my-vehicle-sim.egg-link (link to .)
+
+Installed /home/arriz/ros2_ws/src/build/my_vehicle_sim
+running symlink_data
+creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/ament_index
+creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/ament_index/resource_index
+creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/ament_index/resource_index/packages
+symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/resource/my_vehicle_sim -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/ament_index/resource_index/packages
+symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/package.xml -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim
+creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/launch
+symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/launch/vehicle_sim_launch.py -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/launch
+creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/worlds
+symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/worlds/simple_world.sdf -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/worlds
+creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/models
+creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/models/simple_vehicle
+symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/models/simple_vehicle/model.config -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/models/simple_vehicle
+symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/models/simple_vehicle/model.sdf -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/models/simple_vehicle

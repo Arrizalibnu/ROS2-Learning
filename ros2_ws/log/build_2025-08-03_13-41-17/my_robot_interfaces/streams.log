@@ -1,0 +1,263 @@
+[0.057s] Invoking command in '/home/arriz/ros2_ws/build/my_robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/my_robot_interfaces -- -j8 -l8
+[0.459s] -- Found ament_cmake: 1.3.9 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.896s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.454s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.466s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.497s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.545s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.613s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.937s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.842s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.871s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.293s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.351s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[4.410s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.410s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[4.410s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[4.550s] -- Configuring done
+[4.720s] -- Generating done
+[4.730s] -- Build files have been written to: /home/arriz/ros2_ws/build/my_robot_interfaces
+[4.790s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.811s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.842s] [  5%] Built target ament_cmake_python_copy_my_robot_interfaces
+[5.688s] running egg_info
+[5.690s] writing my_robot_interfaces.egg-info/PKG-INFO
+[5.691s] writing dependency_links to my_robot_interfaces.egg-info/dependency_links.txt
+[5.692s] writing top-level names to my_robot_interfaces.egg-info/top_level.txt
+[5.699s] reading manifest file 'my_robot_interfaces.egg-info/SOURCES.txt'
+[5.702s] writing manifest file 'my_robot_interfaces.egg-info/SOURCES.txt'
+[5.762s] [  5%] Built target ament_cmake_python_build_my_robot_interfaces_egg
+[5.810s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_generator_c[0m
+[5.827s] [  5%] Built target my_robot_interfaces__cpp
+[5.841s] [  7%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_robot_interfaces/msg/detail/target_coordinates__functions.c.o[0m
+[5.842s] [ 10%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_robot_interfaces/srv/detail/set_led__functions.c.o[0m
+[5.850s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.852s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.853s] [ 17%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[6.247s] [ 20%] [32m[1mLinking C shared library libmy_robot_interfaces__rosidl_generator_c.so[0m
+[6.844s] [ 20%] Built target my_robot_interfaces__rosidl_generator_c
+[6.851s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_cpp[0m
+[6.874s] [ 23%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.874s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.877s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.914s] [ 30%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_robot_interfaces/msg/target_coordinates__type_support.cpp.o[0m
+[6.914s] [ 33%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_robot_interfaces/srv/set_led__type_support.cpp.o[0m
+[6.970s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_introspection_cpp[0m
+[7.007s] [ 35%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_robot_interfaces/msg/detail/target_coordinates__type_support.cpp.o[0m
+[7.010s] [ 38%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_robot_interfaces/srv/detail/set_led__type_support.cpp.o[0m
+[7.029s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[7.073s] [ 41%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_robot_interfaces/msg/detail/dds_fastrtps/target_coordinates__type_support.cpp.o[0m
+[8.069s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_c[0m
+[8.112s] [ 43%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_robot_interfaces/msg/target_coordinates__type_support.cpp.o[0m
+[8.432s] [ 46%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_robot_interfaces/srv/set_led__type_support.cpp.o[0m
+[8.475s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_introspection_c[0m
+[8.561s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_fastrtps_c[0m
+[8.585s] [ 48%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_robot_interfaces/msg/detail/target_coordinates__type_support.c.o[0m
+[8.610s] [ 51%] [32m[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_c.so[0m
+[8.651s] [ 53%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_robot_interfaces/msg/detail/target_coordinates__type_support_c.cpp.o[0m
+[8.858s] [ 56%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_robot_interfaces/srv/detail/set_led__type_support.c.o[0m
+[9.134s] [ 58%] [32m[1mLinking C shared library libmy_robot_interfaces__rosidl_typesupport_introspection_c.so[0m
+[9.408s] [ 61%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_robot_interfaces/srv/detail/set_led__type_support_c.cpp.o[0m
+[9.574s] [ 64%] [32m[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_cpp.so[0m
+[9.577s] [ 64%] Built target my_robot_interfaces__rosidl_typesupport_c
+[9.601s] [ 66%] [32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_robot_interfaces/srv/detail/dds_fastrtps/set_led__type_support.cpp.o[0m
+[9.833s] [ 66%] Built target my_robot_interfaces__rosidl_typesupport_introspection_c
+[9.980s] [ 69%] [32m[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[10.094s] [ 69%] Built target my_robot_interfaces__rosidl_typesupport_cpp
+[10.866s] [ 69%] Built target my_robot_interfaces__rosidl_typesupport_introspection_cpp
+[11.006s] [ 71%] [32m[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[11.365s] [ 74%] [32m[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[11.633s] [ 74%] Built target my_robot_interfaces__rosidl_typesupport_fastrtps_c
+[11.955s] [ 74%] Built target my_robot_interfaces__rosidl_typesupport_fastrtps_cpp
+[11.995s] [ 74%] Built target my_robot_interfaces
+[12.034s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[13.199s] [ 76%] Built target my_robot_interfaces__py
+[13.220s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_generator_py[0m
+[13.254s] [ 79%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_robot_interfaces/msg/_target_coordinates_s.c.o[0m
+[13.255s] [ 82%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_robot_interfaces/srv/_set_led_s.c.o[0m
+[13.649s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/my_robot_interfaces/libmy_robot_interfaces__rosidl_generator_py.so[0m
+[14.072s] [ 84%] Built target my_robot_interfaces__rosidl_generator_py
+[14.095s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[14.096s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[14.096s] [35m[1mConsolidate compiler generated dependencies of target my_robot_interfaces__rosidl_typesupport_c__pyext[0m
+[14.122s] [ 87%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[14.127s] [ 92%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[14.127s] [ 92%] [32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[14.373s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.374s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.395s] [100%] [32m[1mLinking C shared library rosidl_generator_py/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.752s] [100%] Built target my_robot_interfaces__rosidl_typesupport_c__pyext
+[14.761s] [100%] Built target my_robot_interfaces__rosidl_typesupport_introspection_c__pyext
+[14.868s] [100%] Built target my_robot_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[14.898s] Invoked command in '/home/arriz/ros2_ws/build/my_robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/my_robot_interfaces -- -j8 -l8
+[15.107s] Invoking command in '/home/arriz/ros2_ws/build/my_robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/my_robot_interfaces
+[15.122s] -- Install configuration: ""
+[15.122s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/ament_index/resource_index/rosidl_interfaces/my_robot_interfaces
+[15.122s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces
+[15.123s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv
+[15.124s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail
+[15.126s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__functions.c
+[15.126s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__functions.h
+[15.127s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__struct.h
+[15.127s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__type_support.h
+[15.127s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/set_led.h
+[15.127s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg
+[15.128s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail
+[15.128s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__functions.h
+[15.129s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__functions.c
+[15.129s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__type_support.h
+[15.130s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__struct.h
+[15.130s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_generator_c__visibility_control.h
+[15.130s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/target_coordinates.h
+[15.131s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/library_path.sh
+[15.131s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/library_path.dsv
+[15.133s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_generator_c.so
+[15.134s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_generator_c.so" to ""
+[15.135s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces
+[15.135s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv
+[15.135s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail
+[15.136s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__rosidl_typesupport_fastrtps_c.h
+[15.136s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg
+[15.137s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail
+[15.137s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__rosidl_typesupport_fastrtps_c.h
+[15.137s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[15.137s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_fastrtps_c.so
+[15.138s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[15.140s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces
+[15.140s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv
+[15.141s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail
+[15.141s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__traits.hpp
+[15.141s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__builder.hpp
+[15.142s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__struct.hpp
+[15.142s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/set_led.hpp
+[15.142s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg
+[15.143s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail
+[15.143s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__struct.hpp
+[15.144s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__builder.hpp
+[15.144s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__traits.hpp
+[15.145s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/target_coordinates.hpp
+[15.145s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces
+[15.145s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv
+[15.145s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail
+[15.145s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/dds_fastrtps
+[15.146s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__rosidl_typesupport_fastrtps_cpp.hpp
+[15.146s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg
+[15.146s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail
+[15.146s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/dds_fastrtps
+[15.147s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__rosidl_typesupport_fastrtps_cpp.hpp
+[15.147s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[15.147s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[15.148s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[15.148s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces
+[15.149s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv
+[15.149s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail
+[15.150s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__type_support.c
+[15.150s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__rosidl_typesupport_introspection_c.h
+[15.150s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg
+[15.150s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail
+[15.151s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__type_support.c
+[15.151s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__rosidl_typesupport_introspection_c.h
+[15.151s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[15.152s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_introspection_c.so
+[15.152s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[15.153s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_c.so
+[15.154s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_c.so" to ""
+[15.154s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces
+[15.155s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv
+[15.156s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail
+[15.156s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__type_support.cpp
+[15.156s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__rosidl_typesupport_introspection_cpp.hpp
+[15.156s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg
+[15.156s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail
+[15.156s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__rosidl_typesupport_introspection_cpp.hpp
+[15.156s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/target_coordinates__type_support.cpp
+[15.158s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_introspection_cpp.so
+[15.159s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[15.161s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_cpp.so
+[15.162s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_cpp.so" to ""
+[15.162s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/pythonpath.sh
+[15.163s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/pythonpath.dsv
+[15.163s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info
+[15.163s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[15.164s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[15.164s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[15.164s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[15.165s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces
+[15.165s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/libmy_robot_interfaces__rosidl_generator_py.so
+[15.165s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[15.166s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/__init__.py
+[15.167s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv
+[15.167s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/__init__.py
+[15.167s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_set_led.py
+[15.168s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_set_led_s.c
+[15.168s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg
+[15.168s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/__init__.py
+[15.169s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_target_coordinates.py
+[15.169s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_target_coordinates_s.c
+[15.170s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[15.171s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[15.172s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_c.c
+[15.172s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[15.172s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[15.284s] Listing '/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces'...
+[15.284s] Compiling '/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/__init__.py'...
+[15.284s] Listing '/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg'...
+[15.284s] Compiling '/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/__init__.py'...
+[15.284s] Compiling '/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_target_coordinates.py'...
+[15.284s] Listing '/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv'...
+[15.285s] Compiling '/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/__init__.py'...
+[15.285s] Compiling '/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_set_led.py'...
+[15.296s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[15.297s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[15.297s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[15.299s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[15.299s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[15.299s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[15.302s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_generator_py.so
+[15.303s] -- Set runtime path of "/home/arriz/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_generator_py.so" to ""
+[15.303s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/TargetCoordinates.idl
+[15.304s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/SetLed.idl
+[15.305s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/TargetCoordinates.msg
+[15.306s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/SetLed.srv
+[15.307s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/SetLed_Request.msg
+[15.307s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/SetLed_Response.msg
+[15.308s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/ament_index/resource_index/package_run_dependencies/my_robot_interfaces
+[15.308s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/ament_index/resource_index/parent_prefix_path/my_robot_interfaces
+[15.309s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/ament_prefix_path.sh
+[15.309s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/ament_prefix_path.dsv
+[15.310s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/path.sh
+[15.310s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/path.dsv
+[15.311s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/local_setup.bash
+[15.311s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/local_setup.sh
+[15.312s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/local_setup.zsh
+[15.312s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/local_setup.dsv
+[15.312s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.dsv
+[15.314s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/ament_index/resource_index/packages/my_robot_interfaces
+[15.315s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_cExport.cmake
+[15.315s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_cExport-noconfig.cmake
+[15.316s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[15.317s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[15.317s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_cppExport.cmake
+[15.318s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[15.319s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[15.321s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[15.321s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[15.322s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_cExport.cmake
+[15.323s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[15.323s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[15.324s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[15.325s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_cppExport.cmake
+[15.326s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[15.327s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_pyExport.cmake
+[15.327s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[15.328s] -- Installing: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/rosidl_cmake-extras.cmake
+[15.329s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.329s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.329s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[15.329s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[15.330s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[15.330s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[15.330s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfacesConfig.cmake
+[15.330s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfacesConfig-version.cmake
+[15.330s] -- Up-to-date: /home/arriz/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.xml
+[15.335s] Invoked command in '/home/arriz/ros2_ws/build/my_robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/my_robot_interfaces

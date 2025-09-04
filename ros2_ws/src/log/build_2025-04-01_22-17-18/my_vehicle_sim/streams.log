@@ -1,0 +1,22 @@
+[4.454s] Invoking command in '/home/arriz/ros2_ws/src/build/my_vehicle_sim': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle_sim/build --no-deps symlink_data --force
+[5.510s] running develop
+[6.010s] running egg_info
+[6.011s] writing my_vehicle_sim.egg-info/PKG-INFO
+[6.012s] writing dependency_links to my_vehicle_sim.egg-info/dependency_links.txt
+[6.013s] writing entry points to my_vehicle_sim.egg-info/entry_points.txt
+[6.020s] writing requirements to my_vehicle_sim.egg-info/requires.txt
+[6.021s] writing top-level names to my_vehicle_sim.egg-info/top_level.txt
+[6.024s] reading manifest file 'my_vehicle_sim.egg-info/SOURCES.txt'
+[6.031s] writing manifest file 'my_vehicle_sim.egg-info/SOURCES.txt'
+[6.033s] running build_ext
+[6.033s] Creating /home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages/my-vehicle-sim.egg-link (link to .)
+[6.038s] 
+[6.040s] Installed /home/arriz/ros2_ws/src/build/my_vehicle_sim
+[6.040s] running symlink_data
+[6.040s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/resource/my_vehicle_sim -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/ament_index/resource_index/packages
+[6.040s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/package.xml -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim
+[6.041s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/launch/vehicle_sim_launch.py -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/launch
+[6.043s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/worlds/simple_world.sdf -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/worlds
+[6.044s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/models/simple_vehicle/model.config -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/models/simple_vehicle
+[6.044s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle_sim/models/simple_vehicle/model.sdf -> /home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/models/simple_vehicle
+[6.260s] Invoked command in '/home/arriz/ros2_ws/src/build/my_vehicle_sim' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle_sim/build --no-deps symlink_data --force

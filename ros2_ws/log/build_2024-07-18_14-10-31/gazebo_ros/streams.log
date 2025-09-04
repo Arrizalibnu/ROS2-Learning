@@ -1,0 +1,129 @@
+[0.148s] Invoking command in '/home/arriz/ros2_ws/build/gazebo_ros': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_ros
+[0.157s] -- Found ament_cmake: 1.3.9 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.256s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.260s] -- Found builtin_interfaces: 1.2.1 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.404s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.406s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.410s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.417s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.427s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.435s] -- Found gazebo_dev: 3.5.3 (/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake)
+[0.438s] [33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):
+[0.439s]   The package name passed to `find_package_handle_standard_args` (PkgConfig)
+[0.439s]   does not match the name of the calling package (gazebo).  This can lead to
+[0.439s]   problems in calling code that expects `find_package` result variables
+[0.439s]   (e.g., `_FOUND`) to follow a certain pattern.
+[0.439s] Call Stack (most recent call first):
+[0.439s]   /usr/share/cmake-3.22/Modules/FindPkgConfig.cmake:99 (find_package_handle_standard_args)
+[0.439s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:72 (include)
+[0.439s]   /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:2 (find_package)
+[0.439s]   /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[0.439s]   CMakeLists.txt:26 (find_package)
+[0.439s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.439s] [0m
+[0.453s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.475s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.475s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.479s] -- Searching for dependencies of ignition-math6
+[0.480s] -- Looking for OGRE...
+[0.485s] -- Found Ogre Ghadamon (1.9.0)
+[0.485s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.492s] -- Looking for OGRE_Paging...
+[0.492s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.492s] -- Looking for OGRE_Terrain...
+[0.492s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.492s] -- Looking for OGRE_Property...
+[0.492s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.492s] -- Looking for OGRE_RTShaderSystem...
+[0.492s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.492s] -- Looking for OGRE_Volume...
+[0.492s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.492s] -- Looking for OGRE_Overlay...
+[0.493s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[21.151s] -- Looking for ignition-math6 -- found version 6.15.1
+[21.151s] -- Looking for ignition-transport8 -- found version 8.2.1
+[21.152s] -- Searching for dependencies of ignition-transport8
+[22.410s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[23.682s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[23.686s] -- Checking for module 'libzmq >= 4'
+[23.693s] --   Found libzmq , version 4.3.4
+[23.715s] -- Checking for module 'uuid'
+[23.722s] --   Found uuid, version 2.37.2
+[23.740s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[23.740s] -- Searching for dependencies of ignition-msgs5
+[25.033s] -- Looking for ignition-math6 -- found version 6.15.1
+[25.037s] -- Checking for module 'tinyxml2'
+[25.044s] --   Found tinyxml2, version 9.0.0
+[25.062s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[25.063s] -- Looking for ignition-common3 -- found version 3.14.0
+[25.063s] -- Searching for dependencies of ignition-common3
+[25.063s] -- Looking for dlfcn.h - found
+[25.063s] -- Looking for libdl - found
+[25.148s] -- Searching for <ignition-common3> component [graphics]
+[25.148s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[25.149s] -- Searching for dependencies of ignition-common3-graphics
+[25.149s] -- Looking for ignition-math6 -- found version 6.15.1
+[25.149s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[25.150s] -- Searching for dependencies of ignition-fuel_tools4
+[26.551s] -- Checking for module 'jsoncpp'
+[26.559s] --   Found jsoncpp, version 1.9.5
+[26.580s] -- Checking for module 'libzip'
+[26.588s] --   Found libzip, version 1.7.3
+[26.606s] -- Looking for ignition-common3 -- found version 3.14.0
+[26.607s] -- Looking for ignition-math6 -- found version 6.15.1
+[26.607s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[26.608s] -- Gazebo version: 11.10
+[26.608s] -- Found gazebo_msgs: 3.5.3 (/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/cmake)
+[26.791s] -- Found rcl: 5.3.8 (/opt/ros/humble/share/rcl/cmake)
+[26.816s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[26.817s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[32.661s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[32.667s] -- Found rclcpp: 16.0.9 (/opt/ros/humble/share/rclcpp/cmake)
+[32.746s] -- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)
+[32.757s] -- Found tinyxml_vendor: 0.8.3 (/opt/ros/humble/share/tinyxml_vendor/cmake)
+[32.801s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:106 (add_custom_target):
+[32.801s]   add_custom_target called with invalid target name
+[32.801s]   "ament_cmake_python_symlink_scripts/".  Target names may not contain a
+[32.801s]   slash.  Use ADD_CUSTOM_COMMAND to generate files.
+[32.801s] Call Stack (most recent call first):
+[32.801s]   /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:39 (_ament_cmake_python_install_package)
+[32.801s]   CMakeLists.txt:39 (ament_python_install_package)
+[32.801s] 
+[32.801s] [0m
+[32.801s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:141 (add_custom_target):
+[32.801s]   add_custom_target called with invalid target name
+[32.801s]   "ament_cmake_python_build_scripts/_egg".  Target names may not contain a
+[32.801s]   slash.  Use ADD_CUSTOM_COMMAND to generate files.
+[32.801s] Call Stack (most recent call first):
+[32.801s]   /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:39 (_ament_cmake_python_install_package)
+[32.802s]   CMakeLists.txt:39 (ament_python_install_package)
+[32.802s] 
+[32.802s] [0m
+[32.827s] -- Found ament_cmake_gtest: 1.3.9 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[32.828s] -- Found launch_testing_ament_cmake: 1.0.6 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[32.829s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[32.845s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[32.845s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[32.845s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[32.845s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[32.914s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[32.989s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[33.035s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[33.051s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[33.051s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[33.051s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[34.234s] -- Added test 'copyright' to check source files copyright and LICENSE
+[34.235s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[34.236s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros/include>
+[34.236s] -- Configured cppcheck exclude dirs and/or files: 
+[34.237s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[34.237s] -- Configured cpplint exclude dirs and/or files: 
+[34.237s] -- Added test 'flake8' to check Python code syntax and style conventions
+[34.238s] -- Added test 'lint_cmake' to check CMake code style
+[34.238s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[34.239s] -- Added test 'uncrustify' to check C / C++ code style
+[34.240s] -- Configured uncrustify additional arguments: 
+[34.240s] -- Added test 'xmllint' to check XML markup files
+[34.242s] -- Configuring incomplete, errors occurred!
+[34.242s] See also "/home/arriz/ros2_ws/build/gazebo_ros/CMakeFiles/CMakeOutput.log".
+[34.254s] Invoked command in '/home/arriz/ros2_ws/build/gazebo_ros' returned '1': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_ros

@@ -1,0 +1,24 @@
+[3.028s] Invoking command in '/home/arriz/ros2_ws/src/build/lifecycle_ros2': PYTHONPATH=/home/arriz/ros2_ws/src/build/lifecycle_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/lifecycle_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/lifecycle_ros2/build --no-deps symlink_data
+[4.260s] running develop
+[4.845s] running egg_info
+[4.845s] creating lifecycle_ros2.egg-info
+[4.846s] writing lifecycle_ros2.egg-info/PKG-INFO
+[4.847s] writing dependency_links to lifecycle_ros2.egg-info/dependency_links.txt
+[4.848s] writing entry points to lifecycle_ros2.egg-info/entry_points.txt
+[4.849s] writing requirements to lifecycle_ros2.egg-info/requires.txt
+[4.849s] writing top-level names to lifecycle_ros2.egg-info/top_level.txt
+[4.850s] writing manifest file 'lifecycle_ros2.egg-info/SOURCES.txt'
+[4.856s] reading manifest file 'lifecycle_ros2.egg-info/SOURCES.txt'
+[4.858s] writing manifest file 'lifecycle_ros2.egg-info/SOURCES.txt'
+[4.863s] running build_ext
+[4.864s] Creating /home/arriz/ros2_ws/src/install/lifecycle_ros2/lib/python3.10/site-packages/lifecycle-ros2.egg-link (link to .)
+[4.866s] Installing lifecycle_test script to /home/arriz/ros2_ws/src/install/lifecycle_ros2/lib/lifecycle_ros2
+[4.868s] 
+[4.868s] Installed /home/arriz/ros2_ws/src/build/lifecycle_ros2
+[4.868s] running symlink_data
+[4.869s] creating /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/ament_index
+[4.869s] creating /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/ament_index/resource_index
+[4.870s] creating /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/ament_index/resource_index/packages
+[4.871s] symbolically linking /home/arriz/ros2_ws/src/build/lifecycle_ros2/resource/lifecycle_ros2 -> /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/ament_index/resource_index/packages
+[4.871s] symbolically linking /home/arriz/ros2_ws/src/build/lifecycle_ros2/package.xml -> /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/lifecycle_ros2
+[4.946s] Invoked command in '/home/arriz/ros2_ws/src/build/lifecycle_ros2' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/lifecycle_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/lifecycle_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/lifecycle_ros2/build --no-deps symlink_data

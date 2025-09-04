@@ -1,0 +1,40 @@
+[2.748s] Invoking command in '/home/arriz/ros2_ws/src/build/actions_py': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/src/build/actions_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/src/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/actions_py/build
+[3.521s] running develop
+[3.968s] Removing /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions-py.egg-link (link to .)
+[4.051s] Invoked command in '/home/arriz/ros2_ws/src/build/actions_py' returned '0': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/src/build/actions_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/src/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/actions_py/build
+[4.057s] Invoking command in '/home/arriz/ros2_ws/src/actions_py': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/src/build/actions_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/src/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/actions_py build --build-base /home/arriz/ros2_ws/src/build/actions_py/build install --record /home/arriz/ros2_ws/src/build/actions_py/install.log --single-version-externally-managed install_data --force
+[5.217s] running egg_info
+[5.219s] writing ../build/actions_py/actions_py.egg-info/PKG-INFO
+[5.221s] writing dependency_links to ../build/actions_py/actions_py.egg-info/dependency_links.txt
+[5.221s] writing entry points to ../build/actions_py/actions_py.egg-info/entry_points.txt
+[5.222s] writing requirements to ../build/actions_py/actions_py.egg-info/requires.txt
+[5.223s] writing top-level names to ../build/actions_py/actions_py.egg-info/top_level.txt
+[5.230s] reading manifest file '../build/actions_py/actions_py.egg-info/SOURCES.txt'
+[5.233s] writing manifest file '../build/actions_py/actions_py.egg-info/SOURCES.txt'
+[5.234s] running build
+[5.234s] running build_py
+[5.234s] creating /home/arriz/ros2_ws/src/build/actions_py/build
+[5.235s] creating /home/arriz/ros2_ws/src/build/actions_py/build/lib
+[5.235s] creating /home/arriz/ros2_ws/src/build/actions_py/build/lib/actions_py
+[5.236s] copying actions_py/__init__.py -> /home/arriz/ros2_ws/src/build/actions_py/build/lib/actions_py
+[5.237s] copying actions_py/count_until_client.py -> /home/arriz/ros2_ws/src/build/actions_py/build/lib/actions_py
+[5.238s] copying actions_py/count_until_server.py -> /home/arriz/ros2_ws/src/build/actions_py/build/lib/actions_py
+[5.239s] running install
+[5.240s] running install_lib
+[5.243s] creating /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions_py
+[5.245s] copying /home/arriz/ros2_ws/src/build/actions_py/build/lib/actions_py/__init__.py -> /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions_py
+[5.246s] copying /home/arriz/ros2_ws/src/build/actions_py/build/lib/actions_py/count_until_client.py -> /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions_py
+[5.246s] copying /home/arriz/ros2_ws/src/build/actions_py/build/lib/actions_py/count_until_server.py -> /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions_py
+[5.248s] byte-compiling /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions_py/__init__.py to __init__.cpython-310.pyc
+[5.249s] byte-compiling /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions_py/count_until_client.py to count_until_client.cpython-310.pyc
+[5.251s] byte-compiling /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions_py/count_until_server.py to count_until_server.cpython-310.pyc
+[5.252s] running install_data
+[5.253s] copying resource/actions_py -> /home/arriz/ros2_ws/src/install/actions_py/share/ament_index/resource_index/packages
+[5.253s] copying package.xml -> /home/arriz/ros2_ws/src/install/actions_py/share/actions_py
+[5.254s] running install_egg_info
+[5.260s] Copying ../build/actions_py/actions_py.egg-info to /home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages/actions_py-0.0.0-py3.10.egg-info
+[5.267s] running install_scripts
+[5.334s] Installing count_until_client script to /home/arriz/ros2_ws/src/install/actions_py/lib/actions_py
+[5.335s] Installing count_until_server script to /home/arriz/ros2_ws/src/install/actions_py/lib/actions_py
+[5.336s] writing list of installed files to '/home/arriz/ros2_ws/src/build/actions_py/install.log'
+[5.429s] Invoked command in '/home/arriz/ros2_ws/src/actions_py' returned '0': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/arriz/ros2_ws/src/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/src/build/actions_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/actions_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/src/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/actions_py build --build-base /home/arriz/ros2_ws/src/build/actions_py/build install --record /home/arriz/ros2_ws/src/build/actions_py/install.log --single-version-externally-managed install_data --force

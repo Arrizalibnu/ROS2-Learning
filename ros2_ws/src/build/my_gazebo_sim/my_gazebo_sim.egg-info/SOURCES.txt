@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+launch/gazebo_launch.py
+my_gazebo_sim/__init__.py
+my_gazebo_sim/simple_controller.py
+my_gazebo_sim.egg-info/PKG-INFO
+my_gazebo_sim.egg-info/SOURCES.txt
+my_gazebo_sim.egg-info/dependency_links.txt
+my_gazebo_sim.egg-info/entry_points.txt
+my_gazebo_sim.egg-info/requires.txt
+my_gazebo_sim.egg-info/top_level.txt
+my_gazebo_sim.egg-info/zip-safe
+resource/my_gazebo_sim
+worlds/empty.world

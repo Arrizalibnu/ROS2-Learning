@@ -1,0 +1,7 @@
+[console_scripts]
+combined = tutoriasl_py.pub_sub_service:main
+node1 = tutorials_py.node1:main
+node2 = tutorials_py.node2:main
+node3 = tutorials_py.node3:main
+params_callback = tutorials_py.params_callback:main
+

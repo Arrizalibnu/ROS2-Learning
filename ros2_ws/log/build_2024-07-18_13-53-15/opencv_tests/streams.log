@@ -1,0 +1,26 @@
+[3.473s] Invoking command in '/home/arriz/ros2_ws/build/opencv_tests': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/opencv_tests/build --no-deps symlink_data
+[4.068s] running develop
+[4.345s] running egg_info
+[4.346s] creating opencv_tests.egg-info
+[4.346s] writing opencv_tests.egg-info/PKG-INFO
+[4.347s] writing dependency_links to opencv_tests.egg-info/dependency_links.txt
+[4.347s] writing entry points to opencv_tests.egg-info/entry_points.txt
+[4.348s] writing requirements to opencv_tests.egg-info/requires.txt
+[4.349s] writing top-level names to opencv_tests.egg-info/top_level.txt
+[4.350s] writing manifest file 'opencv_tests.egg-info/SOURCES.txt'
+[4.354s] reading manifest file 'opencv_tests.egg-info/SOURCES.txt'
+[4.357s] writing manifest file 'opencv_tests.egg-info/SOURCES.txt'
+[4.360s] running build_ext
+[4.361s] Creating /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv-tests.egg-link (link to .)
+[4.364s] Installing broadcast script to /home/arriz/ros2_ws/install/opencv_tests/lib/opencv_tests
+[4.366s] Installing rosfacedetect script to /home/arriz/ros2_ws/install/opencv_tests/lib/opencv_tests
+[4.366s] Installing source script to /home/arriz/ros2_ws/install/opencv_tests/lib/opencv_tests
+[4.367s] 
+[4.367s] Installed /home/arriz/ros2_ws/build/opencv_tests
+[4.367s] running symlink_data
+[4.368s] creating /home/arriz/ros2_ws/install/opencv_tests/share/ament_index
+[4.368s] creating /home/arriz/ros2_ws/install/opencv_tests/share/ament_index/resource_index
+[4.368s] creating /home/arriz/ros2_ws/install/opencv_tests/share/ament_index/resource_index/packages
+[4.369s] symbolically linking /home/arriz/ros2_ws/build/opencv_tests/resource/opencv_tests -> /home/arriz/ros2_ws/install/opencv_tests/share/ament_index/resource_index/packages
+[4.369s] symbolically linking /home/arriz/ros2_ws/build/opencv_tests/package.xml -> /home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests
+[4.444s] Invoked command in '/home/arriz/ros2_ws/build/opencv_tests' returned '0': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/opencv_tests/build --no-deps symlink_data

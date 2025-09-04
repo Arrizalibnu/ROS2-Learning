@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/my_vehicle_sim/my_vehicle_sim.egg-info
+writing ../../build/my_vehicle_sim/my_vehicle_sim.egg-info/PKG-INFO
+writing dependency_links to ../../build/my_vehicle_sim/my_vehicle_sim.egg-info/dependency_links.txt
+writing entry points to ../../build/my_vehicle_sim/my_vehicle_sim.egg-info/entry_points.txt
+writing requirements to ../../build/my_vehicle_sim/my_vehicle_sim.egg-info/requires.txt
+writing top-level names to ../../build/my_vehicle_sim/my_vehicle_sim.egg-info/top_level.txt
+writing manifest file '../../build/my_vehicle_sim/my_vehicle_sim.egg-info/SOURCES.txt'
+reading manifest file '../../build/my_vehicle_sim/my_vehicle_sim.egg-info/SOURCES.txt'
+writing manifest file '../../build/my_vehicle_sim/my_vehicle_sim.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/arriz/ros2_ws/build/my_vehicle_sim/build
+creating /home/arriz/ros2_ws/build/my_vehicle_sim/build/lib
+creating /home/arriz/ros2_ws/build/my_vehicle_sim/build/lib/my_vehicle_sim
+copying my_vehicle_sim/__init__.py -> /home/arriz/ros2_ws/build/my_vehicle_sim/build/lib/my_vehicle_sim
+running install
+running install_lib
+creating /home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages/my_vehicle_sim
+copying /home/arriz/ros2_ws/build/my_vehicle_sim/build/lib/my_vehicle_sim/__init__.py -> /home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages/my_vehicle_sim
+byte-compiling /home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages/my_vehicle_sim/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/arriz/ros2_ws/install/my_vehicle_sim/share/ament_index
+creating /home/arriz/ros2_ws/install/my_vehicle_sim/share/ament_index/resource_index
+creating /home/arriz/ros2_ws/install/my_vehicle_sim/share/ament_index/resource_index/packages
+copying resource/my_vehicle_sim -> /home/arriz/ros2_ws/install/my_vehicle_sim/share/ament_index/resource_index/packages
+copying package.xml -> /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim
+creating /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim/launch
+copying launch/vehicle_sim_launch.py -> /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim/launch
+creating /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim/worlds
+copying worlds/simple_world.sdf -> /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim/worlds
+creating /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim/models
+creating /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim/models/simple_vehicle
+copying models/simple_vehicle/model.config -> /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim/models/simple_vehicle
+copying models/simple_vehicle/model.sdf -> /home/arriz/ros2_ws/install/my_vehicle_sim/share/my_vehicle_sim/models/simple_vehicle
+running install_egg_info
+Copying ../../build/my_vehicle_sim/my_vehicle_sim.egg-info to /home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages/my_vehicle_sim-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/arriz/ros2_ws/build/my_vehicle_sim/install.log'

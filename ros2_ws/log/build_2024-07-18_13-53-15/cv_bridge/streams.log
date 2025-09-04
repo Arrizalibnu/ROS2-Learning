@@ -1,0 +1,163 @@
+[0.029s] Invoking command in '/home/arriz/ros2_ws/build/cv_bridge': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/vision_opencv/cv_bridge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/cv_bridge
+[0.242s] -- The C compiler identification is GNU 11.4.0
+[0.706s] -- The CXX compiler identification is GNU 11.4.0
+[1.141s] -- Detecting C compiler ABI info
+[1.420s] -- Detecting C compiler ABI info - done
+[1.429s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.429s] -- Detecting C compile features
+[1.430s] -- Detecting C compile features - done
+[1.440s] -- Detecting CXX compiler ABI info
+[1.650s] -- Detecting CXX compiler ABI info - done
+[1.659s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.659s] -- Detecting CXX compile features
+[1.659s] -- Detecting CXX compile features - done
+[1.661s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.824s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.890s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.444s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12") 
+[2.462s] -- Boost_VERSION_STRING: 1.74.0
+[2.469s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: python310 
+[2.470s] -- Found rcpputils: 2.4.3 (/opt/ros/humble/share/rcpputils/cmake)
+[2.536s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.566s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.571s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.579s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.591s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.603s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.922s] -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+[3.244s] -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+[3.245s] -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+[3.520s] -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+[3.520s] -- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+[3.732s] -- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+[3.762s] -- Found PythonInterp: /usr/bin/python3.10 (found version "3.10.12") 
+[3.769s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.10") 
+[4.150s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.335s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[4.339s] -- Looking for pthread.h
+[4.516s] -- Looking for pthread.h - found
+[4.517s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.672s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.673s] -- Found Threads: TRUE  
+[6.088s] -- Configuring done
+[6.136s] -- Generating done
+[6.139s] -- Build files have been written to: /home/arriz/ros2_ws/build/cv_bridge
+[6.150s] Invoked command in '/home/arriz/ros2_ws/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/vision_opencv/cv_bridge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/cv_bridge
+[6.151s] Invoking command in '/home/arriz/ros2_ws/build/cv_bridge': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/cv_bridge -- -j8 -l8
+[6.194s] [  6%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[6.195s] [ 12%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[6.212s] [ 12%] Built target ament_cmake_python_symlink_cv_bridge
+[6.222s] [ 18%] [32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/rgb_colors.cpp.o[0m
+[6.223s] [ 25%] [32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/cv_bridge.cpp.o[0m
+[6.581s] running egg_info
+[6.582s] creating cv_bridge.egg-info
+[6.582s] writing cv_bridge.egg-info/PKG-INFO
+[6.583s] writing dependency_links to cv_bridge.egg-info/dependency_links.txt
+[6.583s] writing top-level names to cv_bridge.egg-info/top_level.txt
+[6.584s] writing manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[6.588s] reading manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[6.590s] writing manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[6.640s] [ 25%] Built target ament_cmake_python_build_cv_bridge_egg
+[8.850s] [ 31%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[8.929s] [ 31%] Built target gtest_main
+[15.336s] [ 37%] [32m[1mLinking CXX static library libgtest.a[0m
+[15.420s] [ 37%] Built target gtest
+[18.228s] [ 43%] [32m[1mLinking CXX shared library libcv_bridge.so[0m
+[18.812s] [ 43%] Built target cv_bridge
+[18.843s] [ 50%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o[0m
+[18.852s] [ 56%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o[0m
+[18.860s] [ 62%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/utest2.cpp.o[0m
+[18.860s] [ 68%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module_opencv3.cpp.o[0m
+[18.861s] [ 75%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o[0m
+[18.898s] [ 81%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/utest.cpp.o[0m
+[18.905s] [ 87%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_rgb_colors.cpp.o[0m
+[25.161s] [ 93%] [32m[1mLinking CXX executable cv_bridge-utest[0m
+[26.516s] In file included from [01m[K/usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22[m[K,
+[26.516s]                  from [01m[K/usr/include/boost/smart_ptr/detail/yield_k.hpp:23[m[K,
+[26.516s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14[m[K,
+[26.516s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock.hpp:42[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/smart_ptr/shared_ptr.hpp:29[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/shared_ptr.hpp:17[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/python/converter/shared_ptr_to_python.hpp:12[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/python/converter/arg_to_python.hpp:15[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/python/call.hpp:15[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/python/object_core.hpp:14[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/python/args.hpp:22[m[K,
+[26.517s]                  from [01m[K/usr/include/boost/python.hpp:11[m[K,
+[26.517s]                  from [01m[K/home/arriz/ros2_ws/src/vision_opencv/cv_bridge/src/module.hpp:20[m[K,
+[26.517s]                  from [01m[K/home/arriz/ros2_ws/src/vision_opencv/cv_bridge/src/module_opencv3.cpp:3[m[K:
+[26.518s] [01m[K/usr/include/boost/bind.hpp:36:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.[m[K’
+[26.518s]    36 | [01;36m[KBOOST_PRAGMA_MESSAGE[m[K(
+[26.518s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[26.518s] In file included from [01m[K/usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22[m[K,
+[26.518s]                  from [01m[K/usr/include/boost/smart_ptr/detail/yield_k.hpp:23[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock.hpp:42[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/smart_ptr/shared_ptr.hpp:29[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/shared_ptr.hpp:17[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/python/converter/shared_ptr_to_python.hpp:12[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/python/converter/arg_to_python.hpp:15[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/python/call.hpp:15[m[K,
+[26.519s]                  from [01m[K/usr/include/boost/python/object_core.hpp:14[m[K,
+[26.520s]                  from [01m[K/usr/include/boost/python/args.hpp:22[m[K,
+[26.520s]                  from [01m[K/usr/include/boost/python.hpp:11[m[K,
+[26.520s]                  from [01m[K/home/arriz/ros2_ws/src/vision_opencv/cv_bridge/src/module.hpp:20[m[K,
+[26.520s]                  from [01m[K/home/arriz/ros2_ws/src/vision_opencv/cv_bridge/src/module.cpp:36[m[K:
+[26.520s] [01m[K/usr/include/boost/bind.hpp:36:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.[m[K’
+[26.520s]    36 | [01;36m[KBOOST_PRAGMA_MESSAGE[m[K(
+[26.520s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[26.531s] [01m[K/usr/include/boost/detail/iterator.hpp:13:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: This header is deprecated. Use <iterator> instead.[m[K’
+[26.531s]    13 | [01;36m[KBOOST_HEADER_DEPRECATED[m[K("<iterator>")
+[26.531s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[26.536s] [01m[K/usr/include/boost/detail/iterator.hpp:13:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: This header is deprecated. Use <iterator> instead.[m[K’
+[26.536s]    13 | [01;36m[KBOOST_HEADER_DEPRECATED[m[K("<iterator>")
+[26.536s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[26.842s] [ 93%] Built target cv_bridge-utest
+[28.493s] [100%] [32m[1mLinking CXX shared library boost/cv_bridge_boost.so[0m
+[29.021s] [100%] Built target cv_bridge_boost
+[29.057s] Invoked command in '/home/arriz/ros2_ws/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/cv_bridge -- -j8 -l8
+[29.438s] Invoking command in '/home/arriz/ros2_ws/build/cv_bridge': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/cv_bridge
+[29.452s] -- Install configuration: ""
+[29.465s] -- Execute custom install script
+[29.466s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/environment/pythonpath.sh
+[29.506s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/environment/pythonpath.dsv
+[29.560s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge-3.0.7-py3.10.egg-info/PKG-INFO
+[29.577s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge-3.0.7-py3.10.egg-info/SOURCES.txt
+[29.589s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge-3.0.7-py3.10.egg-info/dependency_links.txt
+[29.621s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge-3.0.7-py3.10.egg-info/top_level.txt
+[29.632s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/__init__.py
+[29.644s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/core.py
+[29.658s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/lib/libcv_bridge.so
+[29.670s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/include/cv_bridge/cv_bridge_export.h
+[29.684s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/boost//cv_bridge_boost.so
+[29.726s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/environment/library_path.sh
+[29.760s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/environment/library_path.dsv
+[29.796s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/include/cv_bridge/cv_bridge.h
+[29.848s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/include/cv_bridge/rgb_colors.h
+[29.881s] -- Up-to-date symlink: /home/arriz/ros2_ws/install/cv_bridge/lib/libcv_bridge.so
+[29.881s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/ament_index/resource_index/package_run_dependencies/cv_bridge
+[29.894s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/ament_index/resource_index/parent_prefix_path/cv_bridge
+[29.927s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/environment/ament_prefix_path.sh
+[29.944s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/environment/ament_prefix_path.dsv
+[29.963s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/environment/path.sh
+[29.984s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/environment/path.dsv
+[30.004s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/local_setup.bash
+[30.025s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/local_setup.sh
+[30.060s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/local_setup.zsh
+[30.086s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/local_setup.dsv
+[30.104s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.dsv
+[30.128s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/ament_index/resource_index/packages/cv_bridge
+[30.138s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/cmake/cv_bridge-extras.cmake
+[30.151s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_dependencies-extras.cmake
+[30.187s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_include_directories-extras.cmake
+[30.224s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_libraries-extras.cmake
+[30.240s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/cmake/cv_bridgeConfig.cmake
+[30.277s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/cmake/cv_bridgeConfig-version.cmake
+[30.319s] -- Symlinking: /home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.xml
+[30.528s] Listing '/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge'...
+[30.528s] Compiling '/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/__init__.py'...
+[30.528s] Listing '/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/boost'...
+[30.528s] Compiling '/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages/cv_bridge/core.py'...
+[30.549s] Invoked command in '/home/arriz/ros2_ws/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/cv_bridge

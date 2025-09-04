@@ -1,0 +1,20 @@
+[5.263s] Invoking command in '/home/arriz/ros2_ws/src/my_vehicle': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_vehicle build --build-base /home/arriz/ros2_ws/src/build/my_vehicle/build install --record /home/arriz/ros2_ws/src/build/my_vehicle/install.log --single-version-externally-managed install_data
+[6.379s] running egg_info
+[6.383s] writing ../build/my_vehicle/my_vehicle.egg-info/PKG-INFO
+[6.384s] writing dependency_links to ../build/my_vehicle/my_vehicle.egg-info/dependency_links.txt
+[6.389s] writing entry points to ../build/my_vehicle/my_vehicle.egg-info/entry_points.txt
+[6.389s] writing requirements to ../build/my_vehicle/my_vehicle.egg-info/requires.txt
+[6.389s] writing top-level names to ../build/my_vehicle/my_vehicle.egg-info/top_level.txt
+[6.394s] reading manifest file '../build/my_vehicle/my_vehicle.egg-info/SOURCES.txt'
+[6.397s] writing manifest file '../build/my_vehicle/my_vehicle.egg-info/SOURCES.txt'
+[6.397s] running build
+[6.398s] running build_py
+[6.398s] running install
+[6.398s] running install_lib
+[6.402s] running install_data
+[6.402s] running install_egg_info
+[6.410s] removing '/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages/my_vehicle-0.0.0-py3.10.egg-info' (and everything under it)
+[6.411s] Copying ../build/my_vehicle/my_vehicle.egg-info to /home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages/my_vehicle-0.0.0-py3.10.egg-info
+[6.414s] running install_scripts
+[6.541s] writing list of installed files to '/home/arriz/ros2_ws/src/build/my_vehicle/install.log'
+[6.698s] Invoked command in '/home/arriz/ros2_ws/src/my_vehicle' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_vehicle build --build-base /home/arriz/ros2_ws/src/build/my_vehicle/build install --record /home/arriz/ros2_ws/src/build/my_vehicle/install.log --single-version-externally-managed install_data

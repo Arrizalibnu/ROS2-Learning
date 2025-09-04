@@ -1,0 +1,622 @@
+[0.000000] (-) TimerEvent: {}
+[0.000440] (my_gazebo_sim) JobQueued: {'identifier': 'my_gazebo_sim', 'dependencies': OrderedDict()}
+[0.000479] (my_robot_controller) JobQueued: {'identifier': 'my_robot_controller', 'dependencies': OrderedDict()}
+[0.000510] (testing_robot) JobQueued: {'identifier': 'testing_robot', 'dependencies': OrderedDict()}
+[0.000525] (turtlebot3_fake_node) JobQueued: {'identifier': 'turtlebot3_fake_node', 'dependencies': OrderedDict()}
+[0.000544] (turtlebot3_gazebo) JobQueued: {'identifier': 'turtlebot3_gazebo', 'dependencies': OrderedDict()}
+[0.000553] (turtlebot3_simulations) JobQueued: {'identifier': 'turtlebot3_simulations', 'dependencies': OrderedDict([('turtlebot3_fake_node', '/home/arriz/ros2_ws/install/turtlebot3_fake_node'), ('turtlebot3_gazebo', '/home/arriz/ros2_ws/install/turtlebot3_gazebo')])}
+[0.000568] (turtlebot3_fake_node) JobStarted: {'identifier': 'turtlebot3_fake_node'}
+[0.015971] (turtlebot3_gazebo) JobStarted: {'identifier': 'turtlebot3_gazebo'}
+[0.021123] (my_gazebo_sim) JobStarted: {'identifier': 'my_gazebo_sim'}
+[0.026960] (my_robot_controller) JobStarted: {'identifier': 'my_robot_controller'}
+[0.031028] (testing_robot) JobStarted: {'identifier': 'testing_robot'}
+[0.037107] (turtlebot3_fake_node) JobProgress: {'identifier': 'turtlebot3_fake_node', 'progress': 'cmake'}
+[0.037475] (turtlebot3_fake_node) Command: {'cmd': ['/usr/bin/cmake', '/home/arriz/ros2_ws/src/turtlebot3_simulations/turtlebot3_fake_node', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/turtlebot3_fake_node'], 'cwd': '/home/arriz/ros2_ws/build/turtlebot3_fake_node', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'arriz'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/arriz'), ('OLDPWD', '/home/arriz/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arriz/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arriz'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/337_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/arriz/ros2_ws/build/turtlebot3_fake_node'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arriz/ros2_ws/build/my_robot_controller:/home/arriz/ros2_ws/build/testing_robot:/home/arriz/ros2_ws/build/opencv_tests:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.041239] (turtlebot3_gazebo) JobProgress: {'identifier': 'turtlebot3_gazebo', 'progress': 'cmake'}
+[0.041530] (turtlebot3_gazebo) Command: {'cmd': ['/usr/bin/cmake', '/home/arriz/ros2_ws/src/turtlebot3_simulations/turtlebot3_gazebo', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/turtlebot3_gazebo'], 'cwd': '/home/arriz/ros2_ws/build/turtlebot3_gazebo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'arriz'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/arriz'), ('OLDPWD', '/home/arriz/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arriz/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arriz'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/337_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/arriz/ros2_ws/build/turtlebot3_gazebo'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arriz/ros2_ws/build/my_robot_controller:/home/arriz/ros2_ws/build/testing_robot:/home/arriz/ros2_ws/build/opencv_tests:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.099322] (-) TimerEvent: {}
+[0.199689] (-) TimerEvent: {}
+[0.299995] (-) TimerEvent: {}
+[0.400352] (-) TimerEvent: {}
+[0.481481] (turtlebot3_fake_node) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.483183] (turtlebot3_gazebo) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.500477] (-) TimerEvent: {}
+[0.600814] (-) TimerEvent: {}
+[0.680510] (turtlebot3_gazebo) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.700931] (-) TimerEvent: {}
+[0.701647] (turtlebot3_fake_node) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.801086] (-) TimerEvent: {}
+[0.901502] (-) TimerEvent: {}
+[1.001942] (-) TimerEvent: {}
+[1.062141] (my_gazebo_sim) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/arriz/ros2_ws/build/my_gazebo_sim/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/home/arriz/ros2_ws/build/my_gazebo_sim', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arriz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/arriz', 'OLDPWD': '/home/arriz/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arriz/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'arriz', 'NAME': 'MSI', 'WSL_INTEROP': '/run/WSL/337_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/arriz/ros2_ws/build/my_gazebo_sim', 'TURTLEBOT3_MODEL': 'burger', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arriz/ros2_ws/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/build/my_robot_controller:/home/arriz/ros2_ws/build/testing_robot:/home/arriz/ros2_ws/build/opencv_tests:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge', 'WSLENV': ''}, 'shell': False}
+[1.070323] (my_robot_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/arriz/ros2_ws/build/my_robot_controller/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/home/arriz/ros2_ws/build/my_robot_controller', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arriz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/arriz', 'OLDPWD': '/home/arriz/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arriz/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'arriz', 'NAME': 'MSI', 'WSL_INTEROP': '/run/WSL/337_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/arriz/ros2_ws/build/my_robot_controller', 'TURTLEBOT3_MODEL': 'burger', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arriz/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/build/my_robot_controller:/home/arriz/ros2_ws/build/testing_robot:/home/arriz/ros2_ws/build/opencv_tests:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge', 'WSLENV': ''}, 'shell': False}
+[1.079396] (testing_robot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/arriz/ros2_ws/build/testing_robot/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/home/arriz/ros2_ws/build/testing_robot', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arriz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/arriz', 'OLDPWD': '/home/arriz/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arriz/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'arriz', 'NAME': 'MSI', 'WSL_INTEROP': '/run/WSL/337_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/arriz/ros2_ws/build/testing_robot', 'TURTLEBOT3_MODEL': 'burger', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arriz/ros2_ws/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/build/my_robot_controller:/home/arriz/ros2_ws/build/testing_robot:/home/arriz/ros2_ws/build/opencv_tests:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge', 'WSLENV': ''}, 'shell': False}
+[1.102067] (-) TimerEvent: {}
+[1.187704] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.202224] (-) TimerEvent: {}
+[1.229640] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.302396] (-) TimerEvent: {}
+[1.346903] (my_gazebo_sim) StdoutLine: {'line': b'running develop\n'}
+[1.358208] (my_robot_controller) StdoutLine: {'line': b'running develop\n'}
+[1.366484] (testing_robot) StdoutLine: {'line': b'running develop\n'}
+[1.386113] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.401679] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.401986] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.402479] (-) TimerEvent: {}
+[1.402740] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.405769] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.432252] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.443438] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.443757] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.444200] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.447341] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.485367] (my_gazebo_sim) StdoutLine: {'line': b'running egg_info\n'}
+[1.485710] (my_gazebo_sim) StdoutLine: {'line': b'writing my_gazebo_sim.egg-info/PKG-INFO\n'}
+[1.486041] (my_gazebo_sim) StdoutLine: {'line': b'writing dependency_links to my_gazebo_sim.egg-info/dependency_links.txt\n'}
+[1.486321] (my_gazebo_sim) StdoutLine: {'line': b'writing entry points to my_gazebo_sim.egg-info/entry_points.txt\n'}
+[1.486643] (my_gazebo_sim) StdoutLine: {'line': b'writing requirements to my_gazebo_sim.egg-info/requires.txt\n'}
+[1.486916] (my_gazebo_sim) StdoutLine: {'line': b'writing top-level names to my_gazebo_sim.egg-info/top_level.txt\n'}
+[1.488495] (my_gazebo_sim) StdoutLine: {'line': b"reading manifest file 'my_gazebo_sim.egg-info/SOURCES.txt'\n"}
+[1.489623] (my_gazebo_sim) StdoutLine: {'line': b"writing manifest file 'my_gazebo_sim.egg-info/SOURCES.txt'\n"}
+[1.491071] (my_gazebo_sim) StdoutLine: {'line': b'running build_ext\n'}
+[1.491347] (my_gazebo_sim) StdoutLine: {'line': b'Creating /home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages/my-gazebo-sim.egg-link (link to .)\n'}
+[1.491962] (my_gazebo_sim) StdoutLine: {'line': b'Installing simple_controller script to /home/arriz/ros2_ws/install/my_gazebo_sim/lib/my_gazebo_sim\n'}
+[1.492298] (my_gazebo_sim) StdoutLine: {'line': b'\n'}
+[1.492400] (my_gazebo_sim) StdoutLine: {'line': b'Installed /home/arriz/ros2_ws/build/my_gazebo_sim\n'}
+[1.492475] (my_gazebo_sim) StdoutLine: {'line': b'running symlink_data\n'}
+[1.492638] (my_gazebo_sim) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/build/my_gazebo_sim/resource/my_gazebo_sim -> /home/arriz/ros2_ws/install/my_gazebo_sim/share/ament_index/resource_index/packages\n'}
+[1.493008] (my_gazebo_sim) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/build/my_gazebo_sim/package.xml -> /home/arriz/ros2_ws/install/my_gazebo_sim/share/my_gazebo_sim\n'}
+[1.493195] (my_gazebo_sim) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/build/my_gazebo_sim/launch/gazebo_launch.py -> /home/arriz/ros2_ws/install/my_gazebo_sim/share/my_gazebo_sim/launch\n'}
+[1.493537] (my_gazebo_sim) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/build/my_gazebo_sim/worlds/empty.world -> /home/arriz/ros2_ws/install/my_gazebo_sim/share/my_gazebo_sim/worlds\n'}
+[1.500315] (testing_robot) StdoutLine: {'line': b'running egg_info\n'}
+[1.500561] (testing_robot) StdoutLine: {'line': b'writing testing_robot.egg-info/PKG-INFO\n'}
+[1.500928] (testing_robot) StdoutLine: {'line': b'writing dependency_links to testing_robot.egg-info/dependency_links.txt\n'}
+[1.501205] (testing_robot) StdoutLine: {'line': b'writing entry points to testing_robot.egg-info/entry_points.txt\n'}
+[1.501371] (testing_robot) StdoutLine: {'line': b'writing requirements to testing_robot.egg-info/requires.txt\n'}
+[1.501494] (testing_robot) StdoutLine: {'line': b'writing top-level names to testing_robot.egg-info/top_level.txt\n'}
+[1.502584] (-) TimerEvent: {}
+[1.503428] (testing_robot) StdoutLine: {'line': b"reading manifest file 'testing_robot.egg-info/SOURCES.txt'\n"}
+[1.504757] (testing_robot) StdoutLine: {'line': b"writing manifest file 'testing_robot.egg-info/SOURCES.txt'\n"}
+[1.507169] (testing_robot) StdoutLine: {'line': b'running build_ext\n'}
+[1.507577] (testing_robot) StdoutLine: {'line': b'Creating /home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages/testing-robot.egg-link (link to .)\n'}
+[1.508265] (testing_robot) StdoutLine: {'line': b'\n'}
+[1.508372] (testing_robot) StdoutLine: {'line': b'Installed /home/arriz/ros2_ws/build/testing_robot\n'}
+[1.508425] (testing_robot) StdoutLine: {'line': b'running symlink_data\n'}
+[1.508613] (testing_robot) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/build/testing_robot/resource/testing_robot -> /home/arriz/ros2_ws/install/testing_robot/share/ament_index/resource_index/packages\n'}
+[1.508882] (testing_robot) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/build/testing_robot/package.xml -> /home/arriz/ros2_ws/install/testing_robot/share/testing_robot\n'}
+[1.515618] (my_robot_controller) StdoutLine: {'line': b'running egg_info\n'}
+[1.516010] (my_robot_controller) StdoutLine: {'line': b'writing my_robot_controller.egg-info/PKG-INFO\n'}
+[1.516291] (my_robot_controller) StdoutLine: {'line': b'writing dependency_links to my_robot_controller.egg-info/dependency_links.txt\n'}
+[1.516549] (my_robot_controller) StdoutLine: {'line': b'writing entry points to my_robot_controller.egg-info/entry_points.txt\n'}
+[1.516729] (my_robot_controller) StdoutLine: {'line': b'writing requirements to my_robot_controller.egg-info/requires.txt\n'}
+[1.516942] (my_robot_controller) StdoutLine: {'line': b'writing top-level names to my_robot_controller.egg-info/top_level.txt\n'}
+[1.519793] (my_robot_controller) StdoutLine: {'line': b"reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'\n"}
+[1.520650] (my_robot_controller) StdoutLine: {'line': b"writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'\n"}
+[1.522547] (my_robot_controller) StdoutLine: {'line': b'running build_ext\n'}
+[1.522861] (my_robot_controller) StdoutLine: {'line': b'Creating /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my-robot-controller.egg-link (link to .)\n'}
+[1.523927] (my_robot_controller) StdoutLine: {'line': b'Installing draw_circle script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[1.524119] (my_robot_controller) StdoutLine: {'line': b'Installing image_creator script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[1.524258] (my_robot_controller) StdoutLine: {'line': b'Installing image_publisher script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[1.524413] (my_robot_controller) StdoutLine: {'line': b'Installing image_subscriber script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[1.524796] (my_robot_controller) StdoutLine: {'line': b'Installing image_viewer script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[1.525466] (my_robot_controller) StdoutLine: {'line': b'Installing pose_subscriber script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[1.525705] (my_robot_controller) StdoutLine: {'line': b'Installing test_node script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[1.525985] (my_robot_controller) StdoutLine: {'line': b'Installing turtle_controller script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[1.526343] (my_robot_controller) StdoutLine: {'line': b'\n'}
+[1.526557] (my_robot_controller) StdoutLine: {'line': b'Installed /home/arriz/ros2_ws/build/my_robot_controller\n'}
+[1.526665] (my_robot_controller) StdoutLine: {'line': b'running symlink_data\n'}
+[1.526774] (my_robot_controller) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/build/my_robot_controller/resource/my_robot_controller -> /home/arriz/ros2_ws/install/my_robot_controller/share/ament_index/resource_index/packages\n'}
+[1.527158] (my_robot_controller) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/build/my_robot_controller/package.xml -> /home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller\n'}
+[1.547361] (my_gazebo_sim) CommandEnded: {'returncode': 0}
+[1.558931] (my_gazebo_sim) JobEnded: {'identifier': 'my_gazebo_sim', 'rc': 0}
+[1.563775] (testing_robot) CommandEnded: {'returncode': 0}
+[1.571503] (testing_robot) JobEnded: {'identifier': 'testing_robot', 'rc': 0}
+[1.580249] (my_robot_controller) CommandEnded: {'returncode': 0}
+[1.588726] (my_robot_controller) JobEnded: {'identifier': 'my_robot_controller', 'rc': 0}
+[1.594763] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.600252] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.601160] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.601296] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.602679] (-) TimerEvent: {}
+[1.603021] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.9 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.631889] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.636933] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.637223] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.637400] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.639336] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.9 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.702884] (-) TimerEvent: {}
+[1.719085] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.763009] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.766691] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.788427] (turtlebot3_gazebo) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):\n'}
+[1.788615] (turtlebot3_gazebo) StderrLine: {'line': b'  The package name passed to `find_package_handle_standard_args` (PkgConfig)\n'}
+[1.788659] (turtlebot3_gazebo) StderrLine: {'line': b'  does not match the name of the calling package (gazebo).  This can lead to\n'}
+[1.788701] (turtlebot3_gazebo) StderrLine: {'line': b'  problems in calling code that expects `find_package` result variables\n'}
+[1.788739] (turtlebot3_gazebo) StderrLine: {'line': b'  (e.g., `_FOUND`) to follow a certain pattern.\n'}
+[1.788776] (turtlebot3_gazebo) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.788812] (turtlebot3_gazebo) StderrLine: {'line': b'  /usr/share/cmake-3.22/Modules/FindPkgConfig.cmake:99 (find_package_handle_standard_args)\n'}
+[1.788848] (turtlebot3_gazebo) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:72 (include)\n'}
+[1.788883] (turtlebot3_gazebo) StderrLine: {'line': b'  CMakeLists.txt:23 (find_package)\n'}
+[1.788920] (turtlebot3_gazebo) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.788954] (turtlebot3_gazebo) StderrLine: {'line': b'\x1b[0m\n'}
+[1.788988] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[1.790474] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'bullet>=2.82'\n"}
+[1.803021] (-) TimerEvent: {}
+[1.805512] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found bullet, version 3.05\n'}
+[1.815517] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.841389] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.903192] (-) TimerEvent: {}
+[1.928038] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") \n'}
+[1.958058] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found assimp: /usr/include (found version "5.2.0") \n'}
+[1.970342] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[2.003301] (-) TimerEvent: {}
+[2.007442] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.012294] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.019108] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.031885] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.048892] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.103445] (-) TimerEvent: {}
+[2.142533] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[2.203565] (-) TimerEvent: {}
+[2.216622] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found rclcpp: 16.0.9 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.261933] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.262194] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time \n'}
+[2.264583] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.303695] (-) TimerEvent: {}
+[2.404014] (-) TimerEvent: {}
+[2.504337] (-) TimerEvent: {}
+[2.604666] (-) TimerEvent: {}
+[2.705035] (-) TimerEvent: {}
+[2.773943] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[2.776993] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.781049] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[2.781939] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[2.782231] (turtlebot3_gazebo) StdoutLine: {'line': b'-- OGRE_PREFIX_WATCH changed.\n'}
+[2.785488] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[2.793221] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[2.805165] (-) TimerEvent: {}
+[2.811022] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[2.905294] (-) TimerEvent: {}
+[3.005660] (-) TimerEvent: {}
+[3.105992] (-) TimerEvent: {}
+[3.206324] (-) TimerEvent: {}
+[3.258852] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[3.265600] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[3.306440] (-) TimerEvent: {}
+[3.406779] (-) TimerEvent: {}
+[3.507094] (-) TimerEvent: {}
+[3.607409] (-) TimerEvent: {}
+[3.664099] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[3.664411] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[3.667314] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[3.707536] (-) TimerEvent: {}
+[3.807881] (-) TimerEvent: {}
+[3.908267] (-) TimerEvent: {}
+[4.008585] (-) TimerEvent: {}
+[4.104153] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[4.104375] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[4.108674] (-) TimerEvent: {}
+[4.209012] (-) TimerEvent: {}
+[4.309340] (-) TimerEvent: {}
+[4.409668] (-) TimerEvent: {}
+[4.510000] (-) TimerEvent: {}
+[4.521521] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[4.521682] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[4.610133] (-) TimerEvent: {}
+[4.710452] (-) TimerEvent: {}
+[4.810823] (-) TimerEvent: {}
+[4.896879] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[4.897113] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[4.910954] (-) TimerEvent: {}
+[5.011284] (-) TimerEvent: {}
+[5.111641] (-) TimerEvent: {}
+[5.168533] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[5.211779] (-) TimerEvent: {}
+[5.294981] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[5.295188] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[5.311890] (-) TimerEvent: {}
+[5.412195] (-) TimerEvent: {}
+[5.512984] (-) TimerEvent: {}
+[5.613634] (-) TimerEvent: {}
+[5.713998] (-) TimerEvent: {}
+[5.724338] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[5.814120] (-) TimerEvent: {}
+[5.914471] (-) TimerEvent: {}
+[6.014811] (-) TimerEvent: {}
+[6.115146] (-) TimerEvent: {}
+[6.215486] (-) TimerEvent: {}
+[6.315806] (-) TimerEvent: {}
+[6.416136] (-) TimerEvent: {}
+[6.516456] (-) TimerEvent: {}
+[6.617426] (-) TimerEvent: {}
+[6.717759] (-) TimerEvent: {}
+[6.818140] (-) TimerEvent: {}
+[6.918495] (-) TimerEvent: {}
+[7.018913] (-) TimerEvent: {}
+[7.119264] (-) TimerEvent: {}
+[7.219581] (-) TimerEvent: {}
+[7.319911] (-) TimerEvent: {}
+[7.420238] (-) TimerEvent: {}
+[7.520563] (-) TimerEvent: {}
+[7.620883] (-) TimerEvent: {}
+[7.721231] (-) TimerEvent: {}
+[7.821563] (-) TimerEvent: {}
+[7.858705] (turtlebot3_fake_node) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[7.865612] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[7.921701] (-) TimerEvent: {}
+[7.988038] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[7.988365] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[8.021826] (-) TimerEvent: {}
+[8.112835] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[8.113642] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[8.121991] (-) TimerEvent: {}
+[8.204682] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[8.222144] (-) TimerEvent: {}
+[8.287898] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found tf2: 0.25.7 (/opt/ros/humble/share/tf2/cmake)\n'}
+[8.303893] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Found tf2_msgs: 0.25.7 (/opt/ros/humble/share/tf2_msgs/cmake)\n'}
+[8.322264] (-) TimerEvent: {}
+[8.422586] (-) TimerEvent: {}
+[8.522924] (-) TimerEvent: {}
+[8.623248] (-) TimerEvent: {}
+[8.723604] (-) TimerEvent: {}
+[8.823932] (-) TimerEvent: {}
+[8.924311] (-) TimerEvent: {}
+[9.024648] (-) TimerEvent: {}
+[9.124965] (-) TimerEvent: {}
+[9.225909] (-) TimerEvent: {}
+[9.326242] (-) TimerEvent: {}
+[9.426574] (-) TimerEvent: {}
+[9.526903] (-) TimerEvent: {}
+[9.627227] (-) TimerEvent: {}
+[9.706624] (turtlebot3_fake_node) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:25 (find_package):\n'}
+[9.706905] (turtlebot3_fake_node) StderrLine: {'line': b'  By not providing "Findturtlebot3_msgs.cmake" in CMAKE_MODULE_PATH this\n'}
+[9.706974] (turtlebot3_fake_node) StderrLine: {'line': b'  project has asked CMake to find a package configuration file provided by\n'}
+[9.707034] (turtlebot3_fake_node) StderrLine: {'line': b'  "turtlebot3_msgs", but CMake did not find one.\n'}
+[9.707090] (turtlebot3_fake_node) StderrLine: {'line': b'\n'}
+[9.707132] (turtlebot3_fake_node) StderrLine: {'line': b'  Could not find a package configuration file provided by "turtlebot3_msgs"\n'}
+[9.707188] (turtlebot3_fake_node) StderrLine: {'line': b'  with any of the following names:\n'}
+[9.707238] (turtlebot3_fake_node) StderrLine: {'line': b'\n'}
+[9.707282] (turtlebot3_fake_node) StderrLine: {'line': b'    turtlebot3_msgsConfig.cmake\n'}
+[9.707319] (turtlebot3_fake_node) StderrLine: {'line': b'    turtlebot3_msgs-config.cmake\n'}
+[9.707373] (turtlebot3_fake_node) StderrLine: {'line': b'\n'}
+[9.707411] (turtlebot3_fake_node) StderrLine: {'line': b'  Add the installation prefix of "turtlebot3_msgs" to CMAKE_PREFIX_PATH or\n'}
+[9.707447] (turtlebot3_fake_node) StderrLine: {'line': b'  set "turtlebot3_msgs_DIR" to a directory containing one of the above files.\n'}
+[9.707518] (turtlebot3_fake_node) StderrLine: {'line': b'  If "turtlebot3_msgs" provides a separate development package or SDK, be\n'}
+[9.707556] (turtlebot3_fake_node) StderrLine: {'line': b'  sure it has been installed.\n'}
+[9.707612] (turtlebot3_fake_node) StderrLine: {'line': b'\n'}
+[9.707650] (turtlebot3_fake_node) StderrLine: {'line': b'\x1b[0m\n'}
+[9.707703] (turtlebot3_fake_node) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[9.707752] (turtlebot3_fake_node) StdoutLine: {'line': b'See also "/home/arriz/ros2_ws/build/turtlebot3_fake_node/CMakeFiles/CMakeOutput.log".\n'}
+[9.714390] (turtlebot3_fake_node) CommandEnded: {'returncode': 1}
+[9.726194] (turtlebot3_fake_node) JobEnded: {'identifier': 'turtlebot3_fake_node', 'rc': 1}
+[9.727349] (-) TimerEvent: {}
+[9.827732] (-) TimerEvent: {}
+[9.928060] (-) TimerEvent: {}
+[10.028409] (-) TimerEvent: {}
+[10.128951] (-) TimerEvent: {}
+[10.229588] (-) TimerEvent: {}
+[10.330005] (-) TimerEvent: {}
+[10.430409] (-) TimerEvent: {}
+[10.530756] (-) TimerEvent: {}
+[10.631100] (-) TimerEvent: {}
+[10.731433] (-) TimerEvent: {}
+[10.831769] (-) TimerEvent: {}
+[10.932102] (-) TimerEvent: {}
+[11.032434] (-) TimerEvent: {}
+[11.132755] (-) TimerEvent: {}
+[11.233078] (-) TimerEvent: {}
+[11.333429] (-) TimerEvent: {}
+[11.433773] (-) TimerEvent: {}
+[11.534126] (-) TimerEvent: {}
+[11.634479] (-) TimerEvent: {}
+[11.734791] (-) TimerEvent: {}
+[11.835109] (-) TimerEvent: {}
+[11.935413] (-) TimerEvent: {}
+[12.035728] (-) TimerEvent: {}
+[12.136040] (-) TimerEvent: {}
+[12.236372] (-) TimerEvent: {}
+[12.336703] (-) TimerEvent: {}
+[12.437034] (-) TimerEvent: {}
+[12.537407] (-) TimerEvent: {}
+[12.637776] (-) TimerEvent: {}
+[12.738168] (-) TimerEvent: {}
+[12.838496] (-) TimerEvent: {}
+[12.938824] (-) TimerEvent: {}
+[13.039181] (-) TimerEvent: {}
+[13.139560] (-) TimerEvent: {}
+[13.239922] (-) TimerEvent: {}
+[13.340327] (-) TimerEvent: {}
+[13.440646] (-) TimerEvent: {}
+[13.540972] (-) TimerEvent: {}
+[13.641301] (-) TimerEvent: {}
+[13.741626] (-) TimerEvent: {}
+[13.842130] (-) TimerEvent: {}
+[13.942455] (-) TimerEvent: {}
+[14.042981] (-) TimerEvent: {}
+[14.143532] (-) TimerEvent: {}
+[14.243855] (-) TimerEvent: {}
+[14.344161] (-) TimerEvent: {}
+[14.444507] (-) TimerEvent: {}
+[14.544867] (-) TimerEvent: {}
+[14.645252] (-) TimerEvent: {}
+[14.745624] (-) TimerEvent: {}
+[14.846659] (-) TimerEvent: {}
+[14.947306] (-) TimerEvent: {}
+[15.047958] (-) TimerEvent: {}
+[15.148281] (-) TimerEvent: {}
+[15.248634] (-) TimerEvent: {}
+[15.348986] (-) TimerEvent: {}
+[15.449312] (-) TimerEvent: {}
+[15.550331] (-) TimerEvent: {}
+[15.650667] (-) TimerEvent: {}
+[15.751007] (-) TimerEvent: {}
+[15.851362] (-) TimerEvent: {}
+[15.951719] (-) TimerEvent: {}
+[16.052068] (-) TimerEvent: {}
+[16.152457] (-) TimerEvent: {}
+[16.252786] (-) TimerEvent: {}
+[16.353115] (-) TimerEvent: {}
+[16.453432] (-) TimerEvent: {}
+[16.553943] (-) TimerEvent: {}
+[16.654271] (-) TimerEvent: {}
+[16.754590] (-) TimerEvent: {}
+[16.854922] (-) TimerEvent: {}
+[16.955283] (-) TimerEvent: {}
+[17.055643] (-) TimerEvent: {}
+[17.156065] (-) TimerEvent: {}
+[17.256409] (-) TimerEvent: {}
+[17.356785] (-) TimerEvent: {}
+[17.457114] (-) TimerEvent: {}
+[17.557464] (-) TimerEvent: {}
+[17.658147] (-) TimerEvent: {}
+[17.758471] (-) TimerEvent: {}
+[17.858948] (-) TimerEvent: {}
+[17.959263] (-) TimerEvent: {}
+[18.059610] (-) TimerEvent: {}
+[18.159941] (-) TimerEvent: {}
+[18.260278] (-) TimerEvent: {}
+[18.360640] (-) TimerEvent: {}
+[18.461039] (-) TimerEvent: {}
+[18.561387] (-) TimerEvent: {}
+[18.661714] (-) TimerEvent: {}
+[18.762027] (-) TimerEvent: {}
+[18.862353] (-) TimerEvent: {}
+[18.962680] (-) TimerEvent: {}
+[19.063059] (-) TimerEvent: {}
+[19.163368] (-) TimerEvent: {}
+[19.263683] (-) TimerEvent: {}
+[19.364001] (-) TimerEvent: {}
+[19.464358] (-) TimerEvent: {}
+[19.564693] (-) TimerEvent: {}
+[19.665143] (-) TimerEvent: {}
+[19.765470] (-) TimerEvent: {}
+[19.865794] (-) TimerEvent: {}
+[19.966131] (-) TimerEvent: {}
+[20.066481] (-) TimerEvent: {}
+[20.166831] (-) TimerEvent: {}
+[20.267154] (-) TimerEvent: {}
+[20.367470] (-) TimerEvent: {}
+[20.467798] (-) TimerEvent: {}
+[20.568145] (-) TimerEvent: {}
+[20.668504] (-) TimerEvent: {}
+[20.768831] (-) TimerEvent: {}
+[20.869176] (-) TimerEvent: {}
+[20.969538] (-) TimerEvent: {}
+[21.069959] (-) TimerEvent: {}
+[21.170414] (-) TimerEvent: {}
+[21.270764] (-) TimerEvent: {}
+[21.371085] (-) TimerEvent: {}
+[21.471446] (-) TimerEvent: {}
+[21.571777] (-) TimerEvent: {}
+[21.672111] (-) TimerEvent: {}
+[21.772422] (-) TimerEvent: {}
+[21.872760] (-) TimerEvent: {}
+[21.973078] (-) TimerEvent: {}
+[22.073419] (-) TimerEvent: {}
+[22.173768] (-) TimerEvent: {}
+[22.274125] (-) TimerEvent: {}
+[22.374461] (-) TimerEvent: {}
+[22.474812] (-) TimerEvent: {}
+[22.575149] (-) TimerEvent: {}
+[22.675473] (-) TimerEvent: {}
+[22.775791] (-) TimerEvent: {}
+[22.876131] (-) TimerEvent: {}
+[22.976470] (-) TimerEvent: {}
+[23.076808] (-) TimerEvent: {}
+[23.177155] (-) TimerEvent: {}
+[23.277486] (-) TimerEvent: {}
+[23.377831] (-) TimerEvent: {}
+[23.478154] (-) TimerEvent: {}
+[23.578478] (-) TimerEvent: {}
+[23.678793] (-) TimerEvent: {}
+[23.779118] (-) TimerEvent: {}
+[23.879472] (-) TimerEvent: {}
+[23.979840] (-) TimerEvent: {}
+[24.080187] (-) TimerEvent: {}
+[24.180569] (-) TimerEvent: {}
+[24.280912] (-) TimerEvent: {}
+[24.381228] (-) TimerEvent: {}
+[24.481596] (-) TimerEvent: {}
+[24.581933] (-) TimerEvent: {}
+[24.682278] (-) TimerEvent: {}
+[24.782639] (-) TimerEvent: {}
+[24.882999] (-) TimerEvent: {}
+[24.983397] (-) TimerEvent: {}
+[25.083722] (-) TimerEvent: {}
+[25.184086] (-) TimerEvent: {}
+[25.284451] (-) TimerEvent: {}
+[25.384801] (-) TimerEvent: {}
+[25.485151] (-) TimerEvent: {}
+[25.585484] (-) TimerEvent: {}
+[25.685805] (-) TimerEvent: {}
+[25.786154] (-) TimerEvent: {}
+[25.886557] (-) TimerEvent: {}
+[25.987185] (-) TimerEvent: {}
+[26.087525] (-) TimerEvent: {}
+[26.130369] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[26.131773] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[26.131974] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[26.187648] (-) TimerEvent: {}
+[26.287980] (-) TimerEvent: {}
+[26.388312] (-) TimerEvent: {}
+[26.488649] (-) TimerEvent: {}
+[26.588985] (-) TimerEvent: {}
+[26.689328] (-) TimerEvent: {}
+[26.789652] (-) TimerEvent: {}
+[26.889984] (-) TimerEvent: {}
+[26.990336] (-) TimerEvent: {}
+[27.090698] (-) TimerEvent: {}
+[27.191054] (-) TimerEvent: {}
+[27.268093] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[27.291154] (-) TimerEvent: {}
+[27.391516] (-) TimerEvent: {}
+[27.491971] (-) TimerEvent: {}
+[27.592389] (-) TimerEvent: {}
+[27.692720] (-) TimerEvent: {}
+[27.793059] (-) TimerEvent: {}
+[27.893402] (-) TimerEvent: {}
+[27.993731] (-) TimerEvent: {}
+[28.094047] (-) TimerEvent: {}
+[28.194367] (-) TimerEvent: {}
+[28.294727] (-) TimerEvent: {}
+[28.395050] (-) TimerEvent: {}
+[28.397895] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[28.401339] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[28.408156] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[28.425426] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[28.471893] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[28.481306] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[28.495211] (-) TimerEvent: {}
+[28.501924] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[28.503273] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[28.503494] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[28.595331] (-) TimerEvent: {}
+[28.695667] (-) TimerEvent: {}
+[28.796008] (-) TimerEvent: {}
+[28.896342] (-) TimerEvent: {}
+[28.996667] (-) TimerEvent: {}
+[29.096990] (-) TimerEvent: {}
+[29.197327] (-) TimerEvent: {}
+[29.297647] (-) TimerEvent: {}
+[29.397969] (-) TimerEvent: {}
+[29.498317] (-) TimerEvent: {}
+[29.598656] (-) TimerEvent: {}
+[29.630406] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[29.633592] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[29.641234] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[29.657291] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[29.658619] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[29.658865] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[29.695160] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[29.698744] (-) TimerEvent: {}
+[29.730382] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[29.731357] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[29.798882] (-) TimerEvent: {}
+[29.811993] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") \n'}
+[29.812240] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[29.813750] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[29.813974] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[29.814188] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[29.815957] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[29.816144] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[29.899012] (-) TimerEvent: {}
+[29.999404] (-) TimerEvent: {}
+[30.099861] (-) TimerEvent: {}
+[30.200184] (-) TimerEvent: {}
+[30.300528] (-) TimerEvent: {}
+[30.400874] (-) TimerEvent: {}
+[30.501196] (-) TimerEvent: {}
+[30.601518] (-) TimerEvent: {}
+[30.701862] (-) TimerEvent: {}
+[30.802203] (-) TimerEvent: {}
+[30.902569] (-) TimerEvent: {}
+[31.002883] (-) TimerEvent: {}
+[31.103203] (-) TimerEvent: {}
+[31.139397] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[31.144739] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[31.151564] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[31.168072] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[31.172316] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[31.179330] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[31.195182] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[31.195442] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[31.195597] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[31.195865] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[31.203356] (-) TimerEvent: {}
+[31.205569] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found gazebo_ros_pkgs: 3.7.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)\n'}
+[31.206750] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[31.263516] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[31.266786] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[31.272361] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[31.282017] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[31.294212] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[31.303532] (-) TimerEvent: {}
+[31.373495] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[31.403705] (-) TimerEvent: {}
+[31.427709] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rclcpp: 16.0.9 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[31.464480] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[31.466222] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[31.503822] (-) TimerEvent: {}
+[31.604136] (-) TimerEvent: {}
+[31.704468] (-) TimerEvent: {}
+[31.804812] (-) TimerEvent: {}
+[31.905132] (-) TimerEvent: {}
+[32.005480] (-) TimerEvent: {}
+[32.105818] (-) TimerEvent: {}
+[32.206161] (-) TimerEvent: {}
+[32.306502] (-) TimerEvent: {}
+[32.406829] (-) TimerEvent: {}
+[32.507198] (-) TimerEvent: {}
+[32.607511] (-) TimerEvent: {}
+[32.693110] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[32.707628] (-) TimerEvent: {}
+[32.807970] (-) TimerEvent: {}
+[32.908290] (-) TimerEvent: {}
+[33.008636] (-) TimerEvent: {}
+[33.108955] (-) TimerEvent: {}
+[33.209269] (-) TimerEvent: {}
+[33.309609] (-) TimerEvent: {}
+[33.409935] (-) TimerEvent: {}
+[33.510313] (-) TimerEvent: {}
+[33.610753] (-) TimerEvent: {}
+[33.711139] (-) TimerEvent: {}
+[33.811514] (-) TimerEvent: {}
+[33.911843] (-) TimerEvent: {}
+[34.012174] (-) TimerEvent: {}
+[34.059654] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[34.112309] (-) TimerEvent: {}
+[34.212655] (-) TimerEvent: {}
+[34.312983] (-) TimerEvent: {}
+[34.413359] (-) TimerEvent: {}
+[34.513691] (-) TimerEvent: {}
+[34.614009] (-) TimerEvent: {}
+[34.714591] (-) TimerEvent: {}
+[34.814918] (-) TimerEvent: {}
+[34.915278] (-) TimerEvent: {}
+[35.015607] (-) TimerEvent: {}
+[35.115914] (-) TimerEvent: {}
+[35.216244] (-) TimerEvent: {}
+[35.316612] (-) TimerEvent: {}
+[35.417020] (-) TimerEvent: {}
+[35.517356] (-) TimerEvent: {}
+[35.617685] (-) TimerEvent: {}
+[35.718723] (-) TimerEvent: {}
+[35.819118] (-) TimerEvent: {}
+[35.919517] (-) TimerEvent: {}
+[36.019892] (-) TimerEvent: {}
+[36.120248] (-) TimerEvent: {}
+[36.220629] (-) TimerEvent: {}
+[36.321003] (-) TimerEvent: {}
+[36.412250] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[36.419158] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[36.421140] (-) TimerEvent: {}
+[36.502068] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[36.521346] (-) TimerEvent: {}
+[36.557747] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found tf2: 0.25.7 (/opt/ros/humble/share/tf2/cmake)\n'}
+[36.621252] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Configuring done\n'}
+[36.621609] (-) TimerEvent: {}
+[36.658122] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Generating done\n'}
+[36.660128] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Build files have been written to: /home/arriz/ros2_ws/build/turtlebot3_gazebo\n'}
+[36.670978] (turtlebot3_gazebo) JobEnded: {'identifier': 'turtlebot3_gazebo', 'rc': 'SIGINT'}
+[36.681815] (turtlebot3_simulations) JobSkipped: {'identifier': 'turtlebot3_simulations'}
+[36.681893] (-) EventReactorShutdown: {}

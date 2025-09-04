@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+launch/vehicle_sim_launch.py
+models/simple_vehicle/model.config
+models/simple_vehicle/model.sdf
+my_vehicle_sim/__init__.py
+my_vehicle_sim.egg-info/PKG-INFO
+my_vehicle_sim.egg-info/SOURCES.txt
+my_vehicle_sim.egg-info/dependency_links.txt
+my_vehicle_sim.egg-info/entry_points.txt
+my_vehicle_sim.egg-info/requires.txt
+my_vehicle_sim.egg-info/top_level.txt
+my_vehicle_sim.egg-info/zip-safe
+resource/my_vehicle_sim
+worlds/simple_world.sdf

@@ -1,0 +1,10 @@
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/uninstall.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/tutorials_cpp_uninstall.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/params_callback.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/test.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/edit_cache.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/rebuild_cache.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/list_install_components.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/install.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/install/local.dir
+/home/arriz/ros2_ws/build/tutorials_cpp/CMakeFiles/install/strip.dir

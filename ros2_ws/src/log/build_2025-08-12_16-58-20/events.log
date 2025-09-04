@@ -1,0 +1,89 @@
+[0.000000] (-) TimerEvent: {}
+[0.002895] (-) JobUnselected: {'identifier': 'actions_py'}
+[0.003138] (-) JobUnselected: {'identifier': 'my_gazebo_sim'}
+[0.003270] (-) JobUnselected: {'identifier': 'my_py_pkg'}
+[0.003392] (-) JobUnselected: {'identifier': 'my_robot_bringup'}
+[0.003509] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.003609] (-) JobUnselected: {'identifier': 'my_robot_interfaces'}
+[0.003695] (-) JobUnselected: {'identifier': 'my_vehicle'}
+[0.003781] (-) JobUnselected: {'identifier': 'my_vehicle_sim'}
+[0.003865] (-) JobUnselected: {'identifier': 'testing_robot'}
+[0.003951] (-) JobUnselected: {'identifier': 'tutorials_cpp'}
+[0.003986] (-) JobUnselected: {'identifier': 'tutorials_py'}
+[0.004300] (lifecycle_ros2) JobQueued: {'identifier': 'lifecycle_ros2', 'dependencies': OrderedDict()}
+[0.004474] (lifecycle_ros2) JobStarted: {'identifier': 'lifecycle_ros2'}
+[0.099038] (-) TimerEvent: {}
+[0.199770] (-) TimerEvent: {}
+[0.300522] (-) TimerEvent: {}
+[0.401262] (-) TimerEvent: {}
+[0.501826] (-) TimerEvent: {}
+[0.602368] (-) TimerEvent: {}
+[0.703180] (-) TimerEvent: {}
+[0.803940] (-) TimerEvent: {}
+[0.904503] (-) TimerEvent: {}
+[1.005146] (-) TimerEvent: {}
+[1.106498] (-) TimerEvent: {}
+[1.207036] (-) TimerEvent: {}
+[1.307644] (-) TimerEvent: {}
+[1.408307] (-) TimerEvent: {}
+[1.509208] (-) TimerEvent: {}
+[1.609843] (-) TimerEvent: {}
+[1.710579] (-) TimerEvent: {}
+[1.811287] (-) TimerEvent: {}
+[1.911915] (-) TimerEvent: {}
+[2.012546] (-) TimerEvent: {}
+[2.113161] (-) TimerEvent: {}
+[2.213839] (-) TimerEvent: {}
+[2.314350] (-) TimerEvent: {}
+[2.414932] (-) TimerEvent: {}
+[2.515534] (-) TimerEvent: {}
+[2.616113] (-) TimerEvent: {}
+[2.716634] (-) TimerEvent: {}
+[2.817257] (-) TimerEvent: {}
+[2.917842] (-) TimerEvent: {}
+[3.018520] (-) TimerEvent: {}
+[3.026642] (lifecycle_ros2) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/arriz/ros2_ws/src/build/lifecycle_ros2/build', '--no-deps', 'symlink_data'], 'cwd': '/home/arriz/ros2_ws/src/build/lifecycle_ros2', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arriz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arriz/ros2_ws/install/my_robot_interfaces/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/arriz', 'OLDPWD': '/home/arriz/ros2_ws/src/lifecycle_ros2/lifecycle_ros2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arriz/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'arriz', 'NAME': 'MSI', 'WSL_INTEROP': '/run/WSL/279_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin:/mnt/c/Program Files/MongoDB/mongosh-2.3.8-win32-x64/bin:/mnt/c/Program Files/Amazon/AWSCLIV2/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/mnt/c/Program Files/GMT/bin:/mnt/c/Program Files/PHP:/mnt/c/Program Files/usbipd-win:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/actions_py:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/arriz/ros2_ws/src/build/lifecycle_ros2', 'TURTLEBOT3_MODEL': 'waffle', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arriz/ros2_ws/src/build/lifecycle_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/lifecycle_ros2/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/actions_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge', 'WSLENV': ''}, 'shell': False}
+[3.118689] (-) TimerEvent: {}
+[3.219431] (-) TimerEvent: {}
+[3.320137] (-) TimerEvent: {}
+[3.420923] (-) TimerEvent: {}
+[3.521648] (-) TimerEvent: {}
+[3.622326] (-) TimerEvent: {}
+[3.723105] (-) TimerEvent: {}
+[3.823975] (-) TimerEvent: {}
+[3.924750] (-) TimerEvent: {}
+[4.025558] (-) TimerEvent: {}
+[4.126326] (-) TimerEvent: {}
+[4.227126] (-) TimerEvent: {}
+[4.263665] (lifecycle_ros2) StdoutLine: {'line': b'running develop\n'}
+[4.327338] (-) TimerEvent: {}
+[4.428157] (-) TimerEvent: {}
+[4.529003] (-) TimerEvent: {}
+[4.629763] (-) TimerEvent: {}
+[4.730415] (-) TimerEvent: {}
+[4.831534] (-) TimerEvent: {}
+[4.848720] (lifecycle_ros2) StdoutLine: {'line': b'running egg_info\n'}
+[4.849196] (lifecycle_ros2) StdoutLine: {'line': b'creating lifecycle_ros2.egg-info\n'}
+[4.849964] (lifecycle_ros2) StdoutLine: {'line': b'writing lifecycle_ros2.egg-info/PKG-INFO\n'}
+[4.851653] (lifecycle_ros2) StdoutLine: {'line': b'writing dependency_links to lifecycle_ros2.egg-info/dependency_links.txt\n'}
+[4.852492] (lifecycle_ros2) StdoutLine: {'line': b'writing entry points to lifecycle_ros2.egg-info/entry_points.txt\n'}
+[4.853073] (lifecycle_ros2) StdoutLine: {'line': b'writing requirements to lifecycle_ros2.egg-info/requires.txt\n'}
+[4.853626] (lifecycle_ros2) StdoutLine: {'line': b'writing top-level names to lifecycle_ros2.egg-info/top_level.txt\n'}
+[4.854339] (lifecycle_ros2) StdoutLine: {'line': b"writing manifest file 'lifecycle_ros2.egg-info/SOURCES.txt'\n"}
+[4.859900] (lifecycle_ros2) StdoutLine: {'line': b"reading manifest file 'lifecycle_ros2.egg-info/SOURCES.txt'\n"}
+[4.862550] (lifecycle_ros2) StdoutLine: {'line': b"writing manifest file 'lifecycle_ros2.egg-info/SOURCES.txt'\n"}
+[4.867306] (lifecycle_ros2) StdoutLine: {'line': b'running build_ext\n'}
+[4.868175] (lifecycle_ros2) StdoutLine: {'line': b'Creating /home/arriz/ros2_ws/src/install/lifecycle_ros2/lib/python3.10/site-packages/lifecycle-ros2.egg-link (link to .)\n'}
+[4.870277] (lifecycle_ros2) StdoutLine: {'line': b'Installing lifecycle_test script to /home/arriz/ros2_ws/src/install/lifecycle_ros2/lib/lifecycle_ros2\n'}
+[4.871902] (lifecycle_ros2) StdoutLine: {'line': b'\n'}
+[4.872339] (lifecycle_ros2) StdoutLine: {'line': b'Installed /home/arriz/ros2_ws/src/build/lifecycle_ros2\n'}
+[4.872687] (lifecycle_ros2) StdoutLine: {'line': b'running symlink_data\n'}
+[4.873363] (lifecycle_ros2) StdoutLine: {'line': b'creating /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/ament_index\n'}
+[4.873602] (lifecycle_ros2) StdoutLine: {'line': b'creating /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/ament_index/resource_index\n'}
+[4.873967] (lifecycle_ros2) StdoutLine: {'line': b'creating /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/ament_index/resource_index/packages\n'}
+[4.874990] (lifecycle_ros2) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/src/build/lifecycle_ros2/resource/lifecycle_ros2 -> /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/ament_index/resource_index/packages\n'}
+[4.875657] (lifecycle_ros2) StdoutLine: {'line': b'symbolically linking /home/arriz/ros2_ws/src/build/lifecycle_ros2/package.xml -> /home/arriz/ros2_ws/src/install/lifecycle_ros2/share/lifecycle_ros2\n'}
+[4.931230] (-) TimerEvent: {}
+[4.949440] (lifecycle_ros2) CommandEnded: {'returncode': 0}
+[4.996755] (lifecycle_ros2) JobEnded: {'identifier': 'lifecycle_ros2', 'rc': 0}
+[4.999512] (-) EventReactorShutdown: {}

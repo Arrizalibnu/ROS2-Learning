@@ -1,0 +1,32 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages",
+        "/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages",
+        "/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages",
+        "/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages",
+        "/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages",
+        "/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages",
+        "/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages",
+        "/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

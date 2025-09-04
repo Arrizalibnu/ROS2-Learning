@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing my_gazebo_sim.egg-info/PKG-INFO
+writing dependency_links to my_gazebo_sim.egg-info/dependency_links.txt
+writing entry points to my_gazebo_sim.egg-info/entry_points.txt
+writing requirements to my_gazebo_sim.egg-info/requires.txt
+writing top-level names to my_gazebo_sim.egg-info/top_level.txt
+reading manifest file 'my_gazebo_sim.egg-info/SOURCES.txt'
+writing manifest file 'my_gazebo_sim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages/my-gazebo-sim.egg-link (link to .)
+Installing simple_controller script to /home/arriz/ros2_ws/install/my_gazebo_sim/lib/my_gazebo_sim
+
+Installed /home/arriz/ros2_ws/build/my_gazebo_sim
+running symlink_data

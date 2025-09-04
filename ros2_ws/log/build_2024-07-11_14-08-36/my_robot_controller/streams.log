@@ -1,0 +1,52 @@
+[0.972s] Invoking command in '/home/arriz/ros2_ws/build/my_robot_controller': PYTHONPATH=/home/arriz/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/build/my_robot_controller/build
+[1.237s] running develop
+[1.393s] Removing /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my-robot-controller.egg-link (link to .)
+[1.436s] Invoked command in '/home/arriz/ros2_ws/build/my_robot_controller' returned '0': PYTHONPATH=/home/arriz/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/build/my_robot_controller/build
+[1.439s] Invoking command in '/home/arriz/ros2_ws/src/my_robot_controller': PYTHONPATH=/home/arriz/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/arriz/ros2_ws/build/my_robot_controller/build install --record /home/arriz/ros2_ws/build/my_robot_controller/install.log --single-version-externally-managed install_data --force
+[1.690s] running egg_info
+[1.691s] writing ../../build/my_robot_controller/my_robot_controller.egg-info/PKG-INFO
+[1.694s] writing dependency_links to ../../build/my_robot_controller/my_robot_controller.egg-info/dependency_links.txt
+[1.694s] writing entry points to ../../build/my_robot_controller/my_robot_controller.egg-info/entry_points.txt
+[1.694s] writing requirements to ../../build/my_robot_controller/my_robot_controller.egg-info/requires.txt
+[1.694s] writing top-level names to ../../build/my_robot_controller/my_robot_controller.egg-info/top_level.txt
+[1.696s] reading manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[1.706s] writing manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[1.707s] running build
+[1.707s] running build_py
+[1.707s] running install
+[1.708s] running install_lib
+[1.709s] creating /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.709s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/draw_circle.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.710s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/__init__.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.710s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/image_creator.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.711s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/image_publisher.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.711s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/image_subscriber.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.712s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/turtle_controller.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.713s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/pose_subscriber.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.714s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/image_viewer.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.714s] copying /home/arriz/ros2_ws/build/my_robot_controller/build/lib/my_robot_controller/my_first_node.py -> /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller
+[1.716s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/draw_circle.py to draw_circle.cpython-310.pyc
+[1.718s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/__init__.py to __init__.cpython-310.pyc
+[1.718s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/image_creator.py to image_creator.cpython-310.pyc
+[1.718s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/image_publisher.py to image_publisher.cpython-310.pyc
+[1.719s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/image_subscriber.py to image_subscriber.cpython-310.pyc
+[1.719s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/turtle_controller.py to turtle_controller.cpython-310.pyc
+[1.719s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/pose_subscriber.py to pose_subscriber.cpython-310.pyc
+[1.720s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/image_viewer.py to image_viewer.cpython-310.pyc
+[1.720s] byte-compiling /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller/my_first_node.py to my_first_node.cpython-310.pyc
+[1.720s] running install_data
+[1.720s] copying resource/my_robot_controller -> /home/arriz/ros2_ws/install/my_robot_controller/share/ament_index/resource_index/packages
+[1.721s] copying package.xml -> /home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller
+[1.722s] running install_egg_info
+[1.724s] Copying ../../build/my_robot_controller/my_robot_controller.egg-info to /home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my_robot_controller-0.0.0-py3.10.egg-info
+[1.725s] running install_scripts
+[1.745s] Installing draw_circle script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[1.746s] Installing image_creator script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[1.746s] Installing image_publisher script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[1.746s] Installing image_subscriber script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[1.746s] Installing image_viewer script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[1.747s] Installing pose_subscriber script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[1.747s] Installing test_node script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[1.747s] Installing turtle_controller script to /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[1.747s] writing list of installed files to '/home/arriz/ros2_ws/build/my_robot_controller/install.log'
+[1.792s] Invoked command in '/home/arriz/ros2_ws/src/my_robot_controller' returned '0': PYTHONPATH=/home/arriz/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/arriz/ros2_ws/build/my_robot_controller/build install --record /home/arriz/ros2_ws/build/my_robot_controller/install.log --single-version-externally-managed install_data --force

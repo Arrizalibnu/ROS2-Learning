@@ -1,0 +1,9 @@
+source;share/lifecycle_ros2/hook/pythonpath.ps1
+source;share/lifecycle_ros2/hook/pythonpath.dsv
+source;share/lifecycle_ros2/hook/pythonpath.sh
+source;share/lifecycle_ros2/hook/ament_prefix_path.ps1
+source;share/lifecycle_ros2/hook/ament_prefix_path.dsv
+source;share/lifecycle_ros2/hook/ament_prefix_path.sh
+source;../../build/lifecycle_ros2/share/lifecycle_ros2/hook/pythonpath_develop.ps1
+source;../../build/lifecycle_ros2/share/lifecycle_ros2/hook/pythonpath_develop.dsv
+source;../../build/lifecycle_ros2/share/lifecycle_ros2/hook/pythonpath_develop.sh

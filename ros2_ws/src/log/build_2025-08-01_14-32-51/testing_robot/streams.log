@@ -1,0 +1,28 @@
+[6.636s] Invoking command in '/home/arriz/ros2_ws/src/build/testing_robot': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/testing_robot/build
+[8.088s] running develop
+[8.889s] Removing /home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages/testing-robot.egg-link (link to .)
+[9.041s] Invoked command in '/home/arriz/ros2_ws/src/build/testing_robot' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/testing_robot/build
+[9.049s] Invoking command in '/home/arriz/ros2_ws/src/testing_robot': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/testing_robot build --build-base /home/arriz/ros2_ws/src/build/testing_robot/build install --record /home/arriz/ros2_ws/src/build/testing_robot/install.log --single-version-externally-managed install_data --force
+[10.398s] running egg_info
+[10.400s] writing ../build/testing_robot/testing_robot.egg-info/PKG-INFO
+[10.403s] writing dependency_links to ../build/testing_robot/testing_robot.egg-info/dependency_links.txt
+[10.403s] writing entry points to ../build/testing_robot/testing_robot.egg-info/entry_points.txt
+[10.405s] writing requirements to ../build/testing_robot/testing_robot.egg-info/requires.txt
+[10.408s] writing top-level names to ../build/testing_robot/testing_robot.egg-info/top_level.txt
+[10.420s] reading manifest file '../build/testing_robot/testing_robot.egg-info/SOURCES.txt'
+[10.424s] writing manifest file '../build/testing_robot/testing_robot.egg-info/SOURCES.txt'
+[10.424s] running build
+[10.425s] running build_py
+[10.425s] running install
+[10.426s] running install_lib
+[10.428s] creating /home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages/testing_robot
+[10.430s] copying /home/arriz/ros2_ws/src/build/testing_robot/build/lib/testing_robot/__init__.py -> /home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages/testing_robot
+[10.441s] byte-compiling /home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages/testing_robot/__init__.py to __init__.cpython-310.pyc
+[10.442s] running install_data
+[10.443s] copying resource/testing_robot -> /home/arriz/ros2_ws/src/install/testing_robot/share/ament_index/resource_index/packages
+[10.443s] copying package.xml -> /home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot
+[10.444s] running install_egg_info
+[10.448s] Copying ../build/testing_robot/testing_robot.egg-info to /home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages/testing_robot-0.0.0-py3.10.egg-info
+[10.454s] running install_scripts
+[10.544s] writing list of installed files to '/home/arriz/ros2_ws/src/build/testing_robot/install.log'
+[10.662s] Invoked command in '/home/arriz/ros2_ws/src/testing_robot' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/testing_robot build --build-base /home/arriz/ros2_ws/src/build/testing_robot/build install --record /home/arriz/ros2_ws/src/build/testing_robot/install.log --single-version-externally-managed install_data --force

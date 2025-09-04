@@ -1,0 +1,339 @@
+[0.000000] (-) TimerEvent: {}
+[0.001373] (-) JobUnselected: {'identifier': 'my_gazebo_sim'}
+[0.001451] (-) JobUnselected: {'identifier': 'my_py_pkg'}
+[0.001536] (-) JobUnselected: {'identifier': 'my_robot_bringup'}
+[0.001632] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.001720] (-) JobUnselected: {'identifier': 'my_robot_interfaces'}
+[0.001802] (-) JobUnselected: {'identifier': 'my_vehicle'}
+[0.001898] (-) JobUnselected: {'identifier': 'my_vehicle_sim'}
+[0.001983] (-) JobUnselected: {'identifier': 'testing_robot'}
+[0.002065] (-) JobUnselected: {'identifier': 'tutorials_py'}
+[0.002152] (tutorials_cpp) JobQueued: {'identifier': 'tutorials_cpp', 'dependencies': OrderedDict()}
+[0.002240] (tutorials_cpp) JobStarted: {'identifier': 'tutorials_cpp'}
+[0.035167] (tutorials_cpp) JobProgress: {'identifier': 'tutorials_cpp', 'progress': 'cmake'}
+[0.039555] (tutorials_cpp) JobProgress: {'identifier': 'tutorials_cpp', 'progress': 'build'}
+[0.041186] (tutorials_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arriz/ros2_ws/build/tutorials_cpp', '--', '-j8', '-l8'], 'cwd': '/home/arriz/ros2_ws/build/tutorials_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'arriz'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arriz/ros2_ws/install/my_robot_interfaces/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/arriz'), ('OLDPWD', '/home/arriz/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arriz/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arriz'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/376_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin:/mnt/c/Program Files/MongoDB/mongosh-2.3.8-win32-x64/bin:/mnt/c/Program Files/Amazon/AWSCLIV2/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/mnt/c/Program Files/GMT/bin:/mnt/c/Program Files/PHP:/mnt/c/Program Files/usbipd-win:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/arriz/ros2_ws/build/tutorials_cpp'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.096486] (-) TimerEvent: {}
+[0.197143] (-) TimerEvent: {}
+[0.297805] (-) TimerEvent: {}
+[0.398412] (-) TimerEvent: {}
+[0.463309] (tutorials_cpp) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.498597] (-) TimerEvent: {}
+[0.599113] (-) TimerEvent: {}
+[0.699656] (-) TimerEvent: {}
+[0.800258] (-) TimerEvent: {}
+[0.843775] (tutorials_cpp) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.900363] (-) TimerEvent: {}
+[1.000863] (-) TimerEvent: {}
+[1.101466] (-) TimerEvent: {}
+[1.202132] (-) TimerEvent: {}
+[1.292642] (tutorials_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.299605] (tutorials_cpp) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.302263] (-) TimerEvent: {}
+[1.315727] (tutorials_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.342403] (tutorials_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.383585] (tutorials_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.402440] (-) TimerEvent: {}
+[1.495152] (tutorials_cpp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.502671] (-) TimerEvent: {}
+[1.503387] (tutorials_cpp) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[1.565743] (tutorials_cpp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[1.602860] (-) TimerEvent: {}
+[1.703450] (-) TimerEvent: {}
+[1.720097] (tutorials_cpp) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.803672] (-) TimerEvent: {}
+[1.904319] (-) TimerEvent: {}
+[1.960182] (tutorials_cpp) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.960938] (tutorials_cpp) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.961295] (tutorials_cpp) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.966518] (tutorials_cpp) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.969760] (tutorials_cpp) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.970178] (tutorials_cpp) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.971678] (tutorials_cpp) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.979731] (tutorials_cpp) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.004523] (-) TimerEvent: {}
+[2.105182] (-) TimerEvent: {}
+[2.163500] (tutorials_cpp) StdoutLine: {'line': b'-- Generating done\n'}
+[2.193882] (tutorials_cpp) StdoutLine: {'line': b'-- Build files have been written to: /home/arriz/ros2_ws/build/tutorials_cpp\n'}
+[2.205296] (-) TimerEvent: {}
+[2.286143] (tutorials_cpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/params_callback.dir/src/params_callback.cpp.o\x1b[0m\n'}
+[2.305520] (-) TimerEvent: {}
+[2.406110] (-) TimerEvent: {}
+[2.506657] (-) TimerEvent: {}
+[2.607389] (-) TimerEvent: {}
+[2.707937] (-) TimerEvent: {}
+[2.808415] (-) TimerEvent: {}
+[2.908970] (-) TimerEvent: {}
+[3.009427] (-) TimerEvent: {}
+[3.110064] (-) TimerEvent: {}
+[3.210534] (-) TimerEvent: {}
+[3.311057] (-) TimerEvent: {}
+[3.411637] (-) TimerEvent: {}
+[3.512308] (-) TimerEvent: {}
+[3.612878] (-) TimerEvent: {}
+[3.713465] (-) TimerEvent: {}
+[3.814047] (-) TimerEvent: {}
+[3.914611] (-) TimerEvent: {}
+[4.015164] (-) TimerEvent: {}
+[4.115765] (-) TimerEvent: {}
+[4.216262] (-) TimerEvent: {}
+[4.316869] (-) TimerEvent: {}
+[4.417428] (-) TimerEvent: {}
+[4.518024] (-) TimerEvent: {}
+[4.618517] (-) TimerEvent: {}
+[4.719092] (-) TimerEvent: {}
+[4.819784] (-) TimerEvent: {}
+[4.920404] (-) TimerEvent: {}
+[5.020940] (-) TimerEvent: {}
+[5.121646] (-) TimerEvent: {}
+[5.222190] (-) TimerEvent: {}
+[5.322798] (-) TimerEvent: {}
+[5.423296] (-) TimerEvent: {}
+[5.524155] (-) TimerEvent: {}
+[5.624732] (-) TimerEvent: {}
+[5.725248] (-) TimerEvent: {}
+[5.825902] (-) TimerEvent: {}
+[5.926352] (-) TimerEvent: {}
+[6.026870] (-) TimerEvent: {}
+[6.127420] (-) TimerEvent: {}
+[6.228032] (-) TimerEvent: {}
+[6.328696] (-) TimerEvent: {}
+[6.429317] (-) TimerEvent: {}
+[6.530007] (-) TimerEvent: {}
+[6.630637] (-) TimerEvent: {}
+[6.731211] (-) TimerEvent: {}
+[6.831825] (-) TimerEvent: {}
+[6.932569] (-) TimerEvent: {}
+[7.033169] (-) TimerEvent: {}
+[7.133814] (-) TimerEvent: {}
+[7.234435] (-) TimerEvent: {}
+[7.335023] (-) TimerEvent: {}
+[7.436000] (-) TimerEvent: {}
+[7.536532] (-) TimerEvent: {}
+[7.636988] (-) TimerEvent: {}
+[7.737641] (-) TimerEvent: {}
+[7.838105] (-) TimerEvent: {}
+[7.938636] (-) TimerEvent: {}
+[8.039322] (-) TimerEvent: {}
+[8.139924] (-) TimerEvent: {}
+[8.240414] (-) TimerEvent: {}
+[8.340923] (-) TimerEvent: {}
+[8.441407] (-) TimerEvent: {}
+[8.541951] (-) TimerEvent: {}
+[8.642465] (-) TimerEvent: {}
+[8.743162] (-) TimerEvent: {}
+[8.843706] (-) TimerEvent: {}
+[8.944182] (-) TimerEvent: {}
+[9.044700] (-) TimerEvent: {}
+[9.145188] (-) TimerEvent: {}
+[9.245761] (-) TimerEvent: {}
+[9.346189] (-) TimerEvent: {}
+[9.446723] (-) TimerEvent: {}
+[9.547160] (-) TimerEvent: {}
+[9.647675] (-) TimerEvent: {}
+[9.748262] (-) TimerEvent: {}
+[9.848883] (-) TimerEvent: {}
+[9.949524] (-) TimerEvent: {}
+[10.050076] (-) TimerEvent: {}
+[10.150525] (-) TimerEvent: {}
+[10.251076] (-) TimerEvent: {}
+[10.351630] (-) TimerEvent: {}
+[10.452235] (-) TimerEvent: {}
+[10.552739] (-) TimerEvent: {}
+[10.653420] (-) TimerEvent: {}
+[10.754042] (-) TimerEvent: {}
+[10.854731] (-) TimerEvent: {}
+[10.955396] (-) TimerEvent: {}
+[11.056252] (-) TimerEvent: {}
+[11.157120] (-) TimerEvent: {}
+[11.257920] (-) TimerEvent: {}
+[11.358719] (-) TimerEvent: {}
+[11.459373] (-) TimerEvent: {}
+[11.560040] (-) TimerEvent: {}
+[11.660741] (-) TimerEvent: {}
+[11.761980] (-) TimerEvent: {}
+[11.863198] (-) TimerEvent: {}
+[11.964386] (-) TimerEvent: {}
+[12.065096] (-) TimerEvent: {}
+[12.165910] (-) TimerEvent: {}
+[12.266529] (-) TimerEvent: {}
+[12.367090] (-) TimerEvent: {}
+[12.467743] (-) TimerEvent: {}
+[12.568432] (-) TimerEvent: {}
+[12.669257] (-) TimerEvent: {}
+[12.770065] (-) TimerEvent: {}
+[12.870680] (-) TimerEvent: {}
+[12.971384] (-) TimerEvent: {}
+[13.071985] (-) TimerEvent: {}
+[13.172697] (-) TimerEvent: {}
+[13.273325] (-) TimerEvent: {}
+[13.373929] (-) TimerEvent: {}
+[13.474553] (-) TimerEvent: {}
+[13.575205] (-) TimerEvent: {}
+[13.676329] (-) TimerEvent: {}
+[13.776967] (-) TimerEvent: {}
+[13.877807] (-) TimerEvent: {}
+[13.978764] (-) TimerEvent: {}
+[14.079377] (-) TimerEvent: {}
+[14.179980] (-) TimerEvent: {}
+[14.280591] (-) TimerEvent: {}
+[14.381383] (-) TimerEvent: {}
+[14.481911] (-) TimerEvent: {}
+[14.582751] (-) TimerEvent: {}
+[14.684218] (-) TimerEvent: {}
+[14.784780] (-) TimerEvent: {}
+[14.885512] (-) TimerEvent: {}
+[14.986270] (-) TimerEvent: {}
+[15.087073] (-) TimerEvent: {}
+[15.188118] (-) TimerEvent: {}
+[15.328886] (-) TimerEvent: {}
+[15.434981] (-) TimerEvent: {}
+[15.535675] (-) TimerEvent: {}
+[15.636274] (-) TimerEvent: {}
+[15.736970] (-) TimerEvent: {}
+[15.837584] (-) TimerEvent: {}
+[15.938321] (-) TimerEvent: {}
+[16.039259] (-) TimerEvent: {}
+[16.139989] (-) TimerEvent: {}
+[16.240892] (-) TimerEvent: {}
+[16.341532] (-) TimerEvent: {}
+[16.442136] (-) TimerEvent: {}
+[16.542983] (-) TimerEvent: {}
+[16.643626] (-) TimerEvent: {}
+[16.744272] (-) TimerEvent: {}
+[16.845033] (-) TimerEvent: {}
+[16.945996] (-) TimerEvent: {}
+[17.046693] (-) TimerEvent: {}
+[17.147707] (-) TimerEvent: {}
+[17.248634] (-) TimerEvent: {}
+[17.349626] (-) TimerEvent: {}
+[17.450565] (-) TimerEvent: {}
+[17.551222] (-) TimerEvent: {}
+[17.651903] (-) TimerEvent: {}
+[17.752578] (-) TimerEvent: {}
+[17.853257] (-) TimerEvent: {}
+[17.953949] (-) TimerEvent: {}
+[18.054711] (-) TimerEvent: {}
+[18.155493] (-) TimerEvent: {}
+[18.256058] (-) TimerEvent: {}
+[18.356731] (-) TimerEvent: {}
+[18.457354] (-) TimerEvent: {}
+[18.558289] (-) TimerEvent: {}
+[18.658897] (-) TimerEvent: {}
+[18.759539] (-) TimerEvent: {}
+[18.860137] (-) TimerEvent: {}
+[18.960797] (-) TimerEvent: {}
+[19.061520] (-) TimerEvent: {}
+[19.162187] (-) TimerEvent: {}
+[19.262810] (-) TimerEvent: {}
+[19.363359] (-) TimerEvent: {}
+[19.463898] (-) TimerEvent: {}
+[19.564567] (-) TimerEvent: {}
+[19.665182] (-) TimerEvent: {}
+[19.765853] (-) TimerEvent: {}
+[19.866420] (-) TimerEvent: {}
+[19.967112] (-) TimerEvent: {}
+[20.067870] (-) TimerEvent: {}
+[20.168648] (-) TimerEvent: {}
+[20.269196] (-) TimerEvent: {}
+[20.369824] (-) TimerEvent: {}
+[20.470393] (-) TimerEvent: {}
+[20.571045] (-) TimerEvent: {}
+[20.671835] (-) TimerEvent: {}
+[20.772630] (-) TimerEvent: {}
+[20.873313] (-) TimerEvent: {}
+[20.973890] (-) TimerEvent: {}
+[21.074399] (-) TimerEvent: {}
+[21.175083] (-) TimerEvent: {}
+[21.275857] (-) TimerEvent: {}
+[21.376445] (-) TimerEvent: {}
+[21.477052] (-) TimerEvent: {}
+[21.577633] (-) TimerEvent: {}
+[21.678258] (-) TimerEvent: {}
+[21.778760] (-) TimerEvent: {}
+[21.879261] (-) TimerEvent: {}
+[21.979756] (-) TimerEvent: {}
+[22.080335] (-) TimerEvent: {}
+[22.180878] (-) TimerEvent: {}
+[22.281445] (-) TimerEvent: {}
+[22.381996] (-) TimerEvent: {}
+[22.482757] (-) TimerEvent: {}
+[22.583516] (-) TimerEvent: {}
+[22.684052] (-) TimerEvent: {}
+[22.784707] (-) TimerEvent: {}
+[22.885258] (-) TimerEvent: {}
+[22.985851] (-) TimerEvent: {}
+[23.086415] (-) TimerEvent: {}
+[23.186994] (-) TimerEvent: {}
+[23.287554] (-) TimerEvent: {}
+[23.388223] (-) TimerEvent: {}
+[23.488880] (-) TimerEvent: {}
+[23.589723] (-) TimerEvent: {}
+[23.690248] (-) TimerEvent: {}
+[23.790832] (-) TimerEvent: {}
+[23.891482] (-) TimerEvent: {}
+[23.992035] (-) TimerEvent: {}
+[24.092628] (-) TimerEvent: {}
+[24.193139] (-) TimerEvent: {}
+[24.293681] (-) TimerEvent: {}
+[24.394188] (-) TimerEvent: {}
+[24.494753] (-) TimerEvent: {}
+[24.595496] (-) TimerEvent: {}
+[24.696104] (-) TimerEvent: {}
+[24.796604] (-) TimerEvent: {}
+[24.897384] (-) TimerEvent: {}
+[24.998031] (-) TimerEvent: {}
+[25.073101] (tutorials_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KTestParamsCallback::TestParamsCallback()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[25.165311] (-) TimerEvent: {}
+[25.167733] (tutorials_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:19:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[25.168235] (tutorials_cpp) StderrLine: {'line': b'   19 |         \x1b[01;31m\x1b[K}\x1b[m\x1b[K\n'}
+[25.168470] (tutorials_cpp) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[25.168656] (tutorials_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Krcl_interfaces::msg::SetParametersResult TestParamsCallback::paramsCallback(const std::vector<rclcpp::Parameter>&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[25.171918] (tutorials_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:29:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[Kfor\x1b[m\x1b[K\xe2\x80\x99\n'}
+[25.172149] (tutorials_cpp) StderrLine: {'line': b'   29 |             \x1b[01;31m\x1b[Kfor\x1b[m\x1b[K (const auto &param: params) {\n'}
+[25.173837] (tutorials_cpp) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[25.173991] (tutorials_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:23:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kparam\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[25.176385] (tutorials_cpp) StderrLine: {'line': b'   23 | allback(\x1b[01;35m\x1b[Kconst std::vector<rclcpp::Parameter> &param\x1b[m\x1b[K)\n'}
+[25.177186] (tutorials_cpp) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[25.177339] (tutorials_cpp) StderrLine: {'line': b'\n'}
+[25.265528] (-) TimerEvent: {}
+[25.370850] (-) TimerEvent: {}
+[25.471577] (-) TimerEvent: {}
+[25.572278] (-) TimerEvent: {}
+[25.672932] (-) TimerEvent: {}
+[25.773602] (-) TimerEvent: {}
+[25.874285] (-) TimerEvent: {}
+[25.975077] (-) TimerEvent: {}
+[26.075810] (-) TimerEvent: {}
+[26.176476] (-) TimerEvent: {}
+[26.277236] (-) TimerEvent: {}
+[26.377769] (-) TimerEvent: {}
+[26.478538] (-) TimerEvent: {}
+[26.579282] (-) TimerEvent: {}
+[26.680054] (-) TimerEvent: {}
+[26.780634] (-) TimerEvent: {}
+[26.881276] (-) TimerEvent: {}
+[26.981945] (-) TimerEvent: {}
+[27.085596] (-) TimerEvent: {}
+[27.186265] (-) TimerEvent: {}
+[27.287061] (-) TimerEvent: {}
+[27.387754] (-) TimerEvent: {}
+[27.488374] (-) TimerEvent: {}
+[27.589008] (-) TimerEvent: {}
+[27.689624] (-) TimerEvent: {}
+[27.790350] (-) TimerEvent: {}
+[27.890971] (-) TimerEvent: {}
+[27.991549] (-) TimerEvent: {}
+[28.092203] (-) TimerEvent: {}
+[28.192824] (-) TimerEvent: {}
+[28.293516] (-) TimerEvent: {}
+[28.394248] (-) TimerEvent: {}
+[28.449673] (tutorials_cpp) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/params_callback.dir/build.make:76: CMakeFiles/params_callback.dir/src/params_callback.cpp.o] Error 1\n'}
+[28.456812] (tutorials_cpp) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/params_callback.dir/all] Error 2\n'}
+[28.463548] (tutorials_cpp) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[28.494520] (-) TimerEvent: {}
+[28.579546] (tutorials_cpp) CommandEnded: {'returncode': 2}
+[28.613700] (-) TimerEvent: {}
+[28.715572] (-) TimerEvent: {}
+[28.749746] (tutorials_cpp) JobEnded: {'identifier': 'tutorials_cpp', 'rc': 2}
+[28.762371] (-) EventReactorShutdown: {}

@@ -1,0 +1,23 @@
+[5.273s] Invoking command in '/home/arriz/ros2_ws/src/build/my_vehicle': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle/build --no-deps symlink_data
+[6.640s] running develop
+[7.171s] running egg_info
+[7.171s] creating my_vehicle.egg-info
+[7.175s] writing my_vehicle.egg-info/PKG-INFO
+[7.175s] writing dependency_links to my_vehicle.egg-info/dependency_links.txt
+[7.175s] writing entry points to my_vehicle.egg-info/entry_points.txt
+[7.176s] writing requirements to my_vehicle.egg-info/requires.txt
+[7.176s] writing top-level names to my_vehicle.egg-info/top_level.txt
+[7.177s] writing manifest file 'my_vehicle.egg-info/SOURCES.txt'
+[7.183s] reading manifest file 'my_vehicle.egg-info/SOURCES.txt'
+[7.186s] writing manifest file 'my_vehicle.egg-info/SOURCES.txt'
+[7.192s] running build_ext
+[7.193s] Creating /home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages/my-vehicle.egg-link (link to .)
+[7.196s] 
+[7.198s] Installed /home/arriz/ros2_ws/src/build/my_vehicle
+[7.198s] running symlink_data
+[7.199s] creating /home/arriz/ros2_ws/src/install/my_vehicle/share/ament_index
+[7.200s] creating /home/arriz/ros2_ws/src/install/my_vehicle/share/ament_index/resource_index
+[7.200s] creating /home/arriz/ros2_ws/src/install/my_vehicle/share/ament_index/resource_index/packages
+[7.201s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle/resource/my_vehicle -> /home/arriz/ros2_ws/src/install/my_vehicle/share/ament_index/resource_index/packages
+[7.206s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle/package.xml -> /home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle
+[7.326s] Invoked command in '/home/arriz/ros2_ws/src/build/my_vehicle' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle/build --no-deps symlink_data

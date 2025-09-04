@@ -1,0 +1,26 @@
+[0.741s] Invoking command in '/home/arriz/ros2_ws/src/build/my_robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/src/install/my_robot_controller:/home/arriz/ros2_ws/src/install/testing_robot:/home/arriz/ros2_ws/src/install/opencv_tests:/home/arriz/ros2_ws/src/install/my_vehicle_sim:/home/arriz/ros2_ws/src/install/my_vehicle:/home/arriz/ros2_ws/src/install/my_gazebo_sim:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/src/build/my_robot_bringup -- -j8 -l8
+[2.881s] -- Found ament_cmake: 1.3.9 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.882s] -- Configuring done
+[2.885s] -- Generating done
+[2.886s] -- Build files have been written to: /home/arriz/ros2_ws/src/build/my_robot_bringup
+[3.633s] Invoked command in '/home/arriz/ros2_ws/src/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/src/install/my_robot_controller:/home/arriz/ros2_ws/src/install/testing_robot:/home/arriz/ros2_ws/src/install/opencv_tests:/home/arriz/ros2_ws/src/install/my_vehicle_sim:/home/arriz/ros2_ws/src/install/my_vehicle:/home/arriz/ros2_ws/src/install/my_gazebo_sim:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/src/build/my_robot_bringup -- -j8 -l8
+[3.765s] Invoking command in '/home/arriz/ros2_ws/src/build/my_robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/src/install/my_robot_controller:/home/arriz/ros2_ws/src/install/testing_robot:/home/arriz/ros2_ws/src/install/opencv_tests:/home/arriz/ros2_ws/src/install/my_vehicle_sim:/home/arriz/ros2_ws/src/install/my_vehicle:/home/arriz/ros2_ws/src/install/my_gazebo_sim:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/src/build/my_robot_bringup
+[3.811s] -- Install configuration: ""
+[3.811s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/launch
+[3.812s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/launch/demo.launch.py
+[3.817s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/ament_index/resource_index/package_run_dependencies/my_robot_bringup
+[3.820s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/ament_index/resource_index/parent_prefix_path/my_robot_bringup
+[3.821s] -- Up-to-date: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.sh
+[3.821s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.dsv
+[3.821s] -- Up-to-date: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/environment/path.sh
+[3.822s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/environment/path.dsv
+[3.846s] -- Up-to-date: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/local_setup.bash
+[3.846s] -- Up-to-date: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/local_setup.sh
+[3.846s] -- Up-to-date: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/local_setup.zsh
+[3.847s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/local_setup.dsv
+[3.847s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.dsv
+[3.847s] -- Up-to-date: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/ament_index/resource_index/packages/my_robot_bringup
+[3.847s] -- Up-to-date: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/cmake/my_robot_bringupConfig.cmake
+[3.847s] -- Up-to-date: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/cmake/my_robot_bringupConfig-version.cmake
+[3.848s] -- Installing: /home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.xml
+[3.848s] Invoked command in '/home/arriz/ros2_ws/src/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/src/install/my_robot_controller:/home/arriz/ros2_ws/src/install/testing_robot:/home/arriz/ros2_ws/src/install/opencv_tests:/home/arriz/ros2_ws/src/install/my_vehicle_sim:/home/arriz/ros2_ws/src/install/my_vehicle:/home/arriz/ros2_ws/src/install/my_gazebo_sim:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/src/build/my_robot_bringup

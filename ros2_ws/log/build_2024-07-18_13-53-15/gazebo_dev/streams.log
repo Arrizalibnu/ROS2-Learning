@@ -1,0 +1,42 @@
+[0.025s] Invoking command in '/home/arriz/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_dev
+[0.236s] -- The C compiler identification is GNU 11.4.0
+[0.693s] -- The CXX compiler identification is GNU 11.4.0
+[1.131s] -- Detecting C compiler ABI info
+[1.318s] -- Detecting C compiler ABI info - done
+[1.328s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.329s] -- Detecting C compile features
+[1.329s] -- Detecting C compile features - done
+[1.337s] -- Detecting CXX compiler ABI info
+[1.574s] -- Detecting CXX compiler ABI info - done
+[1.585s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.586s] -- Detecting CXX compile features
+[1.586s] -- Detecting CXX compile features - done
+[1.602s] -- Found ament_cmake: 1.3.9 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.760s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.836s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.951s] -- Configuring done
+[1.954s] -- Generating done
+[1.956s] -- Build files have been written to: /home/arriz/ros2_ws/build/gazebo_dev
+[1.964s] Invoked command in '/home/arriz/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_dev
+[1.967s] Invoking command in '/home/arriz/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/gazebo_dev -- -j8 -l8
+[1.998s] Invoked command in '/home/arriz/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/gazebo_dev -- -j8 -l8
+[2.026s] Invoking command in '/home/arriz/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/gazebo_dev
+[2.032s] -- Install configuration: ""
+[2.032s] -- Execute custom install script
+[2.033s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/ament_index/resource_index/package_run_dependencies/gazebo_dev
+[2.041s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/ament_index/resource_index/parent_prefix_path/gazebo_dev
+[2.048s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/environment/ament_prefix_path.sh
+[2.055s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/environment/ament_prefix_path.dsv
+[2.062s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/environment/path.sh
+[2.069s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/environment/path.dsv
+[2.077s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/local_setup.bash
+[2.084s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/local_setup.sh
+[2.091s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/local_setup.zsh
+[2.099s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/local_setup.dsv
+[2.106s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.dsv
+[2.113s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/ament_index/resource_index/packages/gazebo_dev
+[2.120s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_dev-extras.cmake
+[2.127s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig.cmake
+[2.134s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig-version.cmake
+[2.142s] -- Symlinking: /home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.xml
+[2.153s] Invoked command in '/home/arriz/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/gazebo_dev

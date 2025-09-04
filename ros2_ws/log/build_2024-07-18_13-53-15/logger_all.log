@@ -1,0 +1,766 @@
+[0.153s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.153s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7ff73de3f6d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ff73dd802b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ff73dd802b0>>)
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.256s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/arriz/ros2_ws'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extensions ['ignore', 'ignore_ament_install']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extension 'ignore'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extension 'ignore_ament_install'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extensions ['colcon_pkg']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extension 'colcon_pkg'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extensions ['colcon_meta']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extension 'colcon_meta'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extensions ['ros']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extension 'ros'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extensions ['cmake', 'python']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extension 'cmake'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extension 'python'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extensions ['python_setup_py']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs) by extension 'python_setup_py'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extensions ['ignore', 'ignore_ament_install']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extension 'ignore'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extension 'ignore_ament_install'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extensions ['colcon_pkg']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extension 'colcon_pkg'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extensions ['colcon_meta']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extension 'colcon_meta'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extensions ['ros']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_dev) by extension 'ros'
+[0.271s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gazebo_ros_pkgs/gazebo_dev' with type 'ros.ament_cmake' and name 'gazebo_dev'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extension 'ignore_ament_install'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extensions ['colcon_pkg']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extension 'colcon_pkg'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extensions ['colcon_meta']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extension 'colcon_meta'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extensions ['ros']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_msgs) by extension 'ros'
+[0.272s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gazebo_ros_pkgs/gazebo_msgs' with type 'ros.ament_cmake' and name 'gazebo_msgs'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extensions ['ignore', 'ignore_ament_install']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extension 'ignore'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extension 'ignore_ament_install'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extensions ['colcon_pkg']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extension 'colcon_pkg'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extensions ['colcon_meta']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extension 'colcon_meta'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extensions ['ros']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_plugins) by extension 'ros'
+[0.274s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gazebo_ros_pkgs/gazebo_plugins' with type 'ros.ament_cmake' and name 'gazebo_plugins'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extension 'ignore'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extension 'ignore_ament_install'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extensions ['colcon_pkg']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extension 'colcon_pkg'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extensions ['colcon_meta']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extension 'colcon_meta'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extensions ['ros']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros) by extension 'ros'
+[0.277s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gazebo_ros_pkgs/gazebo_ros' with type 'ros.ament_cmake' and name 'gazebo_ros'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extension 'ignore_ament_install'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extensions ['colcon_pkg']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extension 'colcon_pkg'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extensions ['colcon_meta']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extension 'colcon_meta'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extensions ['ros']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extension 'ros'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extensions ['cmake', 'python']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extension 'cmake'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extension 'python'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extensions ['python_setup_py']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_control) by extension 'python_setup_py'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extension 'ignore_ament_install'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gazebo_ros_pkgs/gazebo_ros_pkgs) by extension 'ros'
+[0.278s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gazebo_ros_pkgs/gazebo_ros_pkgs' with type 'ros.ament_cmake' and name 'gazebo_ros_pkgs'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_gazebo_sim) by extension 'ros'
+[0.279s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_gazebo_sim' with type 'ros.ament_python' and name 'my_gazebo_sim'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ros'
+[0.280s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_controller' with type 'ros.ament_python' and name 'my_robot_controller'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extension 'ignore'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extension 'ignore_ament_install'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extensions ['colcon_pkg']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extension 'colcon_pkg'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extensions ['colcon_meta']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extension 'colcon_meta'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extensions ['ros']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/testing_robot) by extension 'ros'
+[0.281s] DEBUG:colcon.colcon_core.package_identification:Package 'src/testing_robot' with type 'ros.ament_python' and name 'testing_robot'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extension 'ros'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extensions ['cmake', 'python']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extension 'cmake'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extension 'python'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extensions ['python_setup_py']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv) by extension 'python_setup_py'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/cv_bridge) by extension 'ros'
+[0.282s] DEBUG:colcon.colcon_core.package_identification:Package 'src/vision_opencv/cv_bridge' with type 'ros.ament_cmake' and name 'cv_bridge'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extensions ['ignore', 'ignore_ament_install']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extension 'ignore'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extension 'ignore_ament_install'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extensions ['colcon_pkg']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extension 'colcon_pkg'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extensions ['colcon_meta']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extensions ['ros']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/image_geometry) by extension 'ros'
+[0.283s] DEBUG:colcon.colcon_core.package_identification:Package 'src/vision_opencv/image_geometry' with type 'ros.ament_cmake' and name 'image_geometry'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/opencv_tests) by extension 'ros'
+[0.284s] DEBUG:colcon.colcon_core.package_identification:Package 'src/vision_opencv/opencv_tests' with type 'ros.ament_python' and name 'opencv_tests'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_opencv/vision_opencv) by extension 'ros'
+[0.285s] DEBUG:colcon.colcon_core.package_identification:Package 'src/vision_opencv/vision_opencv' with type 'ros.ament_cmake' and name 'vision_opencv'
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.301s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Updating descriptor of package 'src/gazebo_ros_pkgs/gazebo_ros' from colcon.pkg: {'dependencies': ['Gazebo']}
+[0.301s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Updating descriptor of package 'src/gazebo_ros_pkgs/gazebo_plugins' from colcon.pkg: {'dependencies': ['Gazebo']}
+[0.302s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Updating descriptor of package 'src/gazebo_ros_pkgs/gazebo_dev' from colcon.pkg: {'dependencies': ['Gazebo']}
+[0.306s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.306s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.309s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/arriz/ros2_ws/install
+[0.310s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 278 installed packages in /opt/ros/humble
+[0.311s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.351s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'image_geometry' is in: /opt/ros/humble
+	'cv_bridge' is in: /opt/ros/humble
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding cv_bridge image_geometry
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_target' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'cv_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] DEBUG:colcon.colcon_core.verb:Building package 'cv_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/cv_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/cv_bridge', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/vision_opencv/cv_bridge', 'symlink_install': True, 'test_result_base': None}
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'cmake_target' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'cmake_clean_cache' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'cmake_clean_first' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'cmake_force_configure' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'ament_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'catkin_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_dev' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.353s] DEBUG:colcon.colcon_core.verb:Building package 'gazebo_dev' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/gazebo_dev', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/gazebo_dev', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev', 'symlink_install': True, 'test_result_base': None}
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'cmake_target' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'gazebo_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.353s] DEBUG:colcon.colcon_core.verb:Building package 'gazebo_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/gazebo_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/gazebo_msgs', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_target' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_clean_cache' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_clean_first' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'cmake_force_configure' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'ament_cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'catkin_cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'image_geometry' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.354s] DEBUG:colcon.colcon_core.verb:Building package 'image_geometry' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/image_geometry', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/image_geometry', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/vision_opencv/image_geometry', 'symlink_install': True, 'test_result_base': None}
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_target' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_clean_first' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_force_configure' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'ament_cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.354s] DEBUG:colcon.colcon_core.verb:Building package 'testing_robot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/testing_robot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/testing_robot', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/testing_robot', 'symlink_install': True, 'test_result_base': None}
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'cmake_target' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.355s] DEBUG:colcon.colcon_core.verb:Building package 'gazebo_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/gazebo_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/gazebo_ros', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros', 'symlink_install': True, 'test_result_base': None}
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_target' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_clean_cache' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_clean_first' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'cmake_force_configure' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'ament_cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'catkin_cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'opencv_tests' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.355s] DEBUG:colcon.colcon_core.verb:Building package 'opencv_tests' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/opencv_tests', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/opencv_tests', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/vision_opencv/opencv_tests', 'symlink_install': True, 'test_result_base': None}
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_target' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_clean_cache' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_clean_first' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'cmake_force_configure' from command line to 'False'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'ament_cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'catkin_cmake_args' from command line to 'None'
+[0.355s] Level 5:colcon.colcon_core.verb:set package 'vision_opencv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.355s] DEBUG:colcon.colcon_core.verb:Building package 'vision_opencv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/vision_opencv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/vision_opencv', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/vision_opencv/vision_opencv', 'symlink_install': True, 'test_result_base': None}
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'cmake_target' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'cmake_clean_cache' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'cmake_clean_first' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'cmake_force_configure' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'ament_cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'catkin_cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'gazebo_plugins' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.356s] DEBUG:colcon.colcon_core.verb:Building package 'gazebo_plugins' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/gazebo_plugins', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/gazebo_plugins', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_plugins', 'symlink_install': True, 'test_result_base': None}
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_target' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_clean_first' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_force_configure' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'ament_cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.356s] DEBUG:colcon.colcon_core.verb:Building package 'my_gazebo_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/my_gazebo_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/my_gazebo_sim', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/my_gazebo_sim', 'symlink_install': True, 'test_result_base': None}
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.356s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.356s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/my_robot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/my_robot_controller', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/my_robot_controller', 'symlink_install': True, 'test_result_base': None}
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'cmake_args' from command line to 'None'
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'cmake_target' from command line to 'None'
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.357s] Level 5:colcon.colcon_core.verb:set package 'gazebo_ros_pkgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.357s] DEBUG:colcon.colcon_core.verb:Building package 'gazebo_ros_pkgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/build/gazebo_ros_pkgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/install/gazebo_ros_pkgs', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros_pkgs', 'symlink_install': True, 'test_result_base': None}
+[0.357s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.358s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.358s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arriz/ros2_ws/src/vision_opencv/cv_bridge' with build type 'ament_cmake'
+[0.358s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arriz/ros2_ws/src/vision_opencv/cv_bridge'
+[0.362s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.362s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.362s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.365s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev' with build type 'ament_cmake'
+[0.365s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev'
+[0.366s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.366s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.369s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_msgs' with build type 'ament_cmake'
+[0.369s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_msgs'
+[0.369s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.370s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.372s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arriz/ros2_ws/src/vision_opencv/image_geometry' with build type 'ament_cmake'
+[0.373s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arriz/ros2_ws/src/vision_opencv/image_geometry'
+[0.373s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.373s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.376s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arriz/ros2_ws/src/testing_robot' with build type 'ament_python'
+[0.376s] Level 1:colcon.colcon_core.shell:create_environment_hook('testing_robot', 'ament_prefix_path')
+[0.376s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/hook/ament_prefix_path.ps1'
+[0.377s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/hook/ament_prefix_path.dsv'
+[0.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/hook/ament_prefix_path.sh'
+[0.380s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.380s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.388s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/cv_bridge': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/vision_opencv/cv_bridge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/cv_bridge
+[0.391s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_dev
+[0.395s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/gazebo_msgs': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_msgs
+[0.397s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/image_geometry': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/vision_opencv/image_geometry -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/image_geometry
+[0.645s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arriz/ros2_ws/src/testing_robot'
+[0.646s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.646s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.085s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/testing_robot/share/ament_index/resource_index/packages/testing_robot
+[1.085s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/testing_robot/share/testing_robot/package.xml
+[1.089s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/testing_robot': PYTHONPATH=/home/arriz/ros2_ws/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/testing_robot/build --no-deps symlink_data --force
+[1.796s] Level 1:colcon.colcon_core.shell:create_environment_hook('testing_robot', 'pythonpath_develop')
+[1.797s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/build/testing_robot/share/testing_robot/hook/pythonpath_develop.ps1'
+[1.798s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/testing_robot' returned '0': PYTHONPATH=/home/arriz/ros2_ws/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/testing_robot/build --no-deps symlink_data --force
+[1.800s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/build/testing_robot/share/testing_robot/hook/pythonpath_develop.dsv'
+[1.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/build/testing_robot/share/testing_robot/hook/pythonpath_develop.sh'
+[1.811s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/testing_robot' for CMake module files
+[1.811s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/testing_robot' for CMake config files
+[1.812s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/testing_robot/lib'
+[1.812s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/testing_robot/bin'
+[1.812s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/testing_robot/lib/pkgconfig/testing_robot.pc'
+[1.813s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages'
+[1.813s] Level 1:colcon.colcon_core.shell:create_environment_hook('testing_robot', 'pythonpath')
+[1.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/hook/pythonpath.ps1'
+[1.815s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/hook/pythonpath.dsv'
+[1.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/hook/pythonpath.sh'
+[1.822s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/testing_robot/bin'
+[1.822s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(testing_robot)
+[1.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/package.ps1'
+[1.826s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/package.dsv'
+[1.828s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/package.sh'
+[1.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/package.bash'
+[1.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/testing_robot/share/testing_robot/package.zsh'
+[1.839s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/testing_robot/share/colcon-core/packages/testing_robot)
+[2.330s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_dev
+[2.333s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/gazebo_dev -- -j8 -l8
+[2.364s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/gazebo_dev -- -j8 -l8
+[2.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/gazebo_dev
+[2.518s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gazebo_dev)
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev' for CMake module files
+[2.519s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/gazebo_dev
+[2.521s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev' for CMake config files
+[2.521s] Level 1:colcon.colcon_core.shell:create_environment_hook('gazebo_dev', 'cmake_prefix_path')
+[2.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/hook/cmake_prefix_path.ps1'
+[2.522s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/hook/cmake_prefix_path.dsv'
+[2.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/hook/cmake_prefix_path.sh'
+[2.523s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev/bin'
+[2.523s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev/lib/pkgconfig/gazebo_dev.pc'
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev/lib/python3.10/site-packages'
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev/bin'
+[2.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.ps1'
+[2.525s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.dsv'
+[2.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.sh'
+[2.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.bash'
+[2.527s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.zsh'
+[2.527s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/gazebo_dev/share/colcon-core/packages/gazebo_dev)
+[2.549s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gazebo_dev)
+[2.549s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev' for CMake module files
+[2.550s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev' for CMake config files
+[2.550s] Level 1:colcon.colcon_core.shell:create_environment_hook('gazebo_dev', 'cmake_prefix_path')
+[2.550s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/hook/cmake_prefix_path.ps1'
+[2.551s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/hook/cmake_prefix_path.dsv'
+[2.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/hook/cmake_prefix_path.sh'
+[2.552s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev/bin'
+[2.552s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev/lib/pkgconfig/gazebo_dev.pc'
+[2.552s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev/lib/python3.10/site-packages'
+[2.553s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_dev/bin'
+[2.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.ps1'
+[2.554s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.dsv'
+[2.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.sh'
+[2.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.bash'
+[2.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.zsh'
+[2.556s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/gazebo_dev/share/colcon-core/packages/gazebo_dev)
+[3.242s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/image_geometry' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/vision_opencv/image_geometry -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/image_geometry
+[3.244s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/image_geometry': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/image_geometry -- -j8 -l8
+[5.797s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/gazebo_msgs' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_msgs
+[5.799s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/gazebo_msgs': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/gazebo_msgs -- -j8 -l8
+[6.509s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/vision_opencv/cv_bridge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/cv_bridge
+[6.511s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/cv_bridge': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/cv_bridge -- -j8 -l8
+[15.606s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/image_geometry' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/image_geometry -- -j8 -l8
+[15.639s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/image_geometry': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/image_geometry
+[16.036s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(image_geometry)
+[16.037s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry' for CMake module files
+[16.037s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/image_geometry' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/image_geometry
+[16.038s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry' for CMake config files
+[16.039s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_geometry', 'cmake_prefix_path')
+[16.039s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.ps1'
+[16.040s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.dsv'
+[16.041s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.sh'
+[16.043s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/lib'
+[16.043s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_geometry', 'ld_library_path_lib')
+[16.043s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.ps1'
+[16.043s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.dsv'
+[16.044s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.sh'
+[16.044s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/bin'
+[16.044s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/lib/pkgconfig/image_geometry.pc'
+[16.045s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/lib/python3.10/site-packages'
+[16.045s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/bin'
+[16.046s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.ps1'
+[16.047s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.dsv'
+[16.048s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.sh'
+[16.048s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.bash'
+[16.049s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.zsh'
+[16.050s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/image_geometry/share/colcon-core/packages/image_geometry)
+[16.082s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(image_geometry)
+[16.083s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry' for CMake module files
+[16.083s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry' for CMake config files
+[16.084s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_geometry', 'cmake_prefix_path')
+[16.084s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.ps1'
+[16.085s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.dsv'
+[16.085s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/cmake_prefix_path.sh'
+[16.086s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/lib'
+[16.086s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_geometry', 'ld_library_path_lib')
+[16.086s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.ps1'
+[16.087s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.dsv'
+[16.087s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/hook/ld_library_path_lib.sh'
+[16.087s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/bin'
+[16.087s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/lib/pkgconfig/image_geometry.pc'
+[16.088s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/lib/python3.10/site-packages'
+[16.088s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/image_geometry/bin'
+[16.088s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.ps1'
+[16.090s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.dsv'
+[16.091s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.sh'
+[16.091s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.bash'
+[16.092s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/image_geometry/share/image_geometry/package.zsh'
+[16.093s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/image_geometry/share/colcon-core/packages/image_geometry)
+[29.417s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/cv_bridge -- -j8 -l8
+[29.797s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/cv_bridge': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/cv_bridge
+[30.900s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cv_bridge)
+[30.901s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge' for CMake module files
+[30.902s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge' for CMake config files
+[30.902s] Level 1:colcon.colcon_core.shell:create_environment_hook('cv_bridge', 'cmake_prefix_path')
+[30.903s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.ps1'
+[30.904s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.dsv'
+[30.905s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.sh'
+[30.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/cv_bridge
+[30.908s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/lib'
+[30.909s] Level 1:colcon.colcon_core.shell:create_environment_hook('cv_bridge', 'ld_library_path_lib')
+[30.910s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.ps1'
+[30.911s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.dsv'
+[30.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.sh'
+[30.912s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/bin'
+[30.912s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/lib/pkgconfig/cv_bridge.pc'
+[30.913s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/lib/python3.10/site-packages'
+[30.913s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/bin'
+[30.914s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.ps1'
+[30.914s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.dsv'
+[30.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.sh'
+[30.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.bash'
+[30.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.zsh'
+[30.916s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/cv_bridge/share/colcon-core/packages/cv_bridge)
+[30.983s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cv_bridge)
+[30.984s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge' for CMake module files
+[30.986s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge' for CMake config files
+[30.987s] Level 1:colcon.colcon_core.shell:create_environment_hook('cv_bridge', 'cmake_prefix_path')
+[30.987s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.ps1'
+[30.989s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.dsv'
+[30.990s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/cmake_prefix_path.sh'
+[30.990s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/lib'
+[30.991s] Level 1:colcon.colcon_core.shell:create_environment_hook('cv_bridge', 'ld_library_path_lib')
+[30.991s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.ps1'
+[30.992s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.dsv'
+[30.992s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/hook/ld_library_path_lib.sh'
+[30.992s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/bin'
+[30.993s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/lib/pkgconfig/cv_bridge.pc'
+[30.993s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/lib/python3.10/site-packages'
+[30.993s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/cv_bridge/bin'
+[30.994s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.ps1'
+[30.995s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.dsv'
+[30.995s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.sh'
+[30.996s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.bash'
+[30.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/cv_bridge/share/cv_bridge/package.zsh'
+[30.998s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/cv_bridge/share/colcon-core/packages/cv_bridge)
+[31.012s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arriz/ros2_ws/src/vision_opencv/vision_opencv' with build type 'ament_cmake'
+[31.013s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arriz/ros2_ws/src/vision_opencv/vision_opencv'
+[31.014s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[31.014s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[31.066s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arriz/ros2_ws/src/vision_opencv/opencv_tests' with build type 'ament_python'
+[31.066s] Level 1:colcon.colcon_core.shell:create_environment_hook('opencv_tests', 'ament_prefix_path')
+[31.067s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/hook/ament_prefix_path.ps1'
+[31.068s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/hook/ament_prefix_path.dsv'
+[31.070s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/hook/ament_prefix_path.sh'
+[31.071s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[31.072s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[32.971s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arriz/ros2_ws/src/vision_opencv/opencv_tests'
+[32.971s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[32.972s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[32.984s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/vision_opencv': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/arriz/ros2_ws/src/vision_opencv/vision_opencv -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/vision_opencv
+[34.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/opencv_tests': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/opencv_tests/build --no-deps symlink_data
+[35.514s] Level 1:colcon.colcon_core.shell:create_environment_hook('opencv_tests', 'pythonpath_develop')
+[35.514s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/build/opencv_tests/share/opencv_tests/hook/pythonpath_develop.ps1'
+[35.516s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/build/opencv_tests/share/opencv_tests/hook/pythonpath_develop.dsv'
+[35.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/build/opencv_tests/share/opencv_tests/hook/pythonpath_develop.sh'
+[35.517s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/opencv_tests' for CMake module files
+[35.520s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/opencv_tests' for CMake config files
+[35.521s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/opencv_tests/lib'
+[35.521s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/opencv_tests/bin'
+[35.521s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/opencv_tests/lib/pkgconfig/opencv_tests.pc'
+[35.522s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages'
+[35.522s] Level 1:colcon.colcon_core.shell:create_environment_hook('opencv_tests', 'pythonpath')
+[35.522s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/hook/pythonpath.ps1'
+[35.523s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/hook/pythonpath.dsv'
+[35.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/hook/pythonpath.sh'
+[35.519s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/opencv_tests' returned '0': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/opencv_tests/build --no-deps symlink_data
+[35.524s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/opencv_tests/bin'
+[35.524s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(opencv_tests)
+[35.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/package.ps1'
+[35.527s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/package.dsv'
+[35.528s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/package.sh'
+[35.529s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/package.bash'
+[35.530s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests/package.zsh'
+[35.531s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/opencv_tests/share/colcon-core/packages/opencv_tests)
+[37.075s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/vision_opencv' returned '0': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/arriz/ros2_ws/src/vision_opencv/vision_opencv -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/vision_opencv
+[37.076s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/vision_opencv': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/arriz/ros2_ws/build/vision_opencv -- -j8 -l8
+[37.236s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/vision_opencv' returned '0': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/arriz/ros2_ws/build/vision_opencv -- -j8 -l8
+[37.446s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/vision_opencv': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/arriz/ros2_ws/build/vision_opencv
+[37.897s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_opencv)
+[37.898s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv' for CMake module files
+[37.899s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv' for CMake config files
+[37.899s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_opencv', 'cmake_prefix_path')
+[37.900s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.ps1'
+[37.901s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.dsv'
+[37.902s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.sh'
+[37.903s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv/bin'
+[37.903s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv/lib/pkgconfig/vision_opencv.pc'
+[37.903s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv/lib/python3.10/site-packages'
+[37.903s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv/bin'
+[37.898s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/vision_opencv' returned '0': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/arriz/ros2_ws/build/vision_opencv
+[37.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.ps1'
+[37.905s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.dsv'
+[37.906s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.sh'
+[37.906s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.bash'
+[37.907s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.zsh'
+[37.907s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/vision_opencv/share/colcon-core/packages/vision_opencv)
+[38.130s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_opencv)
+[38.131s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv' for CMake module files
+[38.131s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv' for CMake config files
+[38.132s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_opencv', 'cmake_prefix_path')
+[38.132s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.ps1'
+[38.133s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.dsv'
+[38.134s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/hook/cmake_prefix_path.sh'
+[38.135s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv/bin'
+[38.135s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv/lib/pkgconfig/vision_opencv.pc'
+[38.135s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv/lib/python3.10/site-packages'
+[38.135s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/vision_opencv/bin'
+[38.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.ps1'
+[38.137s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.dsv'
+[38.137s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.sh'
+[38.138s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.bash'
+[38.138s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/vision_opencv/share/vision_opencv/package.zsh'
+[38.139s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/vision_opencv/share/colcon-core/packages/vision_opencv)
+[38.139s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arriz/ros2_ws/src/my_robot_controller' with build type 'ament_python'
+[38.143s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'ament_prefix_path')
+[38.144s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.ps1'
+[38.145s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.dsv'
+[38.146s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.sh'
+[38.151s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[38.151s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[39.358s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arriz/ros2_ws/src/my_robot_controller'
+[39.358s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[39.358s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[40.688s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/share/ament_index/resource_index/packages/my_robot_controller
+[40.688s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/package.xml
+[40.691s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller/draw_circle
+[40.692s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller/image_creator
+[40.692s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller/image_publisher
+[40.692s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller/image_subscriber
+[40.692s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller/image_viewer
+[40.692s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller/pose_subscriber
+[40.692s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller/test_node
+[40.692s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/arriz/ros2_ws/install/my_robot_controller/lib/my_robot_controller/turtle_controller
+[40.695s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/my_robot_controller': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/my_robot_controller/build --no-deps symlink_data --force
+[41.696s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'pythonpath_develop')
+[41.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/build/my_robot_controller/share/my_robot_controller/hook/pythonpath_develop.ps1'
+[41.698s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/my_robot_controller' returned '0': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/cv_bridge LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/build/my_robot_controller/build --no-deps symlink_data --force
+[41.699s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/build/my_robot_controller/share/my_robot_controller/hook/pythonpath_develop.dsv'
+[41.699s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/build/my_robot_controller/share/my_robot_controller/hook/pythonpath_develop.sh'
+[41.700s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/my_robot_controller' for CMake module files
+[41.701s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/my_robot_controller' for CMake config files
+[41.702s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/my_robot_controller/lib'
+[41.702s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/my_robot_controller/bin'
+[41.702s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/my_robot_controller/lib/pkgconfig/my_robot_controller.pc'
+[41.702s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages'
+[41.703s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'pythonpath')
+[41.703s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.ps1'
+[41.704s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.dsv'
+[41.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.sh'
+[41.704s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/my_robot_controller/bin'
+[41.704s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_controller)
+[41.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/package.ps1'
+[41.706s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/package.dsv'
+[41.707s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/package.sh'
+[41.708s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/package.bash'
+[41.708s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/my_robot_controller/share/my_robot_controller/package.zsh'
+[41.708s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/my_robot_controller/share/colcon-core/packages/my_robot_controller)
+[61.343s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/gazebo_msgs' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/gazebo_msgs -- -j8 -l8
+[61.837s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/gazebo_msgs': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/gazebo_msgs
+[66.464s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gazebo_msgs)
+[66.464s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs' for CMake module files
+[66.465s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/gazebo_msgs' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/gazebo_msgs
+[66.465s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs' for CMake config files
+[66.469s] Level 1:colcon.colcon_core.shell:create_environment_hook('gazebo_msgs', 'cmake_prefix_path')
+[66.469s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/cmake_prefix_path.ps1'
+[66.469s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/cmake_prefix_path.dsv'
+[66.470s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/cmake_prefix_path.sh'
+[66.470s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/lib'
+[66.470s] Level 1:colcon.colcon_core.shell:create_environment_hook('gazebo_msgs', 'ld_library_path_lib')
+[66.471s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/ld_library_path_lib.ps1'
+[66.471s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/ld_library_path_lib.dsv'
+[66.471s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/ld_library_path_lib.sh'
+[66.471s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/bin'
+[66.471s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/lib/pkgconfig/gazebo_msgs.pc'
+[66.472s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/lib/python3.10/site-packages'
+[66.472s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/bin'
+[66.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.ps1'
+[66.472s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.dsv'
+[66.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.sh'
+[66.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.bash'
+[66.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.zsh'
+[66.473s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/gazebo_msgs/share/colcon-core/packages/gazebo_msgs)
+[66.960s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gazebo_msgs)
+[66.960s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs' for CMake module files
+[66.961s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs' for CMake config files
+[66.964s] Level 1:colcon.colcon_core.shell:create_environment_hook('gazebo_msgs', 'cmake_prefix_path')
+[66.964s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/cmake_prefix_path.ps1'
+[66.965s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/cmake_prefix_path.dsv'
+[66.965s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/cmake_prefix_path.sh'
+[66.965s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/lib'
+[66.965s] Level 1:colcon.colcon_core.shell:create_environment_hook('gazebo_msgs', 'ld_library_path_lib')
+[66.966s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/ld_library_path_lib.ps1'
+[66.966s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/ld_library_path_lib.dsv'
+[66.966s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/hook/ld_library_path_lib.sh'
+[66.966s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/bin'
+[66.967s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/lib/pkgconfig/gazebo_msgs.pc'
+[66.967s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/lib/python3.10/site-packages'
+[66.967s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_msgs/bin'
+[66.967s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.ps1'
+[66.967s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.dsv'
+[66.968s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.sh'
+[66.968s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.bash'
+[66.968s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_msgs/share/gazebo_msgs/package.zsh'
+[66.968s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/gazebo_msgs/share/colcon-core/packages/gazebo_msgs)
+[66.969s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros' with build type 'ament_cmake'
+[66.969s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros'
+[66.969s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[66.969s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[67.060s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/build/gazebo_ros': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/gazebo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_ros
+[98.661s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/build/gazebo_ros' returned '1': AMENT_PREFIX_PATH=/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/gazebo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/arriz/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/gazebo_ros
+[98.671s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gazebo_ros)
+[98.671s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_ros' for CMake module files
+[98.672s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_ros' for CMake config files
+[98.672s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_ros/bin'
+[98.672s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_ros/lib/pkgconfig/gazebo_ros.pc'
+[98.672s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_ros/lib/python3.10/site-packages'
+[98.672s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/install/gazebo_ros/bin'
+[98.672s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_ros/share/gazebo_ros/package.ps1'
+[98.673s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/install/gazebo_ros/share/gazebo_ros/package.dsv'
+[98.673s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_ros/share/gazebo_ros/package.sh'
+[98.673s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_ros/share/gazebo_ros/package.bash'
+[98.673s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/install/gazebo_ros/share/gazebo_ros/package.zsh'
+[98.674s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/install/gazebo_ros/share/colcon-core/packages/gazebo_ros)
+[98.685s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[98.685s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[98.685s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[98.686s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[98.743s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[98.743s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[98.743s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[98.743s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[98.744s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[98.744s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[98.745s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arriz/ros2_ws/install/local_setup.ps1'
+[98.746s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arriz/ros2_ws/install/_local_setup_util_ps1.py'
+[98.748s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arriz/ros2_ws/install/setup.ps1'
+[98.749s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arriz/ros2_ws/install/local_setup.sh'
+[98.750s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arriz/ros2_ws/install/_local_setup_util_sh.py'
+[98.750s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arriz/ros2_ws/install/setup.sh'
+[98.752s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arriz/ros2_ws/install/local_setup.bash'
+[98.753s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arriz/ros2_ws/install/setup.bash'
+[98.754s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arriz/ros2_ws/install/local_setup.zsh'
+[98.754s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arriz/ros2_ws/install/setup.zsh'

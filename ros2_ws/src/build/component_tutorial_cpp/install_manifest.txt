@@ -1,0 +1,17 @@
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/lib/libmotor_controller_component.so
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/ament_index/resource_index/package_run_dependencies/component_tutorial_cpp
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/ament_index/resource_index/parent_prefix_path/component_tutorial_cpp
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/environment/ament_prefix_path.sh
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/environment/ament_prefix_path.dsv
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/environment/path.sh
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/environment/path.dsv
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/local_setup.bash
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/local_setup.sh
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/local_setup.zsh
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/local_setup.dsv
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/package.dsv
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/ament_index/resource_index/packages/component_tutorial_cpp
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/ament_index/resource_index/rclcpp_components/component_tutorial_cpp
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/cmake/component_tutorial_cppConfig.cmake
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/cmake/component_tutorial_cppConfig-version.cmake
+/home/arriz/ros2_ws/src/install/component_tutorial_cpp/share/component_tutorial_cpp/package.xml

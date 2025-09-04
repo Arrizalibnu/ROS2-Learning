@@ -1,0 +1,28 @@
+[6.634s] Invoking command in '/home/arriz/ros2_ws/src/build/tutorials_py': PYTHONPATH=/home/arriz/ros2_ws/src/build/tutorials_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/tutorials_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/tutorials_py/build --no-deps symlink_data
+[9.131s] running develop
+[10.158s] running egg_info
+[10.158s] creating tutorials_py.egg-info
+[10.159s] writing tutorials_py.egg-info/PKG-INFO
+[10.162s] writing dependency_links to tutorials_py.egg-info/dependency_links.txt
+[10.163s] writing entry points to tutorials_py.egg-info/entry_points.txt
+[10.163s] writing requirements to tutorials_py.egg-info/requires.txt
+[10.164s] writing top-level names to tutorials_py.egg-info/top_level.txt
+[10.164s] writing manifest file 'tutorials_py.egg-info/SOURCES.txt'
+[10.170s] reading manifest file 'tutorials_py.egg-info/SOURCES.txt'
+[10.176s] writing manifest file 'tutorials_py.egg-info/SOURCES.txt'
+[10.186s] running build_ext
+[10.187s] Creating /home/arriz/ros2_ws/src/install/tutorials_py/lib/python3.10/site-packages/tutorials-py.egg-link (link to .)
+[10.202s] Installing combined script to /home/arriz/ros2_ws/src/install/tutorials_py/lib/tutorials_py
+[10.203s] Installing node1 script to /home/arriz/ros2_ws/src/install/tutorials_py/lib/tutorials_py
+[10.203s] Installing node2 script to /home/arriz/ros2_ws/src/install/tutorials_py/lib/tutorials_py
+[10.204s] Installing node3 script to /home/arriz/ros2_ws/src/install/tutorials_py/lib/tutorials_py
+[10.204s] Installing params_callback script to /home/arriz/ros2_ws/src/install/tutorials_py/lib/tutorials_py
+[10.204s] 
+[10.204s] Installed /home/arriz/ros2_ws/src/build/tutorials_py
+[10.204s] running symlink_data
+[10.205s] creating /home/arriz/ros2_ws/src/install/tutorials_py/share/ament_index
+[10.205s] creating /home/arriz/ros2_ws/src/install/tutorials_py/share/ament_index/resource_index
+[10.205s] creating /home/arriz/ros2_ws/src/install/tutorials_py/share/ament_index/resource_index/packages
+[10.205s] symbolically linking /home/arriz/ros2_ws/src/build/tutorials_py/resource/tutorials_py -> /home/arriz/ros2_ws/src/install/tutorials_py/share/ament_index/resource_index/packages
+[10.207s] symbolically linking /home/arriz/ros2_ws/src/build/tutorials_py/package.xml -> /home/arriz/ros2_ws/src/install/tutorials_py/share/tutorials_py
+[10.365s] Invoked command in '/home/arriz/ros2_ws/src/build/tutorials_py' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/tutorials_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/tutorials_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/tutorials_py/build --no-deps symlink_data

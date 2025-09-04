@@ -1,0 +1,3 @@
+[console_scripts]
+multi_nodes_exec = multi_nodes_exec.multi_nodes_exec:main
+

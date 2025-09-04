@@ -1,0 +1,18 @@
+[8.343s] Invoking command in '/home/arriz/ros2_ws/src/build/my_vehicle': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle/build --no-deps symlink_data --force
+[11.422s] running develop
+[12.916s] running egg_info
+[12.916s] writing my_vehicle.egg-info/PKG-INFO
+[12.916s] writing dependency_links to my_vehicle.egg-info/dependency_links.txt
+[12.917s] writing entry points to my_vehicle.egg-info/entry_points.txt
+[12.917s] writing requirements to my_vehicle.egg-info/requires.txt
+[12.917s] writing top-level names to my_vehicle.egg-info/top_level.txt
+[12.947s] reading manifest file 'my_vehicle.egg-info/SOURCES.txt'
+[12.966s] writing manifest file 'my_vehicle.egg-info/SOURCES.txt'
+[12.984s] running build_ext
+[12.984s] Creating /home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages/my-vehicle.egg-link (link to .)
+[12.994s] 
+[12.994s] Installed /home/arriz/ros2_ws/src/build/my_vehicle
+[12.998s] running symlink_data
+[13.001s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle/resource/my_vehicle -> /home/arriz/ros2_ws/src/install/my_vehicle/share/ament_index/resource_index/packages
+[13.011s] symbolically linking /home/arriz/ros2_ws/src/build/my_vehicle/package.xml -> /home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle
+[13.164s] Invoked command in '/home/arriz/ros2_ws/src/build/my_vehicle' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle/build --no-deps symlink_data --force

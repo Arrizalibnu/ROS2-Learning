@@ -1,0 +1,89 @@
+[0.000000] (-) TimerEvent: {}
+[0.002916] (-) JobUnselected: {'identifier': 'my_gazebo_sim'}
+[0.003088] (-) JobUnselected: {'identifier': 'my_py_pkg'}
+[0.003193] (-) JobUnselected: {'identifier': 'my_robot_bringup'}
+[0.003282] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.003374] (-) JobUnselected: {'identifier': 'my_robot_interfaces'}
+[0.003486] (-) JobUnselected: {'identifier': 'my_vehicle'}
+[0.003589] (-) JobUnselected: {'identifier': 'my_vehicle_sim'}
+[0.003688] (-) JobUnselected: {'identifier': 'testing_robot'}
+[0.003775] (-) JobUnselected: {'identifier': 'tutorials_cpp'}
+[0.003868] (tutorials_py) JobQueued: {'identifier': 'tutorials_py', 'dependencies': OrderedDict()}
+[0.003972] (tutorials_py) JobStarted: {'identifier': 'tutorials_py'}
+[0.098711] (-) TimerEvent: {}
+[0.199322] (-) TimerEvent: {}
+[0.299874] (-) TimerEvent: {}
+[0.400642] (-) TimerEvent: {}
+[0.501299] (-) TimerEvent: {}
+[0.601967] (-) TimerEvent: {}
+[0.702713] (-) TimerEvent: {}
+[0.803289] (-) TimerEvent: {}
+[0.904101] (-) TimerEvent: {}
+[1.004965] (-) TimerEvent: {}
+[1.105517] (-) TimerEvent: {}
+[1.206098] (-) TimerEvent: {}
+[1.306760] (-) TimerEvent: {}
+[1.407496] (-) TimerEvent: {}
+[1.508157] (-) TimerEvent: {}
+[1.608749] (-) TimerEvent: {}
+[1.709312] (-) TimerEvent: {}
+[1.809862] (-) TimerEvent: {}
+[1.910501] (-) TimerEvent: {}
+[2.011043] (-) TimerEvent: {}
+[2.111648] (-) TimerEvent: {}
+[2.212230] (-) TimerEvent: {}
+[2.312732] (-) TimerEvent: {}
+[2.413352] (-) TimerEvent: {}
+[2.513942] (-) TimerEvent: {}
+[2.614575] (-) TimerEvent: {}
+[2.715150] (-) TimerEvent: {}
+[2.815732] (-) TimerEvent: {}
+[2.916330] (-) TimerEvent: {}
+[3.016894] (-) TimerEvent: {}
+[3.117466] (-) TimerEvent: {}
+[3.217956] (-) TimerEvent: {}
+[3.249823] (tutorials_py) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/tutorials_py', 'build', '--build-base', '/home/arriz/ros2_ws/build/tutorials_py/build', 'install', '--record', '/home/arriz/ros2_ws/build/tutorials_py/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/arriz/ros2_ws/src/tutorials_py', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arriz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arriz/ros2_ws/install/my_robot_interfaces/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/arriz', 'OLDPWD': '/home/arriz/ros2_ws/src/tutorials_py/tutorials_py', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arriz/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'arriz', 'NAME': 'MSI', 'WSL_INTEROP': '/run/WSL/376_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin:/mnt/c/Program Files/MongoDB/mongosh-2.3.8-win32-x64/bin:/mnt/c/Program Files/Amazon/AWSCLIV2/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/mnt/c/Program Files/GMT/bin:/mnt/c/Program Files/PHP:/mnt/c/Program Files/usbipd-win:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/arriz/ros2_ws/build/tutorials_py', 'TURTLEBOT3_MODEL': 'waffle', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arriz/ros2_ws/build/tutorials_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge', 'WSLENV': ''}, 'shell': False}
+[3.318255] (-) TimerEvent: {}
+[3.418885] (-) TimerEvent: {}
+[3.519448] (-) TimerEvent: {}
+[3.619990] (-) TimerEvent: {}
+[3.721101] (-) TimerEvent: {}
+[3.821916] (-) TimerEvent: {}
+[3.922580] (-) TimerEvent: {}
+[4.023102] (-) TimerEvent: {}
+[4.050274] (tutorials_py) StdoutLine: {'line': b'running egg_info\n'}
+[4.052584] (tutorials_py) StdoutLine: {'line': b'writing ../../build/tutorials_py/tutorials_py.egg-info/PKG-INFO\n'}
+[4.057083] (tutorials_py) StdoutLine: {'line': b'writing dependency_links to ../../build/tutorials_py/tutorials_py.egg-info/dependency_links.txt\n'}
+[4.057842] (tutorials_py) StdoutLine: {'line': b'writing entry points to ../../build/tutorials_py/tutorials_py.egg-info/entry_points.txt\n'}
+[4.058574] (tutorials_py) StdoutLine: {'line': b'writing requirements to ../../build/tutorials_py/tutorials_py.egg-info/requires.txt\n'}
+[4.059285] (tutorials_py) StdoutLine: {'line': b'writing top-level names to ../../build/tutorials_py/tutorials_py.egg-info/top_level.txt\n'}
+[4.074032] (tutorials_py) StdoutLine: {'line': b"reading manifest file '../../build/tutorials_py/tutorials_py.egg-info/SOURCES.txt'\n"}
+[4.076347] (tutorials_py) StdoutLine: {'line': b"writing manifest file '../../build/tutorials_py/tutorials_py.egg-info/SOURCES.txt'\n"}
+[4.077056] (tutorials_py) StdoutLine: {'line': b'running build\n'}
+[4.077401] (tutorials_py) StdoutLine: {'line': b'running build_py\n'}
+[4.081947] (tutorials_py) StdoutLine: {'line': b'copying tutorials_py/node1.py -> /home/arriz/ros2_ws/build/tutorials_py/build/lib/tutorials_py\n'}
+[4.082903] (tutorials_py) StdoutLine: {'line': b'copying tutorials_py/node2.py -> /home/arriz/ros2_ws/build/tutorials_py/build/lib/tutorials_py\n'}
+[4.083778] (tutorials_py) StdoutLine: {'line': b'copying tutorials_py/node3.py -> /home/arriz/ros2_ws/build/tutorials_py/build/lib/tutorials_py\n'}
+[4.085080] (tutorials_py) StdoutLine: {'line': b'running install\n'}
+[4.085766] (tutorials_py) StdoutLine: {'line': b'running install_lib\n'}
+[4.089317] (tutorials_py) StdoutLine: {'line': b'copying /home/arriz/ros2_ws/build/tutorials_py/build/lib/tutorials_py/node1.py -> /home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages/tutorials_py\n'}
+[4.089986] (tutorials_py) StdoutLine: {'line': b'copying /home/arriz/ros2_ws/build/tutorials_py/build/lib/tutorials_py/node2.py -> /home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages/tutorials_py\n'}
+[4.090219] (tutorials_py) StdoutLine: {'line': b'copying /home/arriz/ros2_ws/build/tutorials_py/build/lib/tutorials_py/node3.py -> /home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages/tutorials_py\n'}
+[4.092861] (tutorials_py) StdoutLine: {'line': b'byte-compiling /home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages/tutorials_py/node1.py to node1.cpython-310.pyc\n'}
+[4.094187] (tutorials_py) StdoutLine: {'line': b'byte-compiling /home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages/tutorials_py/node2.py to node2.cpython-310.pyc\n'}
+[4.095129] (tutorials_py) StdoutLine: {'line': b'byte-compiling /home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages/tutorials_py/node3.py to node3.cpython-310.pyc\n'}
+[4.095773] (tutorials_py) StdoutLine: {'line': b'running install_data\n'}
+[4.098773] (tutorials_py) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.105199] (tutorials_py) StdoutLine: {'line': b"removing '/home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages/tutorials_py-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[4.107811] (tutorials_py) StdoutLine: {'line': b'Copying ../../build/tutorials_py/tutorials_py.egg-info to /home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages/tutorials_py-0.0.0-py3.10.egg-info\n'}
+[4.113674] (tutorials_py) StdoutLine: {'line': b'running install_scripts\n'}
+[4.123216] (-) TimerEvent: {}
+[4.166437] (tutorials_py) StdoutLine: {'line': b'Installing node1 script to /home/arriz/ros2_ws/install/tutorials_py/lib/tutorials_py\n'}
+[4.168720] (tutorials_py) StdoutLine: {'line': b'Installing node2 script to /home/arriz/ros2_ws/install/tutorials_py/lib/tutorials_py\n'}
+[4.169319] (tutorials_py) StdoutLine: {'line': b'Installing node3 script to /home/arriz/ros2_ws/install/tutorials_py/lib/tutorials_py\n'}
+[4.169829] (tutorials_py) StdoutLine: {'line': b'Installing params_callback script to /home/arriz/ros2_ws/install/tutorials_py/lib/tutorials_py\n'}
+[4.171138] (tutorials_py) StdoutLine: {'line': b"writing list of installed files to '/home/arriz/ros2_ws/build/tutorials_py/install.log'\n"}
+[4.223701] (-) TimerEvent: {}
+[4.232152] (tutorials_py) CommandEnded: {'returncode': 0}
+[4.282443] (tutorials_py) JobEnded: {'identifier': 'tutorials_py', 'rc': 0}
+[4.285096] (-) EventReactorShutdown: {}

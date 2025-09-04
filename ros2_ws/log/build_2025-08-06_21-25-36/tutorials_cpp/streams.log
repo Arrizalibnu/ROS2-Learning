@@ -1,0 +1,61 @@
+[0.074s] Invoking command in '/home/arriz/ros2_ws/build/tutorials_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/tutorials_cpp -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/tutorials_cpp
+[1.689s] -- The C compiler identification is GNU 11.4.0
+[4.006s] -- The CXX compiler identification is GNU 11.4.0
+[5.948s] -- Detecting C compiler ABI info
+[6.752s] -- Detecting C compiler ABI info - done
+[6.771s] -- Check for working C compiler: /usr/bin/cc - skipped
+[7.042s] -- Detecting C compile features
+[7.063s] -- Detecting C compile features - done
+[7.085s] -- Detecting CXX compiler ABI info
+[7.940s] -- Detecting CXX compiler ABI info - done
+[7.967s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[7.968s] -- Detecting CXX compile features
+[7.970s] -- Detecting CXX compile features - done
+[8.051s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[8.718s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[9.150s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[9.973s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[10.023s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[10.078s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[10.209s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.317s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.604s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[10.624s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[10.790s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[10.852s] -- Looking for pthread.h
+[11.555s] -- Looking for pthread.h - found
+[11.555s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[12.009s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[12.012s] -- Found Threads: TRUE  
+[12.273s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[12.543s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[12.543s] -- Configured cppcheck include dirs: 
+[12.543s] -- Configured cppcheck exclude dirs and/or files: 
+[12.548s] -- Added test 'lint_cmake' to check CMake code style
+[12.553s] -- Added test 'uncrustify' to check C / C++ code style
+[12.553s] -- Configured uncrustify additional arguments: 
+[12.559s] -- Added test 'xmllint' to check XML markup files
+[12.568s] -- Configuring done
+[12.584s] -- Generating done
+[12.593s] -- Build files have been written to: /home/arriz/ros2_ws/build/tutorials_cpp
+[12.615s] Invoked command in '/home/arriz/ros2_ws/build/tutorials_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/tutorials_cpp -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/tutorials_cpp
+[12.625s] Invoking command in '/home/arriz/ros2_ws/build/tutorials_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/tutorials_cpp -- -j8 -l8
+[12.702s] Invoked command in '/home/arriz/ros2_ws/build/tutorials_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/tutorials_cpp -- -j8 -l8
+[12.730s] Invoking command in '/home/arriz/ros2_ws/build/tutorials_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/tutorials_cpp
+[12.748s] -- Install configuration: ""
+[12.751s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/package_run_dependencies/tutorials_cpp
+[12.752s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/parent_prefix_path/tutorials_cpp
+[12.756s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/ament_prefix_path.sh
+[12.757s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/ament_prefix_path.dsv
+[12.758s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/path.sh
+[12.758s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/path.dsv
+[12.759s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.bash
+[12.760s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.sh
+[12.760s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.zsh
+[12.761s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.dsv
+[12.762s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/package.dsv
+[12.764s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/packages/tutorials_cpp
+[12.764s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/cmake/tutorials_cppConfig.cmake
+[12.765s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/cmake/tutorials_cppConfig-version.cmake
+[12.766s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/package.xml
+[12.775s] Invoked command in '/home/arriz/ros2_ws/build/tutorials_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/tutorials_cpp

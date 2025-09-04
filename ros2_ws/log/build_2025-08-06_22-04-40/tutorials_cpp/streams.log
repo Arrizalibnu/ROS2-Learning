@@ -1,0 +1,26 @@
+[0.051s] Invoking command in '/home/arriz/ros2_ws/build/tutorials_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/tutorials_cpp -- -j8 -l8
+[0.550s] [35m[1mConsolidate compiler generated dependencies of target params_callback[0m
+[0.596s] [ 50%] [32mBuilding CXX object CMakeFiles/params_callback.dir/src/params_callback.cpp.o[0m
+[12.582s] [100%] [32m[1mLinking CXX executable params_callback[0m
+[13.579s] [100%] Built target params_callback
+[13.637s] Invoked command in '/home/arriz/ros2_ws/build/tutorials_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/tutorials_cpp -- -j8 -l8
+[13.687s] Invoking command in '/home/arriz/ros2_ws/build/tutorials_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/tutorials_cpp
+[13.715s] -- Install configuration: ""
+[13.722s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/lib/tutorials_cpp/params_callback
+[13.725s] -- Set runtime path of "/home/arriz/ros2_ws/install/tutorials_cpp/lib/tutorials_cpp/params_callback" to ""
+[13.726s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/package_run_dependencies/tutorials_cpp
+[13.726s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/parent_prefix_path/tutorials_cpp
+[13.728s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/ament_prefix_path.sh
+[13.729s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/ament_prefix_path.dsv
+[13.731s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/path.sh
+[13.731s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/path.dsv
+[13.733s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.bash
+[13.733s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.sh
+[13.733s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.zsh
+[13.734s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.dsv
+[13.736s] -- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/package.dsv
+[13.737s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/packages/tutorials_cpp
+[13.737s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/cmake/tutorials_cppConfig.cmake
+[13.737s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/cmake/tutorials_cppConfig-version.cmake
+[13.738s] -- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/package.xml
+[13.749s] Invoked command in '/home/arriz/ros2_ws/build/tutorials_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/build/tutorials_cpp

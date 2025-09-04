@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/multi_nodes_exec/multi_nodes_exec.egg-info
+writing ../../build/multi_nodes_exec/multi_nodes_exec.egg-info/PKG-INFO
+writing dependency_links to ../../build/multi_nodes_exec/multi_nodes_exec.egg-info/dependency_links.txt
+writing entry points to ../../build/multi_nodes_exec/multi_nodes_exec.egg-info/entry_points.txt
+writing requirements to ../../build/multi_nodes_exec/multi_nodes_exec.egg-info/requires.txt
+writing top-level names to ../../build/multi_nodes_exec/multi_nodes_exec.egg-info/top_level.txt
+writing manifest file '../../build/multi_nodes_exec/multi_nodes_exec.egg-info/SOURCES.txt'
+reading manifest file '../../build/multi_nodes_exec/multi_nodes_exec.egg-info/SOURCES.txt'
+writing manifest file '../../build/multi_nodes_exec/multi_nodes_exec.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/arriz/ros2_ws/build/multi_nodes_exec/build
+creating /home/arriz/ros2_ws/build/multi_nodes_exec/build/lib
+creating /home/arriz/ros2_ws/build/multi_nodes_exec/build/lib/multi_nodes_exec
+copying multi_nodes_exec/__init__.py -> /home/arriz/ros2_ws/build/multi_nodes_exec/build/lib/multi_nodes_exec
+copying multi_nodes_exec/multi_nodes_exec.py -> /home/arriz/ros2_ws/build/multi_nodes_exec/build/lib/multi_nodes_exec
+running install
+running install_lib
+creating /home/arriz/ros2_ws/install/multi_nodes_exec/lib/python3.10/site-packages/multi_nodes_exec
+copying /home/arriz/ros2_ws/build/multi_nodes_exec/build/lib/multi_nodes_exec/__init__.py -> /home/arriz/ros2_ws/install/multi_nodes_exec/lib/python3.10/site-packages/multi_nodes_exec
+copying /home/arriz/ros2_ws/build/multi_nodes_exec/build/lib/multi_nodes_exec/multi_nodes_exec.py -> /home/arriz/ros2_ws/install/multi_nodes_exec/lib/python3.10/site-packages/multi_nodes_exec
+byte-compiling /home/arriz/ros2_ws/install/multi_nodes_exec/lib/python3.10/site-packages/multi_nodes_exec/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/arriz/ros2_ws/install/multi_nodes_exec/lib/python3.10/site-packages/multi_nodes_exec/multi_nodes_exec.py to multi_nodes_exec.cpython-310.pyc
+running install_data
+creating /home/arriz/ros2_ws/install/multi_nodes_exec/share/ament_index
+creating /home/arriz/ros2_ws/install/multi_nodes_exec/share/ament_index/resource_index
+creating /home/arriz/ros2_ws/install/multi_nodes_exec/share/ament_index/resource_index/packages
+copying resource/multi_nodes_exec -> /home/arriz/ros2_ws/install/multi_nodes_exec/share/ament_index/resource_index/packages
+copying package.xml -> /home/arriz/ros2_ws/install/multi_nodes_exec/share/multi_nodes_exec
+running install_egg_info
+Copying ../../build/multi_nodes_exec/multi_nodes_exec.egg-info to /home/arriz/ros2_ws/install/multi_nodes_exec/lib/python3.10/site-packages/multi_nodes_exec-0.0.0-py3.10.egg-info
+running install_scripts
+Installing multi_nodes_exec script to /home/arriz/ros2_ws/install/multi_nodes_exec/lib/multi_nodes_exec
+writing list of installed files to '/home/arriz/ros2_ws/build/multi_nodes_exec/install.log'

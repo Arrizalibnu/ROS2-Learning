@@ -1,0 +1,1 @@
+/home/arriz/ros2_ws/src/my_gazebo_sim/launch/gazebo_launch.py

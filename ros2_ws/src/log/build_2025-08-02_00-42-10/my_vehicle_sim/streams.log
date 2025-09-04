@@ -1,0 +1,20 @@
+[8.287s] Invoking command in '/home/arriz/ros2_ws/src/my_vehicle_sim': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_vehicle_sim build --build-base /home/arriz/ros2_ws/src/build/my_vehicle_sim/build install --record /home/arriz/ros2_ws/src/build/my_vehicle_sim/install.log --single-version-externally-managed install_data
+[9.501s] running egg_info
+[9.501s] writing ../build/my_vehicle_sim/my_vehicle_sim.egg-info/PKG-INFO
+[9.502s] writing dependency_links to ../build/my_vehicle_sim/my_vehicle_sim.egg-info/dependency_links.txt
+[9.503s] writing entry points to ../build/my_vehicle_sim/my_vehicle_sim.egg-info/entry_points.txt
+[9.503s] writing requirements to ../build/my_vehicle_sim/my_vehicle_sim.egg-info/requires.txt
+[9.503s] writing top-level names to ../build/my_vehicle_sim/my_vehicle_sim.egg-info/top_level.txt
+[9.513s] reading manifest file '../build/my_vehicle_sim/my_vehicle_sim.egg-info/SOURCES.txt'
+[9.531s] writing manifest file '../build/my_vehicle_sim/my_vehicle_sim.egg-info/SOURCES.txt'
+[9.531s] running build
+[9.532s] running build_py
+[9.532s] running install
+[9.532s] running install_lib
+[9.533s] running install_data
+[9.546s] running install_egg_info
+[9.566s] removing '/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages/my_vehicle_sim-0.0.0-py3.10.egg-info' (and everything under it)
+[9.613s] Copying ../build/my_vehicle_sim/my_vehicle_sim.egg-info to /home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages/my_vehicle_sim-0.0.0-py3.10.egg-info
+[9.651s] running install_scripts
+[9.877s] writing list of installed files to '/home/arriz/ros2_ws/src/build/my_vehicle_sim/install.log'
+[10.077s] Invoked command in '/home/arriz/ros2_ws/src/my_vehicle_sim' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_vehicle_sim build --build-base /home/arriz/ros2_ws/src/build/my_vehicle_sim/build install --record /home/arriz/ros2_ws/src/build/my_vehicle_sim/install.log --single-version-externally-managed install_data

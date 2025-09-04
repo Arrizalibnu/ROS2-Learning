@@ -1,0 +1,12 @@
+[01m[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:[m[K In member function ‘[01m[Krcl_interfaces::msg::SetParametersResult TestParamsCallback::paramsCallback(const std::vector<rclcpp::Parameter>&)[m[K’:
+[01m[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:29:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kparams[m[K’ was not declared in this scope; did you mean ‘[01m[Kparam[m[K’?
+   29 |             for (const auto &param: [01;31m[Kparams[m[K) {
+      |                                     [01;31m[K^~~~~~[m[K
+      |                                     [32m[Kparam[m[K
+[01m[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:23:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kparam[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   23 | allback([01;35m[Kconst std::vector<rclcpp::Parameter> &param[m[K)
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/params_callback.dir/build.make:76: CMakeFiles/params_callback.dir/src/params_callback.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/params_callback.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

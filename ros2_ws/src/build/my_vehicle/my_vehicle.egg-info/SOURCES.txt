@@ -1,0 +1,12 @@
+package.xml
+setup.cfg
+setup.py
+my_vehicle/__init__.py
+my_vehicle.egg-info/PKG-INFO
+my_vehicle.egg-info/SOURCES.txt
+my_vehicle.egg-info/dependency_links.txt
+my_vehicle.egg-info/entry_points.txt
+my_vehicle.egg-info/requires.txt
+my_vehicle.egg-info/top_level.txt
+my_vehicle.egg-info/zip-safe
+resource/my_vehicle

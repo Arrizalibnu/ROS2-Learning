@@ -1,0 +1,24 @@
+[4.200s] Invoking command in '/home/arriz/ros2_ws/src/build/my_robot_controller': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_robot_controller/build --no-deps symlink_data
+[5.002s] running develop
+[5.414s] running egg_info
+[5.414s] writing my_robot_controller.egg-info/PKG-INFO
+[5.415s] writing dependency_links to my_robot_controller.egg-info/dependency_links.txt
+[5.416s] writing entry points to my_robot_controller.egg-info/entry_points.txt
+[5.417s] writing requirements to my_robot_controller.egg-info/requires.txt
+[5.417s] writing top-level names to my_robot_controller.egg-info/top_level.txt
+[5.423s] reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[5.425s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[5.428s] running build_ext
+[5.429s] Creating /home/arriz/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages/my-robot-controller.egg-link (link to .)
+[5.432s] Installing draw_circle script to /home/arriz/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.433s] Installing image_creator script to /home/arriz/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.434s] Installing image_publisher script to /home/arriz/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.435s] Installing image_subscriber script to /home/arriz/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.436s] Installing image_viewer script to /home/arriz/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.436s] Installing pose_subscriber script to /home/arriz/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.438s] Installing test_node script to /home/arriz/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.439s] Installing turtle_controller script to /home/arriz/ros2_ws/src/install/my_robot_controller/lib/my_robot_controller
+[5.440s] 
+[5.440s] Installed /home/arriz/ros2_ws/src/build/my_robot_controller
+[5.441s] running symlink_data
+[5.555s] Invoked command in '/home/arriz/ros2_ws/src/build/my_robot_controller' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_robot_controller/build --no-deps symlink_data

@@ -1,0 +1,180 @@
+[0.000000] (-) TimerEvent: {}
+[0.000936] (-) JobUnselected: {'identifier': 'my_gazebo_sim'}
+[0.001100] (-) JobUnselected: {'identifier': 'my_py_pkg'}
+[0.001192] (-) JobUnselected: {'identifier': 'my_robot_bringup'}
+[0.001279] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.001364] (-) JobUnselected: {'identifier': 'my_robot_interfaces'}
+[0.001452] (-) JobUnselected: {'identifier': 'my_vehicle'}
+[0.001539] (-) JobUnselected: {'identifier': 'my_vehicle_sim'}
+[0.001634] (-) JobUnselected: {'identifier': 'testing_robot'}
+[0.001735] (-) JobUnselected: {'identifier': 'tutorials_py'}
+[0.001830] (tutorials_cpp) JobQueued: {'identifier': 'tutorials_cpp', 'dependencies': OrderedDict()}
+[0.001925] (tutorials_cpp) JobStarted: {'identifier': 'tutorials_cpp'}
+[0.029447] (tutorials_cpp) JobProgress: {'identifier': 'tutorials_cpp', 'progress': 'cmake'}
+[0.032942] (tutorials_cpp) JobProgress: {'identifier': 'tutorials_cpp', 'progress': 'build'}
+[0.035860] (tutorials_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arriz/ros2_ws/build/tutorials_cpp', '--', '-j8', '-l8'], 'cwd': '/home/arriz/ros2_ws/build/tutorials_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'arriz'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arriz/ros2_ws/install/my_robot_interfaces/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/arriz'), ('OLDPWD', '/home/arriz/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arriz/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arriz'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/376_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin:/mnt/c/Program Files/MongoDB/mongosh-2.3.8-win32-x64/bin:/mnt/c/Program Files/Amazon/AWSCLIV2/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/mnt/c/Program Files/GMT/bin:/mnt/c/Program Files/PHP:/mnt/c/Program Files/usbipd-win:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/arriz/ros2_ws/build/tutorials_cpp'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.095658] (-) TimerEvent: {}
+[0.196199] (-) TimerEvent: {}
+[0.296922] (-) TimerEvent: {}
+[0.397544] (-) TimerEvent: {}
+[0.498276] (-) TimerEvent: {}
+[0.551929] (tutorials_cpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target params_callback\x1b[0m\n'}
+[0.597395] (tutorials_cpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/params_callback.dir/src/params_callback.cpp.o\x1b[0m\n'}
+[0.598391] (-) TimerEvent: {}
+[0.698887] (-) TimerEvent: {}
+[0.799858] (-) TimerEvent: {}
+[0.902147] (-) TimerEvent: {}
+[1.003102] (-) TimerEvent: {}
+[1.104171] (-) TimerEvent: {}
+[1.205185] (-) TimerEvent: {}
+[1.305910] (-) TimerEvent: {}
+[1.406574] (-) TimerEvent: {}
+[1.507170] (-) TimerEvent: {}
+[1.607806] (-) TimerEvent: {}
+[1.708456] (-) TimerEvent: {}
+[1.809082] (-) TimerEvent: {}
+[1.909743] (-) TimerEvent: {}
+[2.010581] (-) TimerEvent: {}
+[2.111215] (-) TimerEvent: {}
+[2.211964] (-) TimerEvent: {}
+[2.312632] (-) TimerEvent: {}
+[2.413262] (-) TimerEvent: {}
+[2.513998] (-) TimerEvent: {}
+[2.614794] (-) TimerEvent: {}
+[2.715700] (-) TimerEvent: {}
+[2.816646] (-) TimerEvent: {}
+[2.917354] (-) TimerEvent: {}
+[3.017853] (-) TimerEvent: {}
+[3.118389] (-) TimerEvent: {}
+[3.219086] (-) TimerEvent: {}
+[3.319574] (-) TimerEvent: {}
+[3.420138] (-) TimerEvent: {}
+[3.520784] (-) TimerEvent: {}
+[3.621416] (-) TimerEvent: {}
+[3.722061] (-) TimerEvent: {}
+[3.822760] (-) TimerEvent: {}
+[3.923434] (-) TimerEvent: {}
+[4.024079] (-) TimerEvent: {}
+[4.124667] (-) TimerEvent: {}
+[4.225274] (-) TimerEvent: {}
+[4.326016] (-) TimerEvent: {}
+[4.426662] (-) TimerEvent: {}
+[4.527303] (-) TimerEvent: {}
+[4.627969] (-) TimerEvent: {}
+[4.728702] (-) TimerEvent: {}
+[4.829409] (-) TimerEvent: {}
+[4.930246] (-) TimerEvent: {}
+[5.031106] (-) TimerEvent: {}
+[5.131786] (-) TimerEvent: {}
+[5.232560] (-) TimerEvent: {}
+[5.333166] (-) TimerEvent: {}
+[5.433833] (-) TimerEvent: {}
+[5.534393] (-) TimerEvent: {}
+[5.634993] (-) TimerEvent: {}
+[5.735680] (-) TimerEvent: {}
+[5.836385] (-) TimerEvent: {}
+[5.937085] (-) TimerEvent: {}
+[6.037774] (-) TimerEvent: {}
+[6.138460] (-) TimerEvent: {}
+[6.239063] (-) TimerEvent: {}
+[6.339769] (-) TimerEvent: {}
+[6.440422] (-) TimerEvent: {}
+[6.541140] (-) TimerEvent: {}
+[6.641800] (-) TimerEvent: {}
+[6.742542] (-) TimerEvent: {}
+[6.843082] (-) TimerEvent: {}
+[6.943793] (-) TimerEvent: {}
+[7.044392] (-) TimerEvent: {}
+[7.144932] (-) TimerEvent: {}
+[7.245511] (-) TimerEvent: {}
+[7.346148] (-) TimerEvent: {}
+[7.446867] (-) TimerEvent: {}
+[7.547410] (-) TimerEvent: {}
+[7.648044] (-) TimerEvent: {}
+[7.748688] (-) TimerEvent: {}
+[7.849216] (-) TimerEvent: {}
+[7.949865] (-) TimerEvent: {}
+[8.050490] (-) TimerEvent: {}
+[8.151130] (-) TimerEvent: {}
+[8.251849] (-) TimerEvent: {}
+[8.352601] (-) TimerEvent: {}
+[8.453535] (-) TimerEvent: {}
+[8.554352] (-) TimerEvent: {}
+[8.654922] (-) TimerEvent: {}
+[8.755529] (-) TimerEvent: {}
+[8.856132] (-) TimerEvent: {}
+[8.956767] (-) TimerEvent: {}
+[9.057440] (-) TimerEvent: {}
+[9.176654] (-) TimerEvent: {}
+[9.277566] (-) TimerEvent: {}
+[9.378151] (-) TimerEvent: {}
+[9.478792] (-) TimerEvent: {}
+[9.579364] (-) TimerEvent: {}
+[9.679893] (-) TimerEvent: {}
+[9.780509] (-) TimerEvent: {}
+[9.881112] (-) TimerEvent: {}
+[9.981689] (-) TimerEvent: {}
+[10.082537] (-) TimerEvent: {}
+[10.183249] (-) TimerEvent: {}
+[10.283900] (-) TimerEvent: {}
+[10.384548] (-) TimerEvent: {}
+[10.485128] (-) TimerEvent: {}
+[10.585846] (-) TimerEvent: {}
+[10.686446] (-) TimerEvent: {}
+[10.786981] (-) TimerEvent: {}
+[10.887605] (-) TimerEvent: {}
+[10.988411] (-) TimerEvent: {}
+[11.089091] (-) TimerEvent: {}
+[11.189766] (-) TimerEvent: {}
+[11.290497] (-) TimerEvent: {}
+[11.391204] (-) TimerEvent: {}
+[11.491799] (-) TimerEvent: {}
+[11.596619] (-) TimerEvent: {}
+[11.697401] (-) TimerEvent: {}
+[11.798422] (-) TimerEvent: {}
+[11.899085] (-) TimerEvent: {}
+[12.000206] (-) TimerEvent: {}
+[12.100829] (-) TimerEvent: {}
+[12.201464] (-) TimerEvent: {}
+[12.302264] (-) TimerEvent: {}
+[12.402964] (-) TimerEvent: {}
+[12.522567] (-) TimerEvent: {}
+[12.564864] (tutorials_cpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable params_callback\x1b[0m\n'}
+[12.622780] (-) TimerEvent: {}
+[12.723326] (-) TimerEvent: {}
+[12.823861] (-) TimerEvent: {}
+[12.924506] (-) TimerEvent: {}
+[13.025067] (-) TimerEvent: {}
+[13.125657] (-) TimerEvent: {}
+[13.226322] (-) TimerEvent: {}
+[13.326897] (-) TimerEvent: {}
+[13.427418] (-) TimerEvent: {}
+[13.528081] (-) TimerEvent: {}
+[13.580924] (tutorials_cpp) StdoutLine: {'line': b'[100%] Built target params_callback\n'}
+[13.628732] (-) TimerEvent: {}
+[13.636988] (tutorials_cpp) CommandEnded: {'returncode': 0}
+[13.648165] (tutorials_cpp) JobProgress: {'identifier': 'tutorials_cpp', 'progress': 'install'}
+[13.687967] (tutorials_cpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arriz/ros2_ws/build/tutorials_cpp'], 'cwd': '/home/arriz/ros2_ws/build/tutorials_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'arriz'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arriz/ros2_ws/install/my_robot_interfaces/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/arriz'), ('OLDPWD', '/home/arriz/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arriz/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arriz'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/376_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin:/mnt/c/Program Files/MongoDB/mongosh-2.3.8-win32-x64/bin:/mnt/c/Program Files/Amazon/AWSCLIV2/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/mnt/c/Program Files/GMT/bin:/mnt/c/Program Files/PHP:/mnt/c/Program Files/usbipd-win:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/arriz/ros2_ws/build/tutorials_cpp'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[13.716431] (tutorials_cpp) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.723371] (tutorials_cpp) StdoutLine: {'line': b'-- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/lib/tutorials_cpp/params_callback\n'}
+[13.727024] (tutorials_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/arriz/ros2_ws/install/tutorials_cpp/lib/tutorials_cpp/params_callback" to ""\n'}
+[13.727423] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/package_run_dependencies/tutorials_cpp\n'}
+[13.728062] (tutorials_cpp) StdoutLine: {'line': b'-- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/parent_prefix_path/tutorials_cpp\n'}
+[13.728802] (-) TimerEvent: {}
+[13.729815] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/ament_prefix_path.sh\n'}
+[13.730320] (tutorials_cpp) StdoutLine: {'line': b'-- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/ament_prefix_path.dsv\n'}
+[13.732928] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/path.sh\n'}
+[13.733164] (tutorials_cpp) StdoutLine: {'line': b'-- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/environment/path.dsv\n'}
+[13.734252] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.bash\n'}
+[13.734631] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.sh\n'}
+[13.735233] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.zsh\n'}
+[13.735483] (tutorials_cpp) StdoutLine: {'line': b'-- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/local_setup.dsv\n'}
+[13.737439] (tutorials_cpp) StdoutLine: {'line': b'-- Installing: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/package.dsv\n'}
+[13.738455] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/ament_index/resource_index/packages/tutorials_cpp\n'}
+[13.738791] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/cmake/tutorials_cppConfig.cmake\n'}
+[13.739274] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/cmake/tutorials_cppConfig-version.cmake\n'}
+[13.739662] (tutorials_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/arriz/ros2_ws/install/tutorials_cpp/share/tutorials_cpp/package.xml\n'}
+[13.749708] (tutorials_cpp) CommandEnded: {'returncode': 0}
+[13.829783] (-) TimerEvent: {}
+[13.838285] (tutorials_cpp) JobEnded: {'identifier': 'tutorials_cpp', 'rc': 0}
+[13.842721] (-) EventReactorShutdown: {}

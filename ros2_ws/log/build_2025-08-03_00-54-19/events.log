@@ -1,0 +1,150 @@
+[0.000000] (-) TimerEvent: {}
+[0.004406] (-) JobUnselected: {'identifier': 'my_gazebo_sim'}
+[0.004579] (-) JobUnselected: {'identifier': 'my_py_pkg'}
+[0.005219] (-) JobUnselected: {'identifier': 'my_robot_bringup'}
+[0.005436] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.005551] (-) JobUnselected: {'identifier': 'my_vehicle'}
+[0.005604] (-) JobUnselected: {'identifier': 'my_vehicle_sim'}
+[0.005697] (-) JobUnselected: {'identifier': 'testing_robot'}
+[0.005797] (my_robot_interfaces) JobQueued: {'identifier': 'my_robot_interfaces', 'dependencies': OrderedDict()}
+[0.005913] (my_robot_interfaces) JobStarted: {'identifier': 'my_robot_interfaces'}
+[0.051810] (my_robot_interfaces) JobProgress: {'identifier': 'my_robot_interfaces', 'progress': 'cmake'}
+[0.053735] (my_robot_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/arriz/ros2_ws/src/my_robot_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/install/my_robot_interfaces'], 'cwd': '/home/arriz/ros2_ws/build/my_robot_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'arriz'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{51855cb2-8cce-5362-8f54-464b92b32386}'), ('HOME', '/home/arriz'), ('OLDPWD', '/home/arriz/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arriz/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arriz'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/36856_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin:/mnt/c/Program Files/MongoDB/mongosh-2.3.8-win32-x64/bin:/mnt/c/Program Files/Amazon/AWSCLIV2/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/mnt/c/Program Files/GMT/bin:/mnt/c/Program Files/PHP:/mnt/c/Program Files/usbipd-win:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/mnt/c/Program Files/GMT/bin:/mnt/c/Program Files/PHP:/mnt/c/Program Files/MongoDB/mongosh-2.3.8-win32-x64/bin:/snap/bin'), ('WT_SESSION', '3197e149-8d13-4256-bdc5-c582e64c73ac'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/arriz/ros2_ws/build/my_robot_interfaces'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.098353] (-) TimerEvent: {}
+[0.199098] (-) TimerEvent: {}
+[0.299876] (-) TimerEvent: {}
+[0.400672] (-) TimerEvent: {}
+[0.501616] (-) TimerEvent: {}
+[0.602320] (-) TimerEvent: {}
+[0.703123] (-) TimerEvent: {}
+[0.803755] (-) TimerEvent: {}
+[0.904385] (-) TimerEvent: {}
+[1.005268] (-) TimerEvent: {}
+[1.106020] (-) TimerEvent: {}
+[1.206738] (-) TimerEvent: {}
+[1.307427] (-) TimerEvent: {}
+[1.408140] (-) TimerEvent: {}
+[1.460262] (my_robot_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.508544] (-) TimerEvent: {}
+[1.609341] (-) TimerEvent: {}
+[1.710134] (-) TimerEvent: {}
+[1.810808] (-) TimerEvent: {}
+[1.911539] (-) TimerEvent: {}
+[2.012371] (-) TimerEvent: {}
+[2.113156] (-) TimerEvent: {}
+[2.214125] (-) TimerEvent: {}
+[2.315333] (-) TimerEvent: {}
+[2.416103] (-) TimerEvent: {}
+[2.516877] (-) TimerEvent: {}
+[2.617594] (-) TimerEvent: {}
+[2.718345] (-) TimerEvent: {}
+[2.819133] (-) TimerEvent: {}
+[2.919787] (-) TimerEvent: {}
+[3.020531] (-) TimerEvent: {}
+[3.121359] (-) TimerEvent: {}
+[3.222193] (-) TimerEvent: {}
+[3.322952] (-) TimerEvent: {}
+[3.423823] (-) TimerEvent: {}
+[3.524947] (-) TimerEvent: {}
+[3.625811] (-) TimerEvent: {}
+[3.726712] (-) TimerEvent: {}
+[3.827519] (-) TimerEvent: {}
+[3.928314] (-) TimerEvent: {}
+[4.029176] (-) TimerEvent: {}
+[4.129945] (-) TimerEvent: {}
+[4.230583] (-) TimerEvent: {}
+[4.331310] (-) TimerEvent: {}
+[4.419250] (my_robot_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.431589] (-) TimerEvent: {}
+[4.532610] (-) TimerEvent: {}
+[4.633363] (-) TimerEvent: {}
+[4.734471] (-) TimerEvent: {}
+[4.835230] (-) TimerEvent: {}
+[4.935973] (-) TimerEvent: {}
+[5.036790] (-) TimerEvent: {}
+[5.137602] (-) TimerEvent: {}
+[5.238430] (-) TimerEvent: {}
+[5.339343] (-) TimerEvent: {}
+[5.439966] (-) TimerEvent: {}
+[5.540586] (-) TimerEvent: {}
+[5.641231] (-) TimerEvent: {}
+[5.741910] (-) TimerEvent: {}
+[5.842547] (-) TimerEvent: {}
+[5.943188] (-) TimerEvent: {}
+[6.043830] (-) TimerEvent: {}
+[6.093778] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[6.144113] (-) TimerEvent: {}
+[6.244924] (-) TimerEvent: {}
+[6.345689] (-) TimerEvent: {}
+[6.446475] (-) TimerEvent: {}
+[6.547137] (-) TimerEvent: {}
+[6.647836] (-) TimerEvent: {}
+[6.740037] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[6.748079] (-) TimerEvent: {}
+[6.757397] (my_robot_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[6.759765] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[6.762692] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[6.773425] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[6.848338] (-) TimerEvent: {}
+[6.949010] (-) TimerEvent: {}
+[7.049660] (-) TimerEvent: {}
+[7.150366] (-) TimerEvent: {}
+[7.251018] (-) TimerEvent: {}
+[7.351872] (-) TimerEvent: {}
+[7.404025] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[7.423783] (my_robot_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[7.424546] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[7.426244] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[7.452197] (-) TimerEvent: {}
+[7.539686] (my_robot_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.9 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[7.552500] (-) TimerEvent: {}
+[7.653334] (-) TimerEvent: {}
+[7.754115] (-) TimerEvent: {}
+[7.855033] (-) TimerEvent: {}
+[7.955695] (-) TimerEvent: {}
+[8.006632] (my_robot_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[8.056206] (-) TimerEvent: {}
+[8.156970] (-) TimerEvent: {}
+[8.257666] (-) TimerEvent: {}
+[8.358330] (-) TimerEvent: {}
+[8.397470] (my_robot_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[8.458580] (-) TimerEvent: {}
+[8.559223] (-) TimerEvent: {}
+[8.659856] (-) TimerEvent: {}
+[8.760466] (-) TimerEvent: {}
+[8.861125] (-) TimerEvent: {}
+[8.961786] (-) TimerEvent: {}
+[9.062433] (-) TimerEvent: {}
+[9.101473] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[9.132582] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[9.162735] (-) TimerEvent: {}
+[9.177534] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[9.263247] (-) TimerEvent: {}
+[9.281325] (my_robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.363537] (-) TimerEvent: {}
+[9.367589] (my_robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.463918] (-) TimerEvent: {}
+[9.564556] (-) TimerEvent: {}
+[9.666196] (-) TimerEvent: {}
+[9.736394] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[9.766474] (-) TimerEvent: {}
+[9.867198] (-) TimerEvent: {}
+[9.967977] (-) TimerEvent: {}
+[10.068665] (-) TimerEvent: {}
+[10.169322] (-) TimerEvent: {}
+[10.269908] (-) TimerEvent: {}
+[10.370622] (-) TimerEvent: {}
+[10.392814] (my_robot_interfaces) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:229 (message):\n'}
+[10.393712] (my_robot_interfaces) StderrLine: {'line': b'  Packages installing interfaces must include\n'}
+[10.393900] (my_robot_interfaces) StderrLine: {'line': b"  '<member_of_group>rosidl_interface_packages</member_of_group>' in their\n"}
+[10.394027] (my_robot_interfaces) StderrLine: {'line': b'  package.xml\n'}
+[10.394145] (my_robot_interfaces) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[10.394259] (my_robot_interfaces) StderrLine: {'line': b'  CMakeLists.txt:13 (rosidl_generate_interfaces)\n'}
+[10.394370] (my_robot_interfaces) StderrLine: {'line': b'\n'}
+[10.394486] (my_robot_interfaces) StderrLine: {'line': b'\x1b[0m\n'}
+[10.394604] (my_robot_interfaces) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[10.394732] (my_robot_interfaces) StdoutLine: {'line': b'See also "/home/arriz/ros2_ws/build/my_robot_interfaces/CMakeFiles/CMakeOutput.log".\n'}
+[10.414764] (my_robot_interfaces) CommandEnded: {'returncode': 1}
+[10.471032] (-) TimerEvent: {}
+[10.485854] (my_robot_interfaces) JobEnded: {'identifier': 'my_robot_interfaces', 'rc': 1}
+[10.497649] (-) EventReactorShutdown: {}

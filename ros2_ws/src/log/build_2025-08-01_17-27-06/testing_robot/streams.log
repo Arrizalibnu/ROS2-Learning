@@ -1,0 +1,20 @@
+[4.532s] Invoking command in '/home/arriz/ros2_ws/src/testing_robot': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/testing_robot build --build-base /home/arriz/ros2_ws/src/build/testing_robot/build install --record /home/arriz/ros2_ws/src/build/testing_robot/install.log --single-version-externally-managed install_data
+[5.335s] running egg_info
+[5.337s] writing ../build/testing_robot/testing_robot.egg-info/PKG-INFO
+[5.338s] writing dependency_links to ../build/testing_robot/testing_robot.egg-info/dependency_links.txt
+[5.339s] writing entry points to ../build/testing_robot/testing_robot.egg-info/entry_points.txt
+[5.339s] writing requirements to ../build/testing_robot/testing_robot.egg-info/requires.txt
+[5.339s] writing top-level names to ../build/testing_robot/testing_robot.egg-info/top_level.txt
+[5.351s] reading manifest file '../build/testing_robot/testing_robot.egg-info/SOURCES.txt'
+[5.356s] writing manifest file '../build/testing_robot/testing_robot.egg-info/SOURCES.txt'
+[5.358s] running build
+[5.358s] running build_py
+[5.358s] running install
+[5.360s] running install_lib
+[5.362s] running install_data
+[5.362s] running install_egg_info
+[5.369s] removing '/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages/testing_robot-0.0.0-py3.10.egg-info' (and everything under it)
+[5.371s] Copying ../build/testing_robot/testing_robot.egg-info to /home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages/testing_robot-0.0.0-py3.10.egg-info
+[5.374s] running install_scripts
+[5.437s] writing list of installed files to '/home/arriz/ros2_ws/src/build/testing_robot/install.log'
+[5.516s] Invoked command in '/home/arriz/ros2_ws/src/testing_robot' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/testing_robot build --build-base /home/arriz/ros2_ws/src/build/testing_robot/build install --record /home/arriz/ros2_ws/src/build/testing_robot/install.log --single-version-externally-managed install_data

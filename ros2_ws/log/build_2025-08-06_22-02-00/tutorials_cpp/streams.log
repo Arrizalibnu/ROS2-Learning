@@ -1,0 +1,16 @@
+[0.104s] Invoking command in '/home/arriz/ros2_ws/build/tutorials_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/tutorials_cpp -- -j8 -l8
+[1.083s] [35m[1mConsolidate compiler generated dependencies of target params_callback[0m
+[1.312s] [ 50%] [32mBuilding CXX object CMakeFiles/params_callback.dir/src/params_callback.cpp.o[0m
+[27.487s] [01m[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:[m[K In member function ‘[01m[Krcl_interfaces::msg::SetParametersResult TestParamsCallback::paramsCallback(const std::vector<rclcpp::Parameter>&)[m[K’:
+[27.496s] [01m[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:29:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kparams[m[K’ was not declared in this scope; did you mean ‘[01m[Kparam[m[K’?
+[27.496s]    29 |             for (const auto &param: [01;31m[Kparams[m[K) {
+[27.497s]       |                                     [01;31m[K^~~~~~[m[K
+[27.497s]       |                                     [32m[Kparam[m[K
+[27.497s] [01m[K/home/arriz/ros2_ws/src/tutorials_cpp/src/params_callback.cpp:23:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kparam[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[27.502s]    23 | allback([01;35m[Kconst std::vector<rclcpp::Parameter> &param[m[K)
+[27.503s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[27.503s] 
+[32.416s] gmake[2]: *** [CMakeFiles/params_callback.dir/build.make:76: CMakeFiles/params_callback.dir/src/params_callback.cpp.o] Error 1
+[32.421s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/params_callback.dir/all] Error 2
+[32.425s] gmake: *** [Makefile:146: all] Error 2
+[32.579s] Invoked command in '/home/arriz/ros2_ws/build/tutorials_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/build/tutorials_cpp -- -j8 -l8

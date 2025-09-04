@@ -1,0 +1,75 @@
+[0.000000] (-) TimerEvent: {}
+[0.000547] (-) JobUnselected: {'identifier': 'my_gazebo_sim'}
+[0.000654] (-) JobUnselected: {'identifier': 'my_py_pkg'}
+[0.000839] (-) JobUnselected: {'identifier': 'my_robot_bringup'}
+[0.000970] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.001269] (-) JobUnselected: {'identifier': 'my_robot_interfaces'}
+[0.001400] (-) JobUnselected: {'identifier': 'my_vehicle'}
+[0.001489] (-) JobUnselected: {'identifier': 'my_vehicle_sim'}
+[0.001589] (-) JobUnselected: {'identifier': 'testing_robot'}
+[0.001659] (-) JobUnselected: {'identifier': 'tutorials_cpp'}
+[0.001780] (-) JobUnselected: {'identifier': 'tutorials_py'}
+[0.001878] (actions_py) JobQueued: {'identifier': 'actions_py', 'dependencies': OrderedDict([('my_robot_interfaces', '/home/arriz/ros2_ws/install/my_robot_interfaces')])}
+[0.001934] (actions_py) JobStarted: {'identifier': 'actions_py'}
+[0.096925] (-) TimerEvent: {}
+[0.197473] (-) TimerEvent: {}
+[0.298143] (-) TimerEvent: {}
+[0.398762] (-) TimerEvent: {}
+[0.499406] (-) TimerEvent: {}
+[0.599956] (-) TimerEvent: {}
+[0.700655] (-) TimerEvent: {}
+[0.801384] (-) TimerEvent: {}
+[0.902109] (-) TimerEvent: {}
+[1.002767] (-) TimerEvent: {}
+[1.103516] (-) TimerEvent: {}
+[1.204146] (-) TimerEvent: {}
+[1.304810] (-) TimerEvent: {}
+[1.405442] (-) TimerEvent: {}
+[1.506144] (-) TimerEvent: {}
+[1.606779] (-) TimerEvent: {}
+[1.707430] (-) TimerEvent: {}
+[1.808109] (-) TimerEvent: {}
+[1.908651] (-) TimerEvent: {}
+[2.009214] (-) TimerEvent: {}
+[2.109952] (-) TimerEvent: {}
+[2.210546] (-) TimerEvent: {}
+[2.311117] (-) TimerEvent: {}
+[2.411825] (-) TimerEvent: {}
+[2.512470] (-) TimerEvent: {}
+[2.613086] (-) TimerEvent: {}
+[2.713602] (-) TimerEvent: {}
+[2.814218] (-) TimerEvent: {}
+[2.914686] (-) TimerEvent: {}
+[3.015271] (-) TimerEvent: {}
+[3.116350] (-) TimerEvent: {}
+[3.179709] (actions_py) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/actions_py', 'build', '--build-base', '/home/arriz/ros2_ws/build/actions_py/build', 'install', '--record', '/home/arriz/ros2_ws/build/actions_py/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/arriz/ros2_ws/src/actions_py', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arriz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arriz/ros2_ws/install/my_robot_interfaces/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/home/arriz/ros2_ws/install/cv_bridge/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/arriz', 'OLDPWD': '/home/arriz/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arriz/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'arriz', 'NAME': 'MSI', 'WSL_INTEROP': '/run/WSL/301_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files (x86)/Brackets/command:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin:/mnt/c/Program Files/MongoDB/mongosh-2.3.8-win32-x64/bin:/mnt/c/Program Files/Amazon/AWSCLIV2/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Program Files/Python38/Scripts:/mnt/c/Program Files/Python38:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/arriz/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/arriz/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/arriz/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/arriz/Documents/vcpkg-master:/mnt/c/Users/arriz/AppData/Roaming/npm:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.1/bin:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2024.1.1/bin:/mnt/c/Users/arriz/OneDrive/Desktop/Python379:/mnt/c/Users/arriz/OneDrive/Desktop/Python379/Scripts:/mnt/c/Program Files/GMT/bin:/mnt/c/Program Files/PHP:/mnt/c/Program Files/usbipd-win:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/arriz/ros2_ws/install/actions_py:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/arriz/ros2_ws/build/actions_py', 'TURTLEBOT3_MODEL': 'waffle', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arriz/ros2_ws/build/actions_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/actions_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/actions_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/tutorials_py/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/testing_robot/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_vehicle/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/my_gazebo_sim/lib/python3.10/site-packages:/home/arriz/ros2_ws/install/image_geometry/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/gazebo_msgs/local/lib/python3.10/dist-packages:/home/arriz/ros2_ws/install/cv_bridge/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/arriz/ros2_ws/install/my_robot_interfaces:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/tutorials_cpp:/home/arriz/ros2_ws/install/my_robot_bringup:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev:/home/arriz/ros2_ws/install/cv_bridge', 'WSLENV': ''}, 'shell': False}
+[3.216491] (-) TimerEvent: {}
+[3.317021] (-) TimerEvent: {}
+[3.417505] (-) TimerEvent: {}
+[3.518138] (-) TimerEvent: {}
+[3.618788] (-) TimerEvent: {}
+[3.719400] (-) TimerEvent: {}
+[3.819911] (-) TimerEvent: {}
+[3.827300] (actions_py) StdoutLine: {'line': b'running egg_info\n'}
+[3.828586] (actions_py) StdoutLine: {'line': b'writing ../../build/actions_py/actions_py.egg-info/PKG-INFO\n'}
+[3.830170] (actions_py) StdoutLine: {'line': b'writing dependency_links to ../../build/actions_py/actions_py.egg-info/dependency_links.txt\n'}
+[3.830812] (actions_py) StdoutLine: {'line': b'writing entry points to ../../build/actions_py/actions_py.egg-info/entry_points.txt\n'}
+[3.831288] (actions_py) StdoutLine: {'line': b'writing requirements to ../../build/actions_py/actions_py.egg-info/requires.txt\n'}
+[3.831925] (actions_py) StdoutLine: {'line': b'writing top-level names to ../../build/actions_py/actions_py.egg-info/top_level.txt\n'}
+[3.836527] (actions_py) StdoutLine: {'line': b"reading manifest file '../../build/actions_py/actions_py.egg-info/SOURCES.txt'\n"}
+[3.838313] (actions_py) StdoutLine: {'line': b"writing manifest file '../../build/actions_py/actions_py.egg-info/SOURCES.txt'\n"}
+[3.838718] (actions_py) StdoutLine: {'line': b'running build\n'}
+[3.838943] (actions_py) StdoutLine: {'line': b'running build_py\n'}
+[3.839408] (actions_py) StdoutLine: {'line': b'running install\n'}
+[3.840205] (actions_py) StdoutLine: {'line': b'running install_lib\n'}
+[3.843072] (actions_py) StdoutLine: {'line': b'running install_data\n'}
+[3.843386] (actions_py) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.848804] (actions_py) StdoutLine: {'line': b"removing '/home/arriz/ros2_ws/install/actions_py/lib/python3.10/site-packages/actions_py-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[3.850478] (actions_py) StdoutLine: {'line': b'Copying ../../build/actions_py/actions_py.egg-info to /home/arriz/ros2_ws/install/actions_py/lib/python3.10/site-packages/actions_py-0.0.0-py3.10.egg-info\n'}
+[3.853667] (actions_py) StdoutLine: {'line': b'running install_scripts\n'}
+[3.902480] (actions_py) StdoutLine: {'line': b'Installing count_until_server script to /home/arriz/ros2_ws/install/actions_py/lib/actions_py\n'}
+[3.903347] (actions_py) StdoutLine: {'line': b"writing list of installed files to '/home/arriz/ros2_ws/build/actions_py/install.log'\n"}
+[3.920194] (-) TimerEvent: {}
+[3.964033] (actions_py) CommandEnded: {'returncode': 0}
+[3.994887] (actions_py) JobEnded: {'identifier': 'actions_py', 'rc': 0}
+[3.998333] (-) EventReactorShutdown: {}

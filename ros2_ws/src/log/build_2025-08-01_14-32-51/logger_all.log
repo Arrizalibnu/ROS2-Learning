@@ -1,0 +1,389 @@
+[0.879s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.880s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f6456898130>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f6456984df0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f6456984df0>>)
+[1.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.506s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.506s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.506s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/arriz/ros2_ws/src'
+[1.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.508s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.508s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.509s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.609s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.610s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.610s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.611s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.611s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.612s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.612s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.613s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.613s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.614s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.614s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.614s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.615s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.615s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.615s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extensions ['ignore', 'ignore_ament_install']
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extension 'ignore'
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extension 'ignore_ament_install'
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extensions ['colcon_pkg']
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extension 'colcon_pkg'
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extensions ['colcon_meta']
+[1.616s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extension 'colcon_meta'
+[1.617s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extensions ['ros']
+[1.617s] Level 1:colcon.colcon_core.package_identification:_identify(my_gazebo_sim) by extension 'ros'
+[1.637s] DEBUG:colcon.colcon_core.package_identification:Package 'my_gazebo_sim' with type 'ros.ament_python' and name 'my_gazebo_sim'
+[1.638s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[1.638s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extension 'ignore'
+[1.638s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extension 'ignore_ament_install'
+[1.639s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extensions ['colcon_pkg']
+[1.639s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extension 'colcon_pkg'
+[1.639s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extensions ['colcon_meta']
+[1.639s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extension 'colcon_meta'
+[1.639s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extensions ['ros']
+[1.639s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_bringup) by extension 'ros'
+[1.641s] DEBUG:colcon.colcon_core.package_identification:Package 'my_robot_bringup' with type 'ros.ament_cmake' and name 'my_robot_bringup'
+[1.642s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[1.642s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'ignore'
+[1.643s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'ignore_ament_install'
+[1.643s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extensions ['colcon_pkg']
+[1.643s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'colcon_pkg'
+[1.643s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extensions ['colcon_meta']
+[1.643s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'colcon_meta'
+[1.643s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extensions ['ros']
+[1.643s] Level 1:colcon.colcon_core.package_identification:_identify(my_robot_controller) by extension 'ros'
+[1.648s] DEBUG:colcon.colcon_core.package_identification:Package 'my_robot_controller' with type 'ros.ament_python' and name 'my_robot_controller'
+[1.649s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extensions ['ignore', 'ignore_ament_install']
+[1.650s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extension 'ignore'
+[1.650s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extension 'ignore_ament_install'
+[1.651s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extensions ['colcon_pkg']
+[1.651s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extension 'colcon_pkg'
+[1.652s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extensions ['colcon_meta']
+[1.652s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extension 'colcon_meta'
+[1.652s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extensions ['ros']
+[1.653s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle) by extension 'ros'
+[1.655s] DEBUG:colcon.colcon_core.package_identification:Package 'my_vehicle' with type 'ros.ament_python' and name 'my_vehicle'
+[1.656s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extensions ['ignore', 'ignore_ament_install']
+[1.656s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extension 'ignore'
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extension 'ignore_ament_install'
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extensions ['colcon_pkg']
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extension 'colcon_pkg'
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extensions ['colcon_meta']
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extension 'colcon_meta'
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extensions ['ros']
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(my_vehicle_sim) by extension 'ros'
+[1.660s] DEBUG:colcon.colcon_core.package_identification:Package 'my_vehicle_sim' with type 'ros.ament_python' and name 'my_vehicle_sim'
+[1.660s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extensions ['ignore', 'ignore_ament_install']
+[1.660s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extension 'ignore'
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extension 'ignore_ament_install'
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extensions ['colcon_pkg']
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extension 'colcon_pkg'
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extensions ['colcon_meta']
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extension 'colcon_meta'
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extensions ['ros']
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(testing_robot) by extension 'ros'
+[1.664s] DEBUG:colcon.colcon_core.package_identification:Package 'testing_robot' with type 'ros.ament_python' and name 'testing_robot'
+[1.664s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.664s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.664s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.664s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.665s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.804s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.805s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.838s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 13 installed packages in /home/arriz/ros2_ws/install
+[1.844s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 271 installed packages in /opt/ros/humble
+[1.850s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_args' from command line to 'None'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_target' from command line to 'None'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_clean_first' from command line to 'False'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'cmake_force_configure' from command line to 'False'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'ament_cmake_args' from command line to 'None'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[2.083s] Level 5:colcon.colcon_core.verb:set package 'my_gazebo_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.084s] DEBUG:colcon.colcon_core.verb:Building package 'my_gazebo_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/src/build/my_gazebo_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/src/install/my_gazebo_sim', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/my_gazebo_sim', 'symlink_install': False, 'test_result_base': None}
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_args' from command line to 'None'
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_target' from command line to 'None'
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[2.085s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.085s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/src/build/my_robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/src/install/my_robot_bringup', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/my_robot_bringup', 'symlink_install': False, 'test_result_base': None}
+[2.086s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_args' from command line to 'None'
+[2.086s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target' from command line to 'None'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[2.087s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.087s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/src/build/my_robot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/src/install/my_robot_controller', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/my_robot_controller', 'symlink_install': False, 'test_result_base': None}
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'cmake_args' from command line to 'None'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'cmake_target' from command line to 'None'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'cmake_clean_cache' from command line to 'False'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'cmake_clean_first' from command line to 'False'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'cmake_force_configure' from command line to 'False'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'ament_cmake_args' from command line to 'None'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'catkin_cmake_args' from command line to 'None'
+[2.088s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.088s] DEBUG:colcon.colcon_core.verb:Building package 'my_vehicle' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/src/build/my_vehicle', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/src/install/my_vehicle', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/my_vehicle', 'symlink_install': False, 'test_result_base': None}
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'cmake_args' from command line to 'None'
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'cmake_target' from command line to 'None'
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'cmake_clean_first' from command line to 'False'
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'cmake_force_configure' from command line to 'False'
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'ament_cmake_args' from command line to 'None'
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[2.089s] Level 5:colcon.colcon_core.verb:set package 'my_vehicle_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.089s] DEBUG:colcon.colcon_core.verb:Building package 'my_vehicle_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/src/build/my_vehicle_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/src/install/my_vehicle_sim', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/my_vehicle_sim', 'symlink_install': False, 'test_result_base': None}
+[2.090s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_args' from command line to 'None'
+[2.090s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_target' from command line to 'None'
+[2.090s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.090s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_clean_cache' from command line to 'False'
+[2.090s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_clean_first' from command line to 'False'
+[2.090s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'cmake_force_configure' from command line to 'False'
+[2.090s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'ament_cmake_args' from command line to 'None'
+[2.091s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'catkin_cmake_args' from command line to 'None'
+[2.091s] Level 5:colcon.colcon_core.verb:set package 'testing_robot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.091s] DEBUG:colcon.colcon_core.verb:Building package 'testing_robot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arriz/ros2_ws/src/build/testing_robot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arriz/ros2_ws/src/install/testing_robot', 'merge_install': False, 'path': '/home/arriz/ros2_ws/src/testing_robot', 'symlink_install': False, 'test_result_base': None}
+[2.091s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.095s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.096s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arriz/ros2_ws/src/my_gazebo_sim' with build type 'ament_python'
+[2.097s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_gazebo_sim', 'ament_prefix_path')
+[2.115s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.116s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/hook/ament_prefix_path.ps1'
+[2.124s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/hook/ament_prefix_path.dsv'
+[2.127s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/hook/ament_prefix_path.sh'
+[2.131s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.131s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.142s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arriz/ros2_ws/src/my_robot_bringup' with build type 'ament_cmake'
+[2.142s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arriz/ros2_ws/src/my_robot_bringup'
+[2.143s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.143s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.154s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arriz/ros2_ws/src/my_robot_controller' with build type 'ament_python'
+[2.155s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'ament_prefix_path')
+[2.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.ps1'
+[2.158s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.dsv'
+[2.159s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.sh'
+[2.160s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.160s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.169s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arriz/ros2_ws/src/my_vehicle' with build type 'ament_python'
+[2.171s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_vehicle', 'ament_prefix_path')
+[2.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/hook/ament_prefix_path.ps1'
+[2.175s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/hook/ament_prefix_path.dsv'
+[2.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/hook/ament_prefix_path.sh'
+[2.178s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.178s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.189s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arriz/ros2_ws/src/my_vehicle_sim' with build type 'ament_python'
+[2.189s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_vehicle_sim', 'ament_prefix_path')
+[2.190s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/hook/ament_prefix_path.ps1'
+[2.193s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/hook/ament_prefix_path.dsv'
+[2.194s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/hook/ament_prefix_path.sh'
+[2.196s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.196s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.208s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arriz/ros2_ws/src/testing_robot' with build type 'ament_python'
+[2.208s] Level 1:colcon.colcon_core.shell:create_environment_hook('testing_robot', 'ament_prefix_path')
+[2.209s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/hook/ament_prefix_path.ps1'
+[2.212s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/hook/ament_prefix_path.dsv'
+[2.214s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/hook/ament_prefix_path.sh'
+[2.215s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.215s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.916s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arriz/ros2_ws/src/my_gazebo_sim'
+[2.917s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.917s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.932s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/build/my_robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/my_robot_bringup -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/src/install/my_robot_bringup
+[3.762s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arriz/ros2_ws/src/my_robot_controller'
+[3.763s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.763s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.776s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arriz/ros2_ws/src/my_vehicle'
+[4.777s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.777s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.649s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arriz/ros2_ws/src/my_vehicle_sim'
+[5.650s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.651s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.595s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arriz/ros2_ws/src/testing_robot'
+[6.596s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.596s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.828s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/build/my_vehicle': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle/build
+[8.847s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/build/testing_robot': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/testing_robot/build
+[8.858s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/build/my_gazebo_sim': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/my_gazebo_sim/build
+[8.870s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/build/my_robot_controller': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/my_robot_controller/build
+[8.893s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/build/my_vehicle_sim': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle_sim/build
+[11.218s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/build/my_gazebo_sim' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/my_gazebo_sim/build
+[11.230s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/my_gazebo_sim': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_gazebo_sim build --build-base /home/arriz/ros2_ws/src/build/my_gazebo_sim/build install --record /home/arriz/ros2_ws/src/build/my_gazebo_sim/install.log --single-version-externally-managed install_data --force
+[11.251s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/build/testing_robot' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/testing_robot/build
+[11.259s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/testing_robot': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/testing_robot build --build-base /home/arriz/ros2_ws/src/build/testing_robot/build install --record /home/arriz/ros2_ws/src/build/testing_robot/install.log --single-version-externally-managed install_data --force
+[11.342s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/build/my_vehicle' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle/build
+[11.350s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/my_vehicle': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_vehicle build --build-base /home/arriz/ros2_ws/src/build/my_vehicle/build install --record /home/arriz/ros2_ws/src/build/my_vehicle/install.log --single-version-externally-managed install_data --force
+[11.356s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/build/my_robot_controller' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/my_robot_controller/build
+[11.361s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/my_robot_controller': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_robot_controller build --build-base /home/arriz/ros2_ws/src/build/my_robot_controller/build install --record /home/arriz/ros2_ws/src/build/my_robot_controller/install.log --single-version-externally-managed install_data --force
+[11.371s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/build/my_vehicle_sim' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle_sim/build
+[11.375s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/my_vehicle_sim': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_vehicle_sim build --build-base /home/arriz/ros2_ws/src/build/my_vehicle_sim/build install --record /home/arriz/ros2_ws/src/build/my_vehicle_sim/install.log --single-version-externally-managed install_data --force
+[12.873s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/testing_robot' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/testing_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/testing_robot build --build-base /home/arriz/ros2_ws/src/build/testing_robot/build install --record /home/arriz/ros2_ws/src/build/testing_robot/install.log --single-version-externally-managed install_data --force
+[12.908s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/testing_robot' for CMake module files
+[12.910s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/testing_robot' for CMake config files
+[12.916s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/testing_robot/lib'
+[12.919s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/testing_robot/bin'
+[12.920s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/testing_robot/lib/pkgconfig/testing_robot.pc'
+[12.921s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/testing_robot/lib/python3.10/site-packages'
+[12.921s] Level 1:colcon.colcon_core.shell:create_environment_hook('testing_robot', 'pythonpath')
+[12.922s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/hook/pythonpath.ps1'
+[12.924s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/hook/pythonpath.dsv'
+[12.925s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/hook/pythonpath.sh'
+[12.927s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/testing_robot/bin'
+[12.927s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(testing_robot)
+[12.928s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/package.ps1'
+[12.936s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/package.dsv'
+[12.940s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/package.sh'
+[12.947s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/package.bash'
+[12.956s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/testing_robot/share/testing_robot/package.zsh'
+[12.961s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/src/install/testing_robot/share/colcon-core/packages/testing_robot)
+[12.973s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle' for CMake module files
+[12.975s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/my_vehicle' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_vehicle build --build-base /home/arriz/ros2_ws/src/build/my_vehicle/build install --record /home/arriz/ros2_ws/src/build/my_vehicle/install.log --single-version-externally-managed install_data --force
+[12.978s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle' for CMake config files
+[12.981s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle/lib'
+[12.981s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle/bin'
+[12.981s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle/lib/pkgconfig/my_vehicle.pc'
+[12.982s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages'
+[12.984s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_vehicle', 'pythonpath')
+[12.985s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/hook/pythonpath.ps1'
+[12.987s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/hook/pythonpath.dsv'
+[12.988s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/hook/pythonpath.sh'
+[12.990s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle/bin'
+[12.991s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_vehicle)
+[12.993s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/package.ps1'
+[12.994s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/package.dsv'
+[12.995s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/package.sh'
+[12.997s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/package.bash'
+[12.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_vehicle/share/my_vehicle/package.zsh'
+[12.999s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/src/install/my_vehicle/share/colcon-core/packages/my_vehicle)
+[13.003s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_gazebo_sim' for CMake module files
+[13.008s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/my_gazebo_sim' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_gazebo_sim build --build-base /home/arriz/ros2_ws/src/build/my_gazebo_sim/build install --record /home/arriz/ros2_ws/src/build/my_gazebo_sim/install.log --single-version-externally-managed install_data --force
+[13.010s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_gazebo_sim' for CMake config files
+[13.015s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib'
+[13.015s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_gazebo_sim/bin'
+[13.016s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/pkgconfig/my_gazebo_sim.pc'
+[13.018s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages'
+[13.019s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_gazebo_sim', 'pythonpath')
+[13.020s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/hook/pythonpath.ps1'
+[13.021s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/hook/pythonpath.dsv'
+[13.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/hook/pythonpath.sh'
+[13.024s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_gazebo_sim/bin'
+[13.025s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_gazebo_sim)
+[13.027s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/package.ps1'
+[13.028s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/package.dsv'
+[13.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/package.sh'
+[13.031s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/package.bash'
+[13.032s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/my_gazebo_sim/package.zsh'
+[13.033s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/src/install/my_gazebo_sim/share/colcon-core/packages/my_gazebo_sim)
+[13.046s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_controller' for CMake module files
+[13.048s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/my_robot_controller' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_robot_controller build --build-base /home/arriz/ros2_ws/src/build/my_robot_controller/build install --record /home/arriz/ros2_ws/src/build/my_robot_controller/install.log --single-version-externally-managed install_data --force
+[13.050s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_controller' for CMake config files
+[13.053s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_controller/lib'
+[13.053s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_controller/bin'
+[13.053s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_controller/lib/pkgconfig/my_robot_controller.pc'
+[13.054s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_controller/lib/python3.10/site-packages'
+[13.054s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'pythonpath')
+[13.055s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.ps1'
+[13.056s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.dsv'
+[13.056s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.sh'
+[13.058s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_controller/bin'
+[13.058s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_controller)
+[13.059s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.ps1'
+[13.060s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.dsv'
+[13.062s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.sh'
+[13.063s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.bash'
+[13.064s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_controller/share/my_robot_controller/package.zsh'
+[13.065s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/src/install/my_robot_controller/share/colcon-core/packages/my_robot_controller)
+[13.088s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle_sim' for CMake module files
+[13.090s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/my_vehicle_sim' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_vehicle_sim build --build-base /home/arriz/ros2_ws/src/build/my_vehicle_sim/build install --record /home/arriz/ros2_ws/src/build/my_vehicle_sim/install.log --single-version-externally-managed install_data --force
+[13.091s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle_sim' for CMake config files
+[13.093s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib'
+[13.093s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle_sim/bin'
+[13.093s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/pkgconfig/my_vehicle_sim.pc'
+[13.094s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle_sim/lib/python3.10/site-packages'
+[13.094s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_vehicle_sim', 'pythonpath')
+[13.095s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/hook/pythonpath.ps1'
+[13.096s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/hook/pythonpath.dsv'
+[13.096s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/hook/pythonpath.sh'
+[13.097s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_vehicle_sim/bin'
+[13.098s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_vehicle_sim)
+[13.098s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/package.ps1'
+[13.100s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/package.dsv'
+[13.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/package.sh'
+[13.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/package.bash'
+[13.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/my_vehicle_sim/package.zsh'
+[13.103s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/src/install/my_vehicle_sim/share/colcon-core/packages/my_vehicle_sim)
+[13.363s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/my_robot_bringup -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/src/install/my_robot_bringup
+[13.366s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/build/my_robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/src/build/my_robot_bringup -- -j8 -l8
+[13.442s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --build /home/arriz/ros2_ws/src/build/my_robot_bringup -- -j8 -l8
+[13.509s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arriz/ros2_ws/src/build/my_robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/src/build/my_robot_bringup
+[13.541s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_bringup)
+[13.542s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arriz/ros2_ws/src/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake --install /home/arriz/ros2_ws/src/build/my_robot_bringup
+[13.542s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup' for CMake module files
+[13.544s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup' for CMake config files
+[13.545s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_bringup', 'cmake_prefix_path')
+[13.545s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.ps1'
+[13.547s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.dsv'
+[13.548s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.sh'
+[13.550s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup/bin'
+[13.550s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup/lib/pkgconfig/my_robot_bringup.pc'
+[13.551s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup/lib/python3.10/site-packages'
+[13.552s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup/bin'
+[13.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.ps1'
+[13.555s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.dsv'
+[13.557s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.sh'
+[13.558s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.bash'
+[13.559s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.zsh'
+[13.560s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/src/install/my_robot_bringup/share/colcon-core/packages/my_robot_bringup)
+[13.619s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_bringup)
+[13.620s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup' for CMake module files
+[13.622s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup' for CMake config files
+[13.623s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_bringup', 'cmake_prefix_path')
+[13.625s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.ps1'
+[13.626s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.dsv'
+[13.628s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.sh'
+[13.632s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup/bin'
+[13.633s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup/lib/pkgconfig/my_robot_bringup.pc'
+[13.634s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup/lib/python3.10/site-packages'
+[13.634s] Level 1:colcon.colcon_core.environment:checking '/home/arriz/ros2_ws/src/install/my_robot_bringup/bin'
+[13.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.ps1'
+[13.637s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.dsv'
+[13.639s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.sh'
+[13.640s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.bash'
+[13.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/arriz/ros2_ws/src/install/my_robot_bringup/share/my_robot_bringup/package.zsh'
+[13.643s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arriz/ros2_ws/src/install/my_robot_bringup/share/colcon-core/packages/my_robot_bringup)
+[13.644s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[13.645s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[13.647s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[13.647s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[13.876s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[13.876s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[13.877s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[13.877s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[13.881s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[13.881s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[13.882s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arriz/ros2_ws/src/install/local_setup.ps1'
+[13.885s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arriz/ros2_ws/src/install/_local_setup_util_ps1.py'
+[13.891s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arriz/ros2_ws/src/install/setup.ps1'
+[13.895s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arriz/ros2_ws/src/install/local_setup.sh'
+[13.896s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arriz/ros2_ws/src/install/_local_setup_util_sh.py'
+[13.899s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arriz/ros2_ws/src/install/setup.sh'
+[13.903s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arriz/ros2_ws/src/install/local_setup.bash'
+[13.906s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arriz/ros2_ws/src/install/setup.bash'
+[13.910s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arriz/ros2_ws/src/install/local_setup.zsh'
+[13.911s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arriz/ros2_ws/src/install/setup.zsh'

@@ -1,0 +1,16 @@
+[4.112s] Invoking command in '/home/arriz/ros2_ws/src/build/my_vehicle': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle/build --no-deps symlink_data
+[4.927s] running develop
+[5.338s] running egg_info
+[5.339s] writing my_vehicle.egg-info/PKG-INFO
+[5.339s] writing dependency_links to my_vehicle.egg-info/dependency_links.txt
+[5.340s] writing entry points to my_vehicle.egg-info/entry_points.txt
+[5.341s] writing requirements to my_vehicle.egg-info/requires.txt
+[5.341s] writing top-level names to my_vehicle.egg-info/top_level.txt
+[5.345s] reading manifest file 'my_vehicle.egg-info/SOURCES.txt'
+[5.348s] writing manifest file 'my_vehicle.egg-info/SOURCES.txt'
+[5.352s] running build_ext
+[5.352s] Creating /home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages/my-vehicle.egg-link (link to .)
+[5.354s] 
+[5.355s] Installed /home/arriz/ros2_ws/src/build/my_vehicle
+[5.356s] running symlink_data
+[5.447s] Invoked command in '/home/arriz/ros2_ws/src/build/my_vehicle' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_vehicle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_vehicle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/arriz/ros2_ws/src/build/my_vehicle/build --no-deps symlink_data

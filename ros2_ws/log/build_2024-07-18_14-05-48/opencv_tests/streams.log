@@ -1,0 +1,44 @@
+[0.690s] Invoking command in '/home/arriz/ros2_ws/build/opencv_tests': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/cv_bridge/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/arriz/ros2_ws/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/build/opencv_tests/build
+[0.917s] running develop
+[1.024s] Removing /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv-tests.egg-link (link to .)
+[1.062s] Invoked command in '/home/arriz/ros2_ws/build/opencv_tests' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/cv_bridge/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/arriz/ros2_ws/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --uninstall --editable --build-directory /home/arriz/ros2_ws/build/opencv_tests/build
+[1.063s] Invoking command in '/home/arriz/ros2_ws/src/vision_opencv/opencv_tests': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/cv_bridge/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/arriz/ros2_ws/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../build/opencv_tests build --build-base /home/arriz/ros2_ws/build/opencv_tests/build install --record /home/arriz/ros2_ws/build/opencv_tests/install.log --single-version-externally-managed install_data --force
+[1.275s] running egg_info
+[1.276s] writing ../../../build/opencv_tests/opencv_tests.egg-info/PKG-INFO
+[1.276s] writing dependency_links to ../../../build/opencv_tests/opencv_tests.egg-info/dependency_links.txt
+[1.277s] writing entry points to ../../../build/opencv_tests/opencv_tests.egg-info/entry_points.txt
+[1.277s] writing requirements to ../../../build/opencv_tests/opencv_tests.egg-info/requires.txt
+[1.277s] writing top-level names to ../../../build/opencv_tests/opencv_tests.egg-info/top_level.txt
+[1.278s] reading manifest file '../../../build/opencv_tests/opencv_tests.egg-info/SOURCES.txt'
+[1.279s] writing manifest file '../../../build/opencv_tests/opencv_tests.egg-info/SOURCES.txt'
+[1.279s] running build
+[1.280s] running build_py
+[1.280s] creating /home/arriz/ros2_ws/build/opencv_tests/build
+[1.281s] creating /home/arriz/ros2_ws/build/opencv_tests/build/lib
+[1.281s] creating /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests
+[1.281s] copying opencv_tests/__init__.py -> /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests
+[1.282s] copying opencv_tests/rosfacedetect.py -> /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests
+[1.282s] copying opencv_tests/source.py -> /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests
+[1.282s] copying opencv_tests/broadcast.py -> /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests
+[1.282s] running install
+[1.282s] running install_lib
+[1.283s] creating /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.283s] copying /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests/__init__.py -> /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.283s] copying /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests/rosfacedetect.py -> /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.284s] copying /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests/source.py -> /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.284s] copying /home/arriz/ros2_ws/build/opencv_tests/build/lib/opencv_tests/broadcast.py -> /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests
+[1.284s] byte-compiling /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests/__init__.py to __init__.cpython-310.pyc
+[1.285s] byte-compiling /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests/rosfacedetect.py to rosfacedetect.cpython-310.pyc
+[1.285s] byte-compiling /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests/source.py to source.cpython-310.pyc
+[1.285s] byte-compiling /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests/broadcast.py to broadcast.cpython-310.pyc
+[1.286s] running install_data
+[1.286s] copying resource/opencv_tests -> /home/arriz/ros2_ws/install/opencv_tests/share/ament_index/resource_index/packages
+[1.286s] copying package.xml -> /home/arriz/ros2_ws/install/opencv_tests/share/opencv_tests
+[1.287s] running install_egg_info
+[1.288s] Copying ../../../build/opencv_tests/opencv_tests.egg-info to /home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages/opencv_tests-3.0.7-py3.10.egg-info
+[1.289s] running install_scripts
+[1.306s] Installing broadcast script to /home/arriz/ros2_ws/install/opencv_tests/lib/opencv_tests
+[1.306s] Installing rosfacedetect script to /home/arriz/ros2_ws/install/opencv_tests/lib/opencv_tests
+[1.306s] Installing source script to /home/arriz/ros2_ws/install/opencv_tests/lib/opencv_tests
+[1.307s] writing list of installed files to '/home/arriz/ros2_ws/build/opencv_tests/install.log'
+[1.337s] Invoked command in '/home/arriz/ros2_ws/src/vision_opencv/opencv_tests' returned '0': CMAKE_PREFIX_PATH=/home/arriz/ros2_ws/install/cv_bridge:/home/arriz/ros2_ws/install/vision_opencv:/home/arriz/ros2_ws/install/image_geometry:/home/arriz/ros2_ws/install/gazebo_msgs:/home/arriz/ros2_ws/install/gazebo_dev LD_LIBRARY_PATH=/home/arriz/ros2_ws/install/cv_bridge/lib:/home/arriz/ros2_ws/install/image_geometry/lib:/home/arriz/ros2_ws/install/gazebo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/arriz/ros2_ws/build/opencv_tests/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/install/opencv_tests/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../build/opencv_tests build --build-base /home/arriz/ros2_ws/build/opencv_tests/build install --record /home/arriz/ros2_ws/build/opencv_tests/install.log --single-version-externally-managed install_data --force

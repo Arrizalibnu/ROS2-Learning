@@ -1,0 +1,37 @@
+[0.083s] Invoking command in '/home/arriz/ros2_ws/src/build/component_tutorial_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/actions_py:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/component_tutorial_cpp -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/src/install/component_tutorial_cpp
+[1.457s] -- The C compiler identification is GNU 11.4.0
+[4.935s] -- The CXX compiler identification is GNU 11.4.0
+[6.621s] -- Detecting C compiler ABI info
+[7.382s] -- Detecting C compiler ABI info - done
+[7.400s] -- Check for working C compiler: /usr/bin/cc - skipped
+[7.402s] -- Detecting C compile features
+[7.404s] -- Detecting C compile features - done
+[7.413s] -- Detecting CXX compiler ABI info
+[8.176s] -- Detecting CXX compiler ABI info - done
+[8.197s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[8.197s] -- Detecting CXX compile features
+[8.198s] -- Detecting CXX compile features - done
+[8.280s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[8.824s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[9.307s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[10.053s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[10.090s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[10.156s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[10.251s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.360s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.733s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[10.756s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[10.907s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[10.973s] -- Looking for pthread.h
+[11.823s] -- Looking for pthread.h - found
+[11.824s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[12.702s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[12.706s] -- Found Threads: TRUE  
+[12.945s] -- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)
+[13.066s] [31mCMake Error at CMakeLists.txt:17 (install):
+[13.066s]   install does not recognize sub-command TARGET
+[13.066s] 
+[13.067s] [0m
+[13.385s] -- Configuring incomplete, errors occurred!
+[13.385s] See also "/home/arriz/ros2_ws/src/build/component_tutorial_cpp/CMakeFiles/CMakeOutput.log".
+[13.414s] Invoked command in '/home/arriz/ros2_ws/src/build/component_tutorial_cpp' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arriz/ros2_ws/install/my_robot_controller:/home/arriz/ros2_ws/install/tutorials_py:/home/arriz/ros2_ws/install/testing_robot:/home/arriz/ros2_ws/install/opencv_tests:/home/arriz/ros2_ws/install/my_vehicle_sim:/home/arriz/ros2_ws/install/my_vehicle:/home/arriz/ros2_ws/install/actions_py:/home/arriz/ros2_ws/install/my_py_pkg:/home/arriz/ros2_ws/install/my_gazebo_sim:/opt/ros/humble /usr/bin/cmake /home/arriz/ros2_ws/src/component_tutorial_cpp -DCMAKE_INSTALL_PREFIX=/home/arriz/ros2_ws/src/install/component_tutorial_cpp

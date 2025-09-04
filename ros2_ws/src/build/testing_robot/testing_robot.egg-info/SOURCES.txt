@@ -1,0 +1,12 @@
+package.xml
+setup.cfg
+setup.py
+resource/testing_robot
+testing_robot/__init__.py
+testing_robot.egg-info/PKG-INFO
+testing_robot.egg-info/SOURCES.txt
+testing_robot.egg-info/dependency_links.txt
+testing_robot.egg-info/entry_points.txt
+testing_robot.egg-info/requires.txt
+testing_robot.egg-info/top_level.txt
+testing_robot.egg-info/zip-safe

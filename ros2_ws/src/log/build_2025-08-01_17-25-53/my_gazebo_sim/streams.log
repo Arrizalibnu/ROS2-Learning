@@ -1,0 +1,21 @@
+[5.366s] Invoking command in '/home/arriz/ros2_ws/src/my_gazebo_sim': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_gazebo_sim build --build-base /home/arriz/ros2_ws/src/build/my_gazebo_sim/build install --record /home/arriz/ros2_ws/src/build/my_gazebo_sim/install.log --single-version-externally-managed install_data
+[6.945s] running egg_info
+[6.947s] writing ../build/my_gazebo_sim/my_gazebo_sim.egg-info/PKG-INFO
+[6.949s] writing dependency_links to ../build/my_gazebo_sim/my_gazebo_sim.egg-info/dependency_links.txt
+[6.950s] writing entry points to ../build/my_gazebo_sim/my_gazebo_sim.egg-info/entry_points.txt
+[6.954s] writing requirements to ../build/my_gazebo_sim/my_gazebo_sim.egg-info/requires.txt
+[6.955s] writing top-level names to ../build/my_gazebo_sim/my_gazebo_sim.egg-info/top_level.txt
+[6.965s] reading manifest file '../build/my_gazebo_sim/my_gazebo_sim.egg-info/SOURCES.txt'
+[6.974s] writing manifest file '../build/my_gazebo_sim/my_gazebo_sim.egg-info/SOURCES.txt'
+[6.974s] running build
+[6.974s] running build_py
+[6.976s] running install
+[6.978s] running install_lib
+[6.990s] running install_data
+[6.991s] running install_egg_info
+[7.003s] removing '/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages/my_gazebo_sim-0.0.0-py3.10.egg-info' (and everything under it)
+[7.004s] Copying ../build/my_gazebo_sim/my_gazebo_sim.egg-info to /home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages/my_gazebo_sim-0.0.0-py3.10.egg-info
+[7.026s] running install_scripts
+[7.160s] Installing simple_controller script to /home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/my_gazebo_sim
+[7.165s] writing list of installed files to '/home/arriz/ros2_ws/src/build/my_gazebo_sim/install.log'
+[7.310s] Invoked command in '/home/arriz/ros2_ws/src/my_gazebo_sim' returned '0': PYTHONPATH=/home/arriz/ros2_ws/src/build/my_gazebo_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arriz/ros2_ws/src/install/my_gazebo_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/my_gazebo_sim build --build-base /home/arriz/ros2_ws/src/build/my_gazebo_sim/build install --record /home/arriz/ros2_ws/src/build/my_gazebo_sim/install.log --single-version-externally-managed install_data
